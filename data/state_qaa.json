@@ -119,7 +119,7 @@
     "ZECUSDT": 1794787200000,
     "WINUSDT": 1795564800000,
     "METUSDT": 1793664000000,
-    "QNTUSDT": 1795392000000,
+    "QNTUSDT": 1795824000000,
     "SUPERUSDT": 1794528000000,
     "AUSDT": 1792540800000,
     "OGNUSDT": 1793491200000,
@@ -203,7 +203,7 @@
       "size_suggest_pct": 0.26890804597701135,
       "entry_time": 1793663999999,
       "entry_bar_open_time": 1793577600000,
-      "last_check_ms": 1795873080000,
+      "last_check_ms": 1795900740000,
       "peak_price": 0.14975,
       "last_stop_alert_price": 0.1365372,
       "stop_updates_count": 1,
@@ -221,29 +221,11 @@
       "size_suggest_pct": 0.12725663716814156,
       "entry_time": 1795737599999,
       "entry_bar_open_time": 1795651200000,
-      "last_check_ms": 1795873080000,
+      "last_check_ms": 1795900740000,
       "peak_price": 0.1463,
       "last_stop_alert_price": 0.13459600000000002,
       "stop_updates_count": 1,
       "halal_verdict": "ℹ️ لا يوجد حكم",
-      "silent": true
-    },
-    "QNTUSDT": {
-      "trade_id": "QNTUSDT-1795651200000",
-      "symbol": "QNTUSDT",
-      "entry_price": 147.93,
-      "stop_price": 139.9964,
-      "pivot_stop": 135.19,
-      "target_price": 173.41000000000003,
-      "stop_dist_pct": 8.612181437166234,
-      "size_suggest_pct": 0.11611459968602818,
-      "entry_time": 1795737599999,
-      "entry_bar_open_time": 1795651200000,
-      "last_check_ms": 1795873080000,
-      "peak_price": 152.17,
-      "last_stop_alert_price": 139.9964,
-      "stop_updates_count": 1,
-      "halal_verdict": "✅ مباح",
       "silent": true
     },
     "DODOUSDT": {
@@ -257,7 +239,7 @@
       "size_suggest_pct": 0.17341880341880378,
       "entry_time": 1795823999999,
       "entry_bar_open_time": 1795737600000,
-      "last_check_ms": 1795873080000,
+      "last_check_ms": 1795900740000,
       "peak_price": 0.04261,
       "last_stop_alert_price": 0.039201200000000005,
       "stop_updates_count": 2,
@@ -4690,6 +4672,11 @@
       "type": "stop_alert",
       "symbol": "DODOUSDT",
       "time_ms": 1795859699999
+    },
+    {
+      "type": "exit_loss",
+      "symbol": "QNTUSDT",
+      "time_ms": 1795887959999
     }
   ],
   "daily_report": {
