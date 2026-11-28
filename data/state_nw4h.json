@@ -3946,9 +3946,7 @@
     "BELUSDT": [],
     "BERAUSDT": [],
     "BICOUSDT": [],
-    "BIGTIMEUSDT": [
-      1795838400000
-    ],
+    "BIGTIMEUSDT": [],
     "BIOUSDT": [],
     "BLURUSDT": [],
     "BMNRBUSDT": [],
@@ -4038,7 +4036,9 @@
     "FUSDT": [],
     "GALAUSDT": [],
     "GASUSDT": [],
-    "GENIUSUSDT": [],
+    "GENIUSUSDT": [
+      1795852800000
+    ],
     "GIGGLEUSDT": [],
     "GLMRUSDT": [],
     "GLMUSDT": [],
@@ -4211,7 +4211,9 @@
     "RESOLVUSDT": [],
     "REUSDT": [],
     "REZUSDT": [],
-    "RIFUSDT": [],
+    "RIFUSDT": [
+      1795852800000
+    ],
     "RKLBBUSDT": [],
     "RLCUSDT": [],
     "ROBOUSDT": [],
@@ -4222,9 +4224,7 @@
     "RUNEUSDT": [],
     "RVNUSDT": [],
     "SAGAUSDT": [],
-    "SAHARAUSDT": [
-      1795838400000
-    ],
+    "SAHARAUSDT": [],
     "SANDUSDT": [],
     "SANTOSUSDT": [],
     "SAPIENUSDT": [],
@@ -4309,9 +4309,7 @@
     "WIFUSDT": [],
     "WINUSDT": [],
     "WLDUSDT": [],
-    "WLFIUSDT": [
-      1795838400000
-    ],
+    "WLFIUSDT": [],
     "WOOUSDT": [],
     "WUSDT": [],
     "XAIUSDT": [],
@@ -4337,7 +4335,9 @@
     "ZKUSDT": [],
     "ZROUSDT": [],
     "ZRXUSDT": [],
-    "币安人生USDT": [],
+    "币安人生USDT": [
+      1795852800000
+    ],
     "DJTBUSDT": [],
     "CRWDBUSDT": [],
     "MRNABUSDT": [],
@@ -4356,7 +4356,9 @@
     "AAOIBUSDT": [],
     "AAPLBUSDT": [],
     "AAVEUSDT": [],
-    "ACEUSDT": [],
+    "ACEUSDT": [
+      1795852800000
+    ],
     "ACHUSDT": [],
     "ACMUSDT": [],
     "ACTUSDT": [],
@@ -4626,7 +4628,9 @@
     "NEWTUSDT": [],
     "NEXOUSDT": [],
     "NFLXBUSDT": [],
-    "NIGHTUSDT": [],
+    "NIGHTUSDT": [
+      1795852800000
+    ],
     "NILUSDT": [],
     "NMRUSDT": [],
     "NOKBUSDT": [],
@@ -4705,7 +4709,9 @@
     "SCRUSDT": [],
     "SCUSDT": [],
     "SEIUSDT": [],
-    "SENTUSDT": [],
+    "SENTUSDT": [
+      1795852800000
+    ],
     "SFPUSDT": [],
     "SHELLUSDT": [],
     "SHIBUSDT": [],
@@ -6379,7 +6385,8 @@
     "RIFUSDT": [
       1795190400000,
       1795680000000,
-      1795708800000
+      1795708800000,
+      1795852800000
     ],
     "RKLBBUSDT": [
       1795176000000
@@ -6963,9 +6970,9 @@
     "buy:BLURUSDT:1795824000000:1",
     "buy:PORTALUSDT:1795824000000:1"
   ],
-  "cycles": 150,
+  "cycles": 151,
   "messages_sent": 372,
-  "last_cycle_ms": 1795867415242,
+  "last_cycle_ms": 1795881823127,
   "daily_report_nw4h": {
     "last_report_day": "2026-11-27",
     "reported_trade_keys": [
