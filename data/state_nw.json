@@ -4204,7 +4204,9 @@
     "SAHARAUSDT": [],
     "SANDUSDT": [],
     "SANTOSUSDT": [],
-    "SAPIENUSDT": [],
+    "SAPIENUSDT": [
+      1795928400000
+    ],
     "SCRUSDT": [],
     "SCUSDT": [],
     "SECZBUSDT": [],
@@ -4287,7 +4289,9 @@
     "WAXPUSDT": [],
     "WBETHUSDT": [],
     "WBTCUSDT": [],
-    "WCTUSDT": [],
+    "WCTUSDT": [
+      1795928400000
+    ],
     "WDCBUSDT": [],
     "WENBUSDT": [],
     "WIFUSDT": [],
@@ -4697,7 +4701,9 @@
     "RESOLVUSDT": [],
     "REUSDT": [],
     "REZUSDT": [],
-    "RIFUSDT": [],
+    "RIFUSDT": [
+      1795928400000
+    ],
     "RKLBBUSDT": [],
     "RLCUSDT": [],
     "ROBOUSDT": [],
@@ -4761,7 +4767,9 @@
     "TAOUSDT": [],
     "TFUELUSDT": [],
     "THETAUSDT": [],
-    "THEUSDT": [],
+    "THEUSDT": [
+      1795928400000
+    ],
     "TIAUSDT": [],
     "TKOUSDT": [],
     "TLMUSDT": [],
@@ -4804,9 +4812,7 @@
     "WLFIUSDT": [],
     "WOOUSDT": [],
     "WUSDT": [],
-    "XAIUSDT": [
-      1795924800000
-    ],
+    "XAIUSDT": [],
     "XAUTUSDT": [],
     "XECUSDT": [],
     "XLMUSDT": [],
@@ -9913,7 +9919,8 @@
       1795201200000
     ],
     "SAPIENUSDT": [
-      1795395600000
+      1795395600000,
+      1795928400000
     ],
     "SCRUSDT": [
       1795014000000,
@@ -10356,7 +10363,8 @@
     "WCTUSDT": [
       1794686400000,
       1795842000000,
-      1795917600000
+      1795917600000,
+      1795928400000
     ],
     "WDCBUSDT": [
       1793977200000,
@@ -10966,9 +10974,9 @@
     "buy:IDUSDT:1795917600000:1",
     "exit:XAIUSDT:1795924800000"
   ],
-  "cycles": 1110,
+  "cycles": 1111,
   "messages_sent": 3037,
-  "last_cycle_ms": 1795934021077,
+  "last_cycle_ms": 1795935812823,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
