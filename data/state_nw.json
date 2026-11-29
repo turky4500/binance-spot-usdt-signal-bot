@@ -651,10 +651,16 @@
       "last_entry_price": 2.29
     },
     "IDUSDT": {
-      "position": null,
-      "entry_count": 0,
-      "last_buy_bar": 1795248000000,
-      "last_entry_price": 0.0197
+      "position": {
+        "entry_price": 0.0193,
+        "entry_time": 1795921200000,
+        "signal_bar_time": 1795917600000,
+        "signal_price": 0.0192,
+        "entry_count": 1
+      },
+      "entry_count": 1,
+      "last_buy_bar": 1795917600000,
+      "last_entry_price": 0.0193
     },
     "IOSTUSDT": {
       "position": null,
@@ -4040,7 +4046,9 @@
     "HYPEUSDT": [],
     "IBMBUSDT": [],
     "ICPUSDT": [],
-    "IDUSDT": [],
+    "IDUSDT": [
+      1795917600000
+    ],
     "ILVUSDT": [],
     "IMXUSDT": [],
     "INITUSDT": [],
@@ -4287,7 +4295,9 @@
     "WAXPUSDT": [],
     "WBETHUSDT": [],
     "WBTCUSDT": [],
-    "WCTUSDT": [],
+    "WCTUSDT": [
+      1795917600000
+    ],
     "WDCBUSDT": [],
     "WENBUSDT": [],
     "WIFUSDT": [],
@@ -4402,7 +4412,9 @@
     "BABABUSDT": [],
     "BABYUSDT": [],
     "BANANAS31USDT": [],
-    "BANANAUSDT": [],
+    "BANANAUSDT": [
+      1795917600000
+    ],
     "BANDUSDT": [],
     "BANKUSDT": [],
     "BARDUSDT": [],
@@ -4533,9 +4545,7 @@
     "GUSDT": [],
     "HAEDALUSDT": [],
     "HBARUSDT": [],
-    "HEIUSDT": [
-      1795914000000
-    ],
+    "HEIUSDT": [],
     "HEMIUSDT": [],
     "HIMSBUSDT": [],
     "HIVEUSDT": [],
@@ -4635,7 +4645,9 @@
     "NEWTUSDT": [],
     "NEXOUSDT": [],
     "NFLXBUSDT": [],
-    "NIGHTUSDT": [],
+    "NIGHTUSDT": [
+      1795917600000
+    ],
     "NILUSDT": [],
     "NMRUSDT": [],
     "NOKBUSDT": [],
@@ -4657,13 +4669,17 @@
     "ORCLBUSDT": [],
     "ORDIUSDT": [],
     "OSMOUSDT": [],
-    "PARTIUSDT": [],
+    "PARTIUSDT": [
+      1795917600000
+    ],
     "PAXGUSDT": [],
     "PDDBUSDT": [],
     "PENDLEUSDT": [],
     "PENGBUSDT": [],
     "PENGUUSDT": [],
-    "PEOPLEUSDT": [],
+    "PEOPLEUSDT": [
+      1795917600000
+    ],
     "PEPEUSDT": [],
     "PHAUSDT": [],
     "PIXELUSDT": [],
@@ -6198,7 +6214,8 @@
     "IDUSDT": [
       1794171600000,
       1794704400000,
-      1795248000000
+      1795248000000,
+      1795917600000
     ],
     "ILVUSDT": [
       1794171600000,
@@ -10354,7 +10371,8 @@
     ],
     "WCTUSDT": [
       1794686400000,
-      1795842000000
+      1795842000000,
+      1795917600000
     ],
     "WDCBUSDT": [
       1793977200000,
@@ -10563,7 +10581,6 @@
     ]
   },
   "sent": [
-    "exit:CVXUSDT:1795345200000",
     "buy:MMTUSDT:1795345200000:1",
     "buy:PROMUSDT:1795345200000:1",
     "exit:BERAUSDT:1795348800000",
@@ -10962,11 +10979,12 @@
     "buy:CATIUSDT:1795899600000:1",
     "buy:RADUSDT:1795899600000:2",
     "buy:SSVUSDT:1795899600000:2",
-    "exit:HEIUSDT:1795903200000"
+    "exit:HEIUSDT:1795903200000",
+    "buy:IDUSDT:1795917600000:1"
   ],
-  "cycles": 1104,
-  "messages_sent": 3035,
-  "last_cycle_ms": 1795921836839,
+  "cycles": 1105,
+  "messages_sent": 3036,
+  "last_cycle_ms": 1795925019502,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
