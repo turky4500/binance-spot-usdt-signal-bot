@@ -254,11 +254,11 @@
         "entry_time": 1795759200000,
         "signal_bar_time": 1795755600000,
         "signal_price": 0.00895,
-        "entry_count": 5
+        "entry_count": 6
       },
-      "entry_count": 5,
-      "last_buy_bar": 1795942800000,
-      "last_entry_price": 0.00527
+      "entry_count": 6,
+      "last_buy_bar": 1795950000000,
+      "last_entry_price": 0.00521
     },
     "BTCUSDT": {
       "position": {
@@ -3892,16 +3892,16 @@
     "ATMUSDT": [],
     "ATOMUSDT": [],
     "ATUSDT": [],
-    "AUCTIONUSDT": [
-      1795946400000
-    ],
+    "AUCTIONUSDT": [],
     "AUDIOUSDT": [],
     "AUSDT": [],
     "AVAUSDT": [],
     "AVAXUSDT": [],
     "AVGOBUSDT": [],
     "AVNTUSDT": [],
-    "AWEUSDT": [],
+    "AWEUSDT": [
+      1795950000000
+    ],
     "AXLUSDT": [],
     "AXSUSDT": [],
     "AXTIBUSDT": [],
@@ -3924,7 +3924,9 @@
     "BICOUSDT": [],
     "BIGTIMEUSDT": [],
     "BIOUSDT": [],
-    "BLURUSDT": [],
+    "BLURUSDT": [
+      1795950000000
+    ],
     "BMNRBUSDT": [],
     "BMTUSDT": [],
     "BNBUSDT": [],
@@ -3975,9 +3977,7 @@
     "DCRUSDT": [],
     "DELLBUSDT": [],
     "DEXEUSDT": [],
-    "DGBUSDT": [
-      1795946400000
-    ],
+    "DGBUSDT": [],
     "DIAUSDT": [],
     "DJTBUSDT": [],
     "DODOUSDT": [],
@@ -3997,9 +3997,7 @@
     "ENJUSDT": [],
     "ENSOUSDT": [],
     "ENSUSDT": [],
-    "ERAUSDT": [
-      1795946400000
-    ],
+    "ERAUSDT": [],
     "ESPUSDT": [],
     "ETCUSDT": [],
     "ETHFIUSDT": [],
@@ -4071,9 +4069,7 @@
     "IOUSDT": [],
     "IQUSDT": [],
     "IRENBUSDT": [],
-    "JASMYUSDT": [
-      1795946400000
-    ],
+    "JASMYUSDT": [],
     "JOEUSDT": [],
     "JPMBUSDT": [],
     "JSTUSDT": [],
@@ -4126,9 +4122,7 @@
     "MIRAUSDT": [],
     "MITOUSDT": [],
     "MMTUSDT": [],
-    "MORPHOUSDT": [
-      1795946400000
-    ],
+    "MORPHOUSDT": [],
     "MOVEUSDT": [],
     "MOVRUSDT": [],
     "MRNABUSDT": [],
@@ -4201,9 +4195,7 @@
     "QNTUSDT": [],
     "QQQBUSDT": [],
     "QTUMUSDT": [],
-    "RADUSDT": [
-      1795946400000
-    ],
+    "RADUSDT": [],
     "RAREUSDT": [],
     "RAYUSDT": [],
     "RDDTBUSDT": [],
@@ -4228,9 +4220,7 @@
     "SAHARAUSDT": [],
     "SANDUSDT": [],
     "SANTOSUSDT": [],
-    "SAPIENUSDT": [
-      1795946400000
-    ],
+    "SAPIENUSDT": [],
     "SCRUSDT": [],
     "SCUSDT": [],
     "SECZBUSDT": [],
@@ -4295,9 +4285,7 @@
     "TSTUSDT": [],
     "TURBOUSDT": [],
     "TURTLEUSDT": [],
-    "TUSDT": [
-      1795946400000
-    ],
+    "TUSDT": [],
     "TUTUSDT": [],
     "TWTUSDT": [],
     "UMAUSDT": [],
@@ -4595,9 +4583,7 @@
     "JSTUSDT": [],
     "JTOUSDT": [],
     "JUPUSDT": [],
-    "JUVUSDT": [
-      1795946400000
-    ],
+    "JUVUSDT": [],
     "KAIAUSDT": [],
     "KAITOUSDT": [],
     "KATUSDT": [],
@@ -4612,14 +4598,18 @@
     "LAUSDT": [],
     "LAYERUSDT": [],
     "LAZIOUSDT": [],
-    "LDOUSDT": [],
+    "LDOUSDT": [
+      1795950000000
+    ],
     "LINEAUSDT": [],
     "LINKUSDT": [],
     "LISTAUSDT": [],
     "LITEBUSDT": [],
     "LLYBUSDT": [],
     "LPTUSDT": [],
-    "LQTYUSDT": [],
+    "LQTYUSDT": [
+      1795950000000
+    ],
     "LSKUSDT": [],
     "LTCUSDT": [],
     "LUMIAUSDT": [],
@@ -5415,7 +5405,8 @@
       1795852800000,
       1795863600000,
       1795888800000,
-      1795942800000
+      1795942800000,
+      1795950000000
     ],
     "BMNRBUSDT": [
       1794546000000,
@@ -10606,7 +10597,6 @@
     ]
   },
   "sent": [
-    "buy:SKYUSDT:1795359600000:1",
     "exit:CUSDT:1795366800000",
     "exit:DODOUSDT:1795366800000",
     "exit:KERNELUSDT:1795384800000",
@@ -11005,11 +10995,12 @@
     "buy:DGBUSDT:1795946400000:1",
     "buy:ERAUSDT:1795946400000:1",
     "buy:JASMYUSDT:1795946400000:2",
-    "buy:RADUSDT:1795946400000:3"
+    "buy:RADUSDT:1795946400000:3",
+    "buy:BLURUSDT:1795950000000:6"
   ],
-  "cycles": 1122,
-  "messages_sent": 3043,
-  "last_cycle_ms": 1795955165052,
+  "cycles": 1123,
+  "messages_sent": 3044,
+  "last_cycle_ms": 1795957412284,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
