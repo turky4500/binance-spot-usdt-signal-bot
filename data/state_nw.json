@@ -1395,14 +1395,8 @@
       "last_entry_price": 0.00917
     },
     "XAIUSDT": {
-      "position": {
-        "entry_price": 0.00529,
-        "entry_time": 1795849200000,
-        "signal_bar_time": 1795845600000,
-        "signal_price": 0.00529,
-        "entry_count": 1
-      },
-      "entry_count": 1,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1795845600000,
       "last_entry_price": 0.00529
     },
@@ -4810,7 +4804,9 @@
     "WLFIUSDT": [],
     "WOOUSDT": [],
     "WUSDT": [],
-    "XAIUSDT": [],
+    "XAIUSDT": [
+      1795924800000
+    ],
     "XAUTUSDT": [],
     "XECUSDT": [],
     "XLMUSDT": [],
@@ -10569,7 +10565,6 @@
     ]
   },
   "sent": [
-    "buy:MMTUSDT:1795345200000:1",
     "buy:PROMUSDT:1795345200000:1",
     "exit:BERAUSDT:1795348800000",
     "exit:PROMUSDT:1795356000000",
@@ -10968,11 +10963,12 @@
     "buy:RADUSDT:1795899600000:2",
     "buy:SSVUSDT:1795899600000:2",
     "exit:HEIUSDT:1795903200000",
-    "buy:IDUSDT:1795917600000:1"
+    "buy:IDUSDT:1795917600000:1",
+    "exit:XAIUSDT:1795924800000"
   ],
-  "cycles": 1108,
-  "messages_sent": 3036,
-  "last_cycle_ms": 1795930422971,
+  "cycles": 1109,
+  "messages_sent": 3037,
+  "last_cycle_ms": 1795932222387,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
