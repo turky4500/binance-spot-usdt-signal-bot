@@ -3953,9 +3953,7 @@
     "CTKUSDT": [],
     "CTSIUSDT": [],
     "CUSDT": [],
-    "CVCUSDT": [
-      1795932000000
-    ],
+    "CVCUSDT": [],
     "CVXUSDT": [],
     "CYBERUSDT": [],
     "CYPHBUSDT": [],
@@ -4206,7 +4204,9 @@
     "SAHARAUSDT": [],
     "SANDUSDT": [],
     "SANTOSUSDT": [],
-    "SAPIENUSDT": [],
+    "SAPIENUSDT": [
+      1795935600000
+    ],
     "SCRUSDT": [],
     "SCUSDT": [],
     "SECZBUSDT": [],
@@ -4492,9 +4492,7 @@
     "ENSOUSDT": [],
     "ENSUSDT": [],
     "ERAUSDT": [],
-    "ESPUSDT": [
-      1795932000000
-    ],
+    "ESPUSDT": [],
     "ETCUSDT": [],
     "ETHFIUSDT": [],
     "ETHUSDT": [],
@@ -4637,7 +4635,9 @@
     "NEWTUSDT": [],
     "NEXOUSDT": [],
     "NFLXBUSDT": [],
-    "NIGHTUSDT": [],
+    "NIGHTUSDT": [
+      1795935600000
+    ],
     "NILUSDT": [],
     "NMRUSDT": [],
     "NOKBUSDT": [],
@@ -4704,9 +4704,7 @@
     "RIFUSDT": [],
     "RKLBBUSDT": [],
     "RLCUSDT": [],
-    "ROBOUSDT": [
-      1795932000000
-    ],
+    "ROBOUSDT": [],
     "RONINUSDT": [],
     "ROSEUSDT": [],
     "RPLUSDT": [],
@@ -4723,7 +4721,9 @@
     "SCUSDT": [],
     "SECZBUSDT": [],
     "SEIUSDT": [],
-    "SENTUSDT": [],
+    "SENTUSDT": [
+      1795935600000
+    ],
     "SFPUSDT": [],
     "SHAZBUSDT": [],
     "SHELLUSDT": [],
@@ -9919,7 +9919,8 @@
     ],
     "SAPIENUSDT": [
       1795395600000,
-      1795928400000
+      1795928400000,
+      1795935600000
     ],
     "SCRUSDT": [
       1795014000000,
@@ -10973,9 +10974,9 @@
     "buy:IDUSDT:1795917600000:1",
     "exit:XAIUSDT:1795924800000"
   ],
-  "cycles": 1114,
+  "cycles": 1115,
   "messages_sent": 3037,
-  "last_cycle_ms": 1795941213937,
+  "last_cycle_ms": 1795943014872,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
