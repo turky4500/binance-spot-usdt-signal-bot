@@ -3948,7 +3948,9 @@
     "BICOUSDT": [],
     "BIGTIMEUSDT": [],
     "BIOUSDT": [],
-    "BLURUSDT": [],
+    "BLURUSDT": [
+      1795939200000
+    ],
     "BMNRBUSDT": [],
     "BMTUSDT": [],
     "BNBUSDT": [],
@@ -4099,7 +4101,9 @@
     "KORUBUSDT": [],
     "KSMUSDT": [],
     "LAUSDT": [],
-    "LAYERUSDT": [],
+    "LAYERUSDT": [
+      1795939200000
+    ],
     "LAZIOUSDT": [],
     "LDOUSDT": [],
     "LINEAUSDT": [],
@@ -4129,9 +4133,7 @@
     "MINAUSDT": [],
     "MIRAUSDT": [],
     "MITOUSDT": [],
-    "MMTUSDT": [
-      1795924800000
-    ],
+    "MMTUSDT": [],
     "MORPHOUSDT": [],
     "MOVEUSDT": [],
     "MOVRUSDT": [],
@@ -4225,9 +4227,7 @@
     "SAHARAUSDT": [],
     "SANDUSDT": [],
     "SANTOSUSDT": [],
-    "SAPIENUSDT": [
-      1795924800000
-    ],
+    "SAPIENUSDT": [],
     "SCRUSDT": [],
     "SCUSDT": [],
     "SEIUSDT": [],
@@ -4580,9 +4580,7 @@
     "LDOUSDT": [],
     "LINEAUSDT": [],
     "LINKUSDT": [],
-    "LISTAUSDT": [
-      1795924800000
-    ],
+    "LISTAUSDT": [],
     "LITEBUSDT": [],
     "LPTUSDT": [],
     "LQTYUSDT": [],
@@ -4705,9 +4703,7 @@
     "SCRUSDT": [],
     "SCUSDT": [],
     "SEIUSDT": [],
-    "SENTUSDT": [
-      1795924800000
-    ],
+    "SENTUSDT": [],
     "SFPUSDT": [],
     "SHELLUSDT": [],
     "SHIBUSDT": [],
@@ -4748,7 +4744,9 @@
     "TAOUSDT": [],
     "TFUELUSDT": [],
     "THETAUSDT": [],
-    "THEUSDT": [],
+    "THEUSDT": [
+      1795939200000
+    ],
     "TIAUSDT": [],
     "TKOUSDT": [],
     "TLMUSDT": [],
@@ -5958,7 +5956,8 @@
     "BIGTIMEUSDT": [],
     "BIOUSDT": [],
     "BLURUSDT": [
-      1795780800000
+      1795780800000,
+      1795939200000
     ],
     "BMNRBUSDT": [
       1795190400000
@@ -6976,9 +6975,9 @@
     "buy:RIFUSDT:1795896000000:2",
     "buy:MMTUSDT:1795924800000:2"
   ],
-  "cycles": 159,
+  "cycles": 160,
   "messages_sent": 374,
-  "last_cycle_ms": 1795956816327,
+  "last_cycle_ms": 1795968236075,
   "daily_report_nw4h": {
     "last_report_day": "2026-11-28",
     "reported_trade_keys": [
