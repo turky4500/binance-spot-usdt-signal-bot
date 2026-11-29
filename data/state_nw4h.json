@@ -4086,7 +4086,9 @@
     "JSTUSDT": [],
     "JTOUSDT": [],
     "JUPUSDT": [],
-    "JUVUSDT": [],
+    "JUVUSDT": [
+      1795910400000
+    ],
     "KAIAUSDT": [],
     "KAITOUSDT": [],
     "KATUSDT": [],
@@ -4209,9 +4211,7 @@
     "RESOLVUSDT": [],
     "REUSDT": [],
     "REZUSDT": [],
-    "RIFUSDT": [
-      1795896000000
-    ],
+    "RIFUSDT": [],
     "RKLBBUSDT": [],
     "RLCUSDT": [],
     "ROBOUSDT": [],
@@ -4222,9 +4222,7 @@
     "RUNEUSDT": [],
     "RVNUSDT": [],
     "SAGAUSDT": [],
-    "SAHARAUSDT": [
-      1795896000000
-    ],
+    "SAHARAUSDT": [],
     "SANDUSDT": [],
     "SANTOSUSDT": [],
     "SAPIENUSDT": [],
@@ -4624,7 +4622,9 @@
     "NEWTUSDT": [],
     "NEXOUSDT": [],
     "NFLXBUSDT": [],
-    "NIGHTUSDT": [],
+    "NIGHTUSDT": [
+      1795910400000
+    ],
     "NILUSDT": [],
     "NMRUSDT": [],
     "NOKBUSDT": [],
@@ -4703,9 +4703,7 @@
     "SCRUSDT": [],
     "SCUSDT": [],
     "SEIUSDT": [],
-    "SENTUSDT": [
-      1795896000000
-    ],
+    "SENTUSDT": [],
     "SFPUSDT": [],
     "SHELLUSDT": [],
     "SHIBUSDT": [],
@@ -6167,7 +6165,8 @@
     "JUPUSDT": [],
     "JUVUSDT": [
       1795176000000,
-      1795190400000
+      1795190400000,
+      1795910400000
     ],
     "KAIAUSDT": [],
     "KAITOUSDT": [],
@@ -6969,9 +6968,9 @@
     "buy:PORTALUSDT:1795824000000:1",
     "buy:RIFUSDT:1795896000000:2"
   ],
-  "cycles": 156,
+  "cycles": 157,
   "messages_sent": 373,
-  "last_cycle_ms": 1795925019674,
+  "last_cycle_ms": 1795939419844,
   "daily_report_nw4h": {
     "last_report_day": "2026-11-28",
     "reported_trade_keys": [
