@@ -4036,7 +4036,9 @@
     "FUSDT": [],
     "GALAUSDT": [],
     "GASUSDT": [],
-    "GENIUSUSDT": [],
+    "GENIUSUSDT": [
+      1795881600000
+    ],
     "GIGGLEUSDT": [],
     "GLMRUSDT": [],
     "GLMUSDT": [],
@@ -4221,7 +4223,7 @@
     "RVNUSDT": [],
     "SAGAUSDT": [],
     "SAHARAUSDT": [
-      1795867200000
+      1795881600000
     ],
     "SANDUSDT": [],
     "SANTOSUSDT": [],
@@ -4471,9 +4473,7 @@
     "DEXEUSDT": [],
     "DGBUSDT": [],
     "DIAUSDT": [],
-    "DODOUSDT": [
-      1795867200000
-    ],
+    "DODOUSDT": [],
     "DOGEUSDT": [],
     "DOGSUSDT": [],
     "DOLOUSDT": [],
@@ -4580,7 +4580,9 @@
     "LDOUSDT": [],
     "LINEAUSDT": [],
     "LINKUSDT": [],
-    "LISTAUSDT": [],
+    "LISTAUSDT": [
+      1795881600000
+    ],
     "LITEBUSDT": [],
     "LPTUSDT": [],
     "LQTYUSDT": [],
@@ -4646,7 +4648,9 @@
     "ORCLBUSDT": [],
     "ORDIUSDT": [],
     "OSMOUSDT": [],
-    "PARTIUSDT": [],
+    "PARTIUSDT": [
+      1795881600000
+    ],
     "PAXGUSDT": [],
     "PENDLEUSDT": [],
     "PENGUUSDT": [],
@@ -6394,7 +6398,8 @@
     "SAGAUSDT": [],
     "SAHARAUSDT": [
       1795838400000,
-      1795867200000
+      1795867200000,
+      1795881600000
     ],
     "SANDUSDT": [],
     "SANTOSUSDT": [],
@@ -6963,9 +6968,9 @@
     "buy:BLURUSDT:1795824000000:1",
     "buy:PORTALUSDT:1795824000000:1"
   ],
-  "cycles": 153,
+  "cycles": 154,
   "messages_sent": 372,
-  "last_cycle_ms": 1795896226535,
+  "last_cycle_ms": 1795910621111,
   "daily_report_nw4h": {
     "last_report_day": "2026-11-28",
     "reported_trade_keys": [
