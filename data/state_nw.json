@@ -21,14 +21,8 @@
       "last_entry_price": 0.1489
     },
     "ADXUSDT": {
-      "position": {
-        "entry_price": 0.0415,
-        "entry_time": 1795845600000,
-        "signal_bar_time": 1795842000000,
-        "signal_price": 0.0414,
-        "entry_count": 2
-      },
-      "entry_count": 2,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1795849200000,
       "last_entry_price": 0.0414
     },
@@ -3411,14 +3405,8 @@
       "last_entry_price": 0.0287
     },
     "TKOUSDT": {
-      "position": {
-        "entry_price": 0.0368,
-        "entry_time": 1795431600000,
-        "signal_bar_time": 1795428000000,
-        "signal_price": 0.0364,
-        "entry_count": 1
-      },
-      "entry_count": 1,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1795428000000,
       "last_entry_price": 0.0368
     },
@@ -3941,7 +3929,9 @@
     "EULUSDT": [],
     "EWYBUSDT": [],
     "FETUSDT": [],
-    "FFUSDT": [],
+    "FFUSDT": [
+      1795975200000
+    ],
     "FIDAUSDT": [],
     "FILUSDT": [],
     "FLNCBUSDT": [],
@@ -4205,9 +4195,7 @@
     "TAOUSDT": [],
     "TFUELUSDT": [],
     "THETAUSDT": [],
-    "THEUSDT": [
-      1795971600000
-    ],
+    "THEUSDT": [],
     "TIAUSDT": [],
     "TKOUSDT": [],
     "TLMUSDT": [],
@@ -4300,11 +4288,15 @@
     "AAVEUSDT": [],
     "ACEUSDT": [],
     "ACHUSDT": [],
-    "ACMUSDT": [],
+    "ACMUSDT": [
+      1795975200000
+    ],
     "ACTUSDT": [],
     "ADAUSDT": [],
     "ADBEBUSDT": [],
-    "ADXUSDT": [],
+    "ADXUSDT": [
+      1795975200000
+    ],
     "AEROUSDT": [],
     "AEVOUSDT": [],
     "AGLDUSDT": [],
@@ -4332,7 +4324,9 @@
     "ARKMUSDT": [],
     "ARKUSDT": [],
     "ARMBUSDT": [],
-    "ARPAUSDT": [],
+    "ARPAUSDT": [
+      1795975200000
+    ],
     "ARUSDT": [],
     "ASMLBUSDT": [],
     "ASRUSDT": [],
@@ -4405,7 +4399,9 @@
     "COMPUSDT": [],
     "COOKIEUSDT": [],
     "COTIUSDT": [],
-    "COWUSDT": [],
+    "COWUSDT": [
+      1795975200000
+    ],
     "CRCLBUSDT": [],
     "CRDOBUSDT": [],
     "CRMBUSDT": [],
@@ -4420,7 +4416,9 @@
     "CYBERUSDT": [],
     "CYPHBUSDT": [],
     "DASHUSDT": [],
-    "DCRUSDT": [],
+    "DCRUSDT": [
+      1795975200000
+    ],
     "DELLBUSDT": [],
     "DEXEUSDT": [],
     "DGBUSDT": [],
@@ -4433,9 +4431,7 @@
     "DOTUSDT": [],
     "DRAMBUSDT": [],
     "DUSKUSDT": [],
-    "DYDXUSDT": [
-      1795971600000
-    ],
+    "DYDXUSDT": [],
     "DYMUSDT": [],
     "EDENUSDT": [],
     "EDUUSDT": [],
@@ -4460,9 +4456,7 @@
     "FLOKIUSDT": [],
     "FLOWUSDT": [],
     "FLUXUSDT": [],
-    "FOGOUSDT": [
-      1795971600000
-    ],
+    "FOGOUSDT": [],
     "FORMUSDT": [],
     "FRAXUSDT": [],
     "FTTUSDT": [],
@@ -4522,9 +4516,13 @@
     "JASMYUSDT": [],
     "JOEUSDT": [],
     "JPMBUSDT": [],
-    "JSTUSDT": [],
+    "JSTUSDT": [
+      1795975200000
+    ],
     "JTOUSDT": [],
-    "JUPUSDT": [],
+    "JUPUSDT": [
+      1795975200000
+    ],
     "JUVUSDT": [],
     "KAIAUSDT": [],
     "KAITOUSDT": [],
@@ -4607,9 +4605,7 @@
     "ONTUSDT": [],
     "OPENUSDT": [],
     "OPGUSDT": [],
-    "OPNUSDT": [
-      1795971600000
-    ],
+    "OPNUSDT": [],
     "OPUSDT": [],
     "ORCAUSDT": [],
     "ORCLBUSDT": [],
@@ -4657,9 +4653,7 @@
     "RESOLVUSDT": [],
     "REUSDT": [],
     "REZUSDT": [],
-    "RIFUSDT": [
-      1795971600000
-    ],
+    "RIFUSDT": [],
     "RKLBBUSDT": [],
     "RLCUSDT": [],
     "ROBOUSDT": [],
@@ -4673,11 +4667,11 @@
     "SAGAUSDT": [],
     "SAHARAUSDT": [],
     "SANDUSDT": [],
-    "SANTOSUSDT": [],
-    "SAPIENUSDT": [],
-    "SCRUSDT": [
-      1795971600000
+    "SANTOSUSDT": [
+      1795975200000
     ],
+    "SAPIENUSDT": [],
+    "SCRUSDT": [],
     "SCUSDT": [],
     "SECZBUSDT": [],
     "SEIUSDT": [],
@@ -4727,12 +4721,12 @@
     "THETAUSDT": [],
     "THEUSDT": [],
     "TIAUSDT": [],
-    "TKOUSDT": [],
+    "TKOUSDT": [
+      1795975200000
+    ],
     "TLMUSDT": [],
     "TNSRUSDT": [],
-    "TOWNSUSDT": [
-      1795971600000
-    ],
+    "TOWNSUSDT": [],
     "TQQQBUSDT": [],
     "TRBUSDT": [],
     "TREEUSDT": [],
@@ -4740,9 +4734,7 @@
     "TRXUSDT": [],
     "TSLABUSDT": [],
     "TSMBUSDT": [],
-    "TSTUSDT": [
-      1795971600000
-    ],
+    "TSTUSDT": [],
     "TURBOUSDT": [],
     "TURTLEUSDT": [],
     "TUSDT": [],
@@ -4766,7 +4758,9 @@
     "WCTUSDT": [],
     "WDCBUSDT": [],
     "WENBUSDT": [],
-    "WIFUSDT": [],
+    "WIFUSDT": [
+      1795975200000
+    ],
     "WINUSDT": [],
     "WLDUSDT": [],
     "WLFIUSDT": [],
@@ -8863,7 +8857,8 @@
       1795230000000
     ],
     "FFUSDT": [
-      1795806000000
+      1795806000000,
+      1795975200000
     ],
     "FIDAUSDT": [
       1794664800000,
@@ -10548,8 +10543,6 @@
     ]
   },
   "sent": [
-    "exit:PROMUSDT:1795428000000",
-    "buy:TKOUSDT:1795428000000:1",
     "buy:AIGENSYNUSDT:1795431600000:1",
     "exit:DCRUSDT:1795431600000",
     "exit:CYBERUSDT:1795435200000",
@@ -10947,11 +10940,13 @@
     "exit:SANTOSUSDT:1795968000000",
     "exit:FOGOUSDT:1795971600000",
     "exit:OPNUSDT:1795971600000",
-    "exit:TOWNSUSDT:1795971600000"
+    "exit:TOWNSUSDT:1795971600000",
+    "exit:ADXUSDT:1795975200000",
+    "exit:TKOUSDT:1795975200000"
   ],
-  "cycles": 1136,
-  "messages_sent": 3055,
-  "last_cycle_ms": 1795979420686,
+  "cycles": 1137,
+  "messages_sent": 3057,
+  "last_cycle_ms": 1795982632952,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
