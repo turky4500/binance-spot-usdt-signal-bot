@@ -2840,11 +2840,11 @@
         "entry_time": 1795233600000,
         "signal_bar_time": 1795219200000,
         "signal_price": 0.0456,
-        "entry_count": 1
+        "entry_count": 2
       },
-      "entry_count": 1,
-      "last_buy_bar": 1795219200000,
-      "last_entry_price": 0.0463
+      "entry_count": 2,
+      "last_buy_bar": 1795896000000,
+      "last_entry_price": 0.0346
     },
     "RKLBBUSDT": {
       "position": null,
@@ -4036,9 +4036,7 @@
     "FUSDT": [],
     "GALAUSDT": [],
     "GASUSDT": [],
-    "GENIUSUSDT": [
-      1795881600000
-    ],
+    "GENIUSUSDT": [],
     "GIGGLEUSDT": [],
     "GLMRUSDT": [],
     "GLMUSDT": [],
@@ -4211,7 +4209,9 @@
     "RESOLVUSDT": [],
     "REUSDT": [],
     "REZUSDT": [],
-    "RIFUSDT": [],
+    "RIFUSDT": [
+      1795896000000
+    ],
     "RKLBBUSDT": [],
     "RLCUSDT": [],
     "ROBOUSDT": [],
@@ -4223,7 +4223,7 @@
     "RVNUSDT": [],
     "SAGAUSDT": [],
     "SAHARAUSDT": [
-      1795881600000
+      1795896000000
     ],
     "SANDUSDT": [],
     "SANTOSUSDT": [],
@@ -4580,9 +4580,7 @@
     "LDOUSDT": [],
     "LINEAUSDT": [],
     "LINKUSDT": [],
-    "LISTAUSDT": [
-      1795881600000
-    ],
+    "LISTAUSDT": [],
     "LITEBUSDT": [],
     "LPTUSDT": [],
     "LQTYUSDT": [],
@@ -4648,9 +4646,7 @@
     "ORCLBUSDT": [],
     "ORDIUSDT": [],
     "OSMOUSDT": [],
-    "PARTIUSDT": [
-      1795881600000
-    ],
+    "PARTIUSDT": [],
     "PAXGUSDT": [],
     "PENDLEUSDT": [],
     "PENGUUSDT": [],
@@ -4707,7 +4703,9 @@
     "SCRUSDT": [],
     "SCUSDT": [],
     "SEIUSDT": [],
-    "SENTUSDT": [],
+    "SENTUSDT": [
+      1795896000000
+    ],
     "SFPUSDT": [],
     "SHELLUSDT": [],
     "SHIBUSDT": [],
@@ -5569,7 +5567,8 @@
     "REUSDT": [],
     "REZUSDT": [],
     "RIFUSDT": [
-      1795219200000
+      1795219200000,
+      1795896000000
     ],
     "RKLBBUSDT": [],
     "RLCUSDT": [],
@@ -6399,7 +6398,8 @@
     "SAHARAUSDT": [
       1795838400000,
       1795867200000,
-      1795881600000
+      1795881600000,
+      1795896000000
     ],
     "SANDUSDT": [],
     "SANTOSUSDT": [],
@@ -6966,11 +6966,12 @@
     "exit:ACEUSDT:1795809600000",
     "exit:ACTUSDT:1795809600000",
     "buy:BLURUSDT:1795824000000:1",
-    "buy:PORTALUSDT:1795824000000:1"
+    "buy:PORTALUSDT:1795824000000:1",
+    "buy:RIFUSDT:1795896000000:2"
   ],
-  "cycles": 155,
-  "messages_sent": 372,
-  "last_cycle_ms": 1795914021605,
+  "cycles": 156,
+  "messages_sent": 373,
+  "last_cycle_ms": 1795925019674,
   "daily_report_nw4h": {
     "last_report_day": "2026-11-28",
     "reported_trade_keys": [
