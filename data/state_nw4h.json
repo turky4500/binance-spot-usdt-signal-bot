@@ -3948,9 +3948,7 @@
     "BICOUSDT": [],
     "BIGTIMEUSDT": [],
     "BIOUSDT": [],
-    "BLURUSDT": [
-      1795939200000
-    ],
+    "BLURUSDT": [],
     "BMNRBUSDT": [],
     "BMTUSDT": [],
     "BNBUSDT": [],
@@ -4101,9 +4099,7 @@
     "KORUBUSDT": [],
     "KSMUSDT": [],
     "LAUSDT": [],
-    "LAYERUSDT": [
-      1795939200000
-    ],
+    "LAYERUSDT": [],
     "LAZIOUSDT": [],
     "LDOUSDT": [],
     "LINEAUSDT": [],
@@ -4255,7 +4251,9 @@
     "SPELLUSDT": [],
     "SPKUSDT": [],
     "SPYBUSDT": [],
-    "SSVUSDT": [],
+    "SSVUSDT": [
+      1795953600000
+    ],
     "STEEMUSDT": [],
     "STOUSDT": [],
     "STRAXUSDT": [],
@@ -4744,9 +4742,7 @@
     "TAOUSDT": [],
     "TFUELUSDT": [],
     "THETAUSDT": [],
-    "THEUSDT": [
-      1795939200000
-    ],
+    "THEUSDT": [],
     "TIAUSDT": [],
     "TKOUSDT": [],
     "TLMUSDT": [],
@@ -6457,7 +6453,9 @@
       1794916800000,
       1795104000000
     ],
-    "SSVUSDT": [],
+    "SSVUSDT": [
+      1795953600000
+    ],
     "STEEMUSDT": [],
     "STOUSDT": [
       1795176000000
@@ -6975,9 +6973,9 @@
     "buy:RIFUSDT:1795896000000:2",
     "buy:MMTUSDT:1795924800000:2"
   ],
-  "cycles": 160,
+  "cycles": 161,
   "messages_sent": 374,
-  "last_cycle_ms": 1795968236075,
+  "last_cycle_ms": 1795982626550,
   "daily_report_nw4h": {
     "last_report_day": "2026-11-28",
     "reported_trade_keys": [
