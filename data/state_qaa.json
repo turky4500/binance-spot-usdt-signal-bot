@@ -191,43 +191,26 @@
     "HOTUSDT": 1794182400000,
     "HAEDALUSDT": 1794528000000,
     "MMTUSDT": 1795564800000,
-    "LISTAUSDT": 1795910400000
+    "LISTAUSDT": 1795910400000,
+    "KITEUSDT": 1795996800000
   },
   "open_trades": {
     "JSTUSDT": {
       "trade_id": "JSTUSDT-1793577600000",
       "symbol": "JSTUSDT",
       "entry_price": 0.14037,
-      "stop_price": 0.1429772,
+      "stop_price": 0.1450288,
       "pivot_stop": 0.13515,
       "target_price": 0.15081,
       "stop_dist_pct": 3.7187433212224854,
       "size_suggest_pct": 0.26890804597701135,
       "entry_time": 1793663999999,
       "entry_bar_open_time": 1793577600000,
-      "last_check_ms": 1796000640000,
-      "peak_price": 0.15541,
-      "last_stop_alert_price": 0.1429772,
-      "stop_updates_count": 5,
+      "last_check_ms": 1796032080000,
+      "peak_price": 0.15764,
+      "last_stop_alert_price": 0.1445964,
+      "stop_updates_count": 6,
       "halal_verdict": "⛔ غير مباح",
-      "silent": true
-    },
-    "KITEUSDT": {
-      "trade_id": "KITEUSDT-1795651200000",
-      "symbol": "KITEUSDT",
-      "entry_price": 0.1438,
-      "stop_price": 0.13459600000000002,
-      "pivot_stop": 0.1325,
-      "target_price": 0.16640000000000002,
-      "stop_dist_pct": 7.858136300417248,
-      "size_suggest_pct": 0.12725663716814156,
-      "entry_time": 1795737599999,
-      "entry_bar_open_time": 1795651200000,
-      "last_check_ms": 1796000640000,
-      "peak_price": 0.1463,
-      "last_stop_alert_price": 0.13459600000000002,
-      "stop_updates_count": 1,
-      "halal_verdict": "ℹ️ لا يوجد حكم",
       "silent": true
     }
   },
@@ -4711,6 +4694,16 @@
       "type": "stop_alert",
       "symbol": "JSTUSDT",
       "time_ms": 1795981259999
+    },
+    {
+      "type": "stop_alert",
+      "symbol": "JSTUSDT",
+      "time_ms": 1796021039999
+    },
+    {
+      "type": "exit_loss",
+      "symbol": "KITEUSDT",
+      "time_ms": 1796002619999
     }
   ],
   "daily_report": {
