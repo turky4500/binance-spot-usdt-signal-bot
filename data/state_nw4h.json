@@ -656,11 +656,11 @@
         "entry_time": 1795838400000,
         "signal_bar_time": 1795824000000,
         "signal_price": 0.00669,
-        "entry_count": 1
+        "entry_count": 2
       },
-      "entry_count": 1,
-      "last_buy_bar": 1795824000000,
-      "last_entry_price": 0.00683
+      "entry_count": 2,
+      "last_buy_bar": 1795996800000,
+      "last_entry_price": 0.00401
     },
     "BMNRBUSDT": {
       "position": {
@@ -3948,7 +3948,9 @@
     "BICOUSDT": [],
     "BIGTIMEUSDT": [],
     "BIOUSDT": [],
-    "BLURUSDT": [],
+    "BLURUSDT": [
+      1795996800000
+    ],
     "BMNRBUSDT": [],
     "BMTUSDT": [],
     "BNBUSDT": [],
@@ -4093,7 +4095,9 @@
     "KAVAUSDT": [],
     "KERNELUSDT": [],
     "KGSTUSDT": [],
-    "KITEUSDT": [],
+    "KITEUSDT": [
+      1795996800000
+    ],
     "KMNOUSDT": [],
     "KNCUSDT": [],
     "KORUBUSDT": [],
@@ -4491,7 +4495,9 @@
     "ETCUSDT": [],
     "ETHFIUSDT": [],
     "ETHUSDT": [],
-    "EULUSDT": [],
+    "EULUSDT": [
+      1795996800000
+    ],
     "EWYBUSDT": [],
     "FETUSDT": [],
     "FFUSDT": [],
@@ -4516,12 +4522,8 @@
     "GMEBUSDT": [],
     "GMTUSDT": [],
     "GMXUSDT": [],
-    "GNOUSDT": [
-      1795982400000
-    ],
-    "GNSUSDT": [
-      1795982400000
-    ],
+    "GNOUSDT": [],
+    "GNSUSDT": [],
     "GOOGLBUSDT": [],
     "GPSUSDT": [],
     "GRAMUSDT": [],
@@ -4559,7 +4561,9 @@
     "IRENBUSDT": [],
     "JASMYUSDT": [],
     "JOEUSDT": [],
-    "JSTUSDT": [],
+    "JSTUSDT": [
+      1795996800000
+    ],
     "JTOUSDT": [],
     "JUPUSDT": [],
     "JUVUSDT": [],
@@ -4794,9 +4798,7 @@
     "XTZUSDT": [],
     "XVGUSDT": [],
     "XVSUSDT": [],
-    "YBUSDT": [
-      1795982400000
-    ],
+    "YBUSDT": [],
     "YFIUSDT": [],
     "YGGUSDT": [],
     "ZAMAUSDT": [],
@@ -4997,7 +4999,8 @@
       1794686400000
     ],
     "BLURUSDT": [
-      1795824000000
+      1795824000000,
+      1795996800000
     ],
     "BMNRBUSDT": [
       1795219200000
@@ -6181,7 +6184,9 @@
     ],
     "KERNELUSDT": [],
     "KGSTUSDT": [],
-    "KITEUSDT": [],
+    "KITEUSDT": [
+      1795996800000
+    ],
     "KMNOUSDT": [],
     "KNCUSDT": [],
     "KORUBUSDT": [],
@@ -6978,11 +6983,12 @@
     "buy:RIFUSDT:1795896000000:2",
     "buy:MMTUSDT:1795924800000:2",
     "exit:JSTUSDT:1795968000000",
-    "buy:SSVUSDT:1795968000000:1"
+    "buy:SSVUSDT:1795968000000:1",
+    "buy:BLURUSDT:1795996800000:2"
   ],
-  "cycles": 165,
-  "messages_sent": 376,
-  "last_cycle_ms": 1796017690772,
+  "cycles": 166,
+  "messages_sent": 377,
+  "last_cycle_ms": 1796025823078,
   "daily_report_nw4h": {
     "last_report_day": "2026-11-29",
     "reported_trade_keys": [
