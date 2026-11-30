@@ -1779,14 +1779,8 @@
       "last_entry_price": 0.0
     },
     "JSTUSDT": {
-      "position": {
-        "entry_price": 0.14433,
-        "entry_time": 1795262400000,
-        "signal_bar_time": 1795248000000,
-        "signal_price": 0.13952,
-        "entry_count": 1
-      },
-      "entry_count": 1,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1795248000000,
       "last_entry_price": 0.14433
     },
@@ -3177,10 +3171,16 @@
       "last_entry_price": 0.0
     },
     "SSVUSDT": {
-      "position": null,
-      "entry_count": 0,
-      "last_buy_bar": 1795219200000,
-      "last_entry_price": 1.556
+      "position": {
+        "entry_price": 2.401,
+        "entry_time": 1795982400000,
+        "signal_bar_time": 1795968000000,
+        "signal_price": 2.356,
+        "entry_count": 1
+      },
+      "entry_count": 1,
+      "last_buy_bar": 1795968000000,
+      "last_entry_price": 2.401
     },
     "STEEMUSDT": {
       "position": null,
@@ -4252,7 +4252,7 @@
     "SPKUSDT": [],
     "SPYBUSDT": [],
     "SSVUSDT": [
-      1795953600000
+      1795968000000
     ],
     "STEEMUSDT": [],
     "STOUSDT": [],
@@ -4557,7 +4557,9 @@
     "IRENBUSDT": [],
     "JASMYUSDT": [],
     "JOEUSDT": [],
-    "JSTUSDT": [],
+    "JSTUSDT": [
+      1795968000000
+    ],
     "JTOUSDT": [],
     "JUPUSDT": [],
     "JUVUSDT": [],
@@ -4686,7 +4688,9 @@
     "RIFUSDT": [],
     "RKLBBUSDT": [],
     "RLCUSDT": [],
-    "ROBOUSDT": [],
+    "ROBOUSDT": [
+      1795968000000
+    ],
     "RONINUSDT": [],
     "ROSEUSDT": [],
     "RPLUSDT": [],
@@ -5654,7 +5658,8 @@
     "SPYBUSDT": [],
     "SSVUSDT": [
       1795176000000,
-      1795219200000
+      1795219200000,
+      1795968000000
     ],
     "STEEMUSDT": [],
     "STOUSDT": [
@@ -6971,11 +6976,13 @@
     "buy:BLURUSDT:1795824000000:1",
     "buy:PORTALUSDT:1795824000000:1",
     "buy:RIFUSDT:1795896000000:2",
-    "buy:MMTUSDT:1795924800000:2"
+    "buy:MMTUSDT:1795924800000:2",
+    "exit:JSTUSDT:1795968000000",
+    "buy:SSVUSDT:1795968000000:1"
   ],
-  "cycles": 162,
-  "messages_sent": 374,
-  "last_cycle_ms": 1795991198727,
+  "cycles": 163,
+  "messages_sent": 376,
+  "last_cycle_ms": 1795997016637,
   "daily_report_nw4h": {
     "last_report_day": "2026-11-29",
     "reported_trade_keys": [
