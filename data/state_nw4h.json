@@ -3997,7 +3997,9 @@
     "DEXEUSDT": [],
     "DGBUSDT": [],
     "DIAUSDT": [],
-    "DODOUSDT": [],
+    "DODOUSDT": [
+      1796025600000
+    ],
     "DOGEUSDT": [],
     "DOGSUSDT": [],
     "DOLOUSDT": [],
@@ -4014,9 +4016,7 @@
     "ENJUSDT": [],
     "ENSOUSDT": [],
     "ENSUSDT": [],
-    "ERAUSDT": [
-      1796011200000
-    ],
+    "ERAUSDT": [],
     "ESPUSDT": [],
     "ETCUSDT": [],
     "ETHFIUSDT": [],
@@ -4024,7 +4024,9 @@
     "EULUSDT": [],
     "EWYBUSDT": [],
     "FETUSDT": [],
-    "FFUSDT": [],
+    "FFUSDT": [
+      1796025600000
+    ],
     "FIDAUSDT": [],
     "FILUSDT": [],
     "FLNCBUSDT": [],
@@ -4057,7 +4059,7 @@
     "GUNUSDT": [],
     "GUSDT": [],
     "HAEDALUSDT": [
-      1796011200000
+      1796025600000
     ],
     "HBARUSDT": [],
     "HEIUSDT": [],
@@ -4098,7 +4100,7 @@
     "KERNELUSDT": [],
     "KGSTUSDT": [],
     "KITEUSDT": [
-      1796011200000
+      1796025600000
     ],
     "KMNOUSDT": [],
     "KNCUSDT": [],
@@ -4169,9 +4171,7 @@
     "ONGUSDT": [],
     "ONTUSDT": [],
     "OPENUSDT": [],
-    "OPGUSDT": [
-      1796011200000
-    ],
+    "OPGUSDT": [],
     "OPNUSDT": [],
     "OPUSDT": [],
     "ORCAUSDT": [],
@@ -4191,9 +4191,7 @@
     "PNUTUSDT": [],
     "POLUSDT": [],
     "POLYXUSDT": [],
-    "PORTALUSDT": [
-      1796011200000
-    ],
+    "PORTALUSDT": [],
     "PORTOUSDT": [],
     "POWRUSDT": [],
     "PROMUSDT": [],
@@ -4351,9 +4349,7 @@
   },
   "prev_sell_bars": {
     "0GUSDT": [],
-    "1000CATUSDT": [
-      1796011200000
-    ],
+    "1000CATUSDT": [],
     "1000CHEEMSUSDT": [],
     "1000SATSUSDT": [],
     "1INCHUSDT": [],
@@ -4691,7 +4687,9 @@
     "RENDERUSDT": [],
     "REQUSDT": [],
     "RESOLVUSDT": [],
-    "REUSDT": [],
+    "REUSDT": [
+      1796025600000
+    ],
     "REZUSDT": [],
     "RIFUSDT": [],
     "RKLBBUSDT": [],
@@ -6133,7 +6131,8 @@
     "GUNUSDT": [],
     "GUSDT": [],
     "HAEDALUSDT": [
-      1796011200000
+      1796011200000,
+      1796025600000
     ],
     "HBARUSDT": [],
     "HEIUSDT": [],
@@ -6194,7 +6193,8 @@
     "KGSTUSDT": [],
     "KITEUSDT": [
       1795996800000,
-      1796011200000
+      1796011200000,
+      1796025600000
     ],
     "KMNOUSDT": [],
     "KNCUSDT": [],
@@ -6999,9 +6999,9 @@
     "buy:ERAUSDT:1796011200000:2",
     "buy:PORTALUSDT:1796011200000:2"
   ],
-  "cycles": 167,
+  "cycles": 168,
   "messages_sent": 379,
-  "last_cycle_ms": 1796040220792,
+  "last_cycle_ms": 1796054635473,
   "daily_report_nw4h": {
     "last_report_day": "2026-11-29",
     "reported_trade_keys": [
