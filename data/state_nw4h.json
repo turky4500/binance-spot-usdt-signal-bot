@@ -1226,11 +1226,11 @@
         "entry_time": 1794700800000,
         "signal_bar_time": 1794686400000,
         "signal_price": 0.0685,
-        "entry_count": 1
+        "entry_count": 2
       },
-      "entry_count": 1,
-      "last_buy_bar": 1794686400000,
-      "last_entry_price": 0.0723
+      "entry_count": 2,
+      "last_buy_bar": 1796011200000,
+      "last_entry_price": 0.0594
     },
     "ESPUSDT": {
       "position": null,
@@ -2624,11 +2624,11 @@
         "entry_time": 1795838400000,
         "signal_bar_time": 1795824000000,
         "signal_price": 0.0163,
-        "entry_count": 1
+        "entry_count": 2
       },
-      "entry_count": 1,
-      "last_buy_bar": 1795824000000,
-      "last_entry_price": 0.01638
+      "entry_count": 2,
+      "last_buy_bar": 1796011200000,
+      "last_entry_price": 0.0129
     },
     "PORTOUSDT": {
       "position": {
@@ -3948,9 +3948,7 @@
     "BICOUSDT": [],
     "BIGTIMEUSDT": [],
     "BIOUSDT": [],
-    "BLURUSDT": [
-      1795996800000
-    ],
+    "BLURUSDT": [],
     "BMNRBUSDT": [],
     "BMTUSDT": [],
     "BNBUSDT": [],
@@ -4016,7 +4014,9 @@
     "ENJUSDT": [],
     "ENSOUSDT": [],
     "ENSUSDT": [],
-    "ERAUSDT": [],
+    "ERAUSDT": [
+      1796011200000
+    ],
     "ESPUSDT": [],
     "ETCUSDT": [],
     "ETHFIUSDT": [],
@@ -4056,7 +4056,9 @@
     "GTCUSDT": [],
     "GUNUSDT": [],
     "GUSDT": [],
-    "HAEDALUSDT": [],
+    "HAEDALUSDT": [
+      1796011200000
+    ],
     "HBARUSDT": [],
     "HEIUSDT": [],
     "HEMIUSDT": [],
@@ -4096,7 +4098,7 @@
     "KERNELUSDT": [],
     "KGSTUSDT": [],
     "KITEUSDT": [
-      1795996800000
+      1796011200000
     ],
     "KMNOUSDT": [],
     "KNCUSDT": [],
@@ -4167,7 +4169,9 @@
     "ONGUSDT": [],
     "ONTUSDT": [],
     "OPENUSDT": [],
-    "OPGUSDT": [],
+    "OPGUSDT": [
+      1796011200000
+    ],
     "OPNUSDT": [],
     "OPUSDT": [],
     "ORCAUSDT": [],
@@ -4187,7 +4191,9 @@
     "PNUTUSDT": [],
     "POLUSDT": [],
     "POLYXUSDT": [],
-    "PORTALUSDT": [],
+    "PORTALUSDT": [
+      1796011200000
+    ],
     "PORTOUSDT": [],
     "POWRUSDT": [],
     "PROMUSDT": [],
@@ -4345,7 +4351,9 @@
   },
   "prev_sell_bars": {
     "0GUSDT": [],
-    "1000CATUSDT": [],
+    "1000CATUSDT": [
+      1796011200000
+    ],
     "1000CHEEMSUSDT": [],
     "1000SATSUSDT": [],
     "1INCHUSDT": [],
@@ -4495,9 +4503,7 @@
     "ETCUSDT": [],
     "ETHFIUSDT": [],
     "ETHUSDT": [],
-    "EULUSDT": [
-      1795996800000
-    ],
+    "EULUSDT": [],
     "EWYBUSDT": [],
     "FETUSDT": [],
     "FFUSDT": [],
@@ -4561,9 +4567,7 @@
     "IRENBUSDT": [],
     "JASMYUSDT": [],
     "JOEUSDT": [],
-    "JSTUSDT": [
-      1795996800000
-    ],
+    "JSTUSDT": [],
     "JTOUSDT": [],
     "JUPUSDT": [],
     "JUVUSDT": [],
@@ -5145,7 +5149,8 @@
       1794686400000
     ],
     "ERAUSDT": [
-      1794686400000
+      1794686400000,
+      1796011200000
     ],
     "ESPUSDT": [],
     "ETCUSDT": [
@@ -5515,7 +5520,8 @@
       1794686400000
     ],
     "PORTALUSDT": [
-      1795824000000
+      1795824000000,
+      1796011200000
     ],
     "PORTOUSDT": [
       1794528000000,
@@ -6126,7 +6132,9 @@
     "GTCUSDT": [],
     "GUNUSDT": [],
     "GUSDT": [],
-    "HAEDALUSDT": [],
+    "HAEDALUSDT": [
+      1796011200000
+    ],
     "HBARUSDT": [],
     "HEIUSDT": [],
     "HEMIUSDT": [],
@@ -6185,7 +6193,8 @@
     "KERNELUSDT": [],
     "KGSTUSDT": [],
     "KITEUSDT": [
-      1795996800000
+      1795996800000,
+      1796011200000
     ],
     "KMNOUSDT": [],
     "KNCUSDT": [],
@@ -6300,7 +6309,9 @@
     "ONGUSDT": [],
     "ONTUSDT": [],
     "OPENUSDT": [],
-    "OPGUSDT": [],
+    "OPGUSDT": [
+      1796011200000
+    ],
     "OPNUSDT": [],
     "OPUSDT": [],
     "ORCAUSDT": [],
@@ -6984,11 +6995,13 @@
     "buy:MMTUSDT:1795924800000:2",
     "exit:JSTUSDT:1795968000000",
     "buy:SSVUSDT:1795968000000:1",
-    "buy:BLURUSDT:1795996800000:2"
+    "buy:BLURUSDT:1795996800000:2",
+    "buy:ERAUSDT:1796011200000:2",
+    "buy:PORTALUSDT:1796011200000:2"
   ],
-  "cycles": 166,
-  "messages_sent": 377,
-  "last_cycle_ms": 1796025823078,
+  "cycles": 167,
+  "messages_sent": 379,
+  "last_cycle_ms": 1796040220792,
   "daily_report_nw4h": {
     "last_report_day": "2026-11-29",
     "reported_trade_keys": [
