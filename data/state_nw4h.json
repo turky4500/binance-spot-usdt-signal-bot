@@ -4251,9 +4251,7 @@
     "SPELLUSDT": [],
     "SPKUSDT": [],
     "SPYBUSDT": [],
-    "SSVUSDT": [
-      1795968000000
-    ],
+    "SSVUSDT": [],
     "STEEMUSDT": [],
     "STOUSDT": [],
     "STRAXUSDT": [],
@@ -4518,8 +4516,12 @@
     "GMEBUSDT": [],
     "GMTUSDT": [],
     "GMXUSDT": [],
-    "GNOUSDT": [],
-    "GNSUSDT": [],
+    "GNOUSDT": [
+      1795982400000
+    ],
+    "GNSUSDT": [
+      1795982400000
+    ],
     "GOOGLBUSDT": [],
     "GPSUSDT": [],
     "GRAMUSDT": [],
@@ -4557,9 +4559,7 @@
     "IRENBUSDT": [],
     "JASMYUSDT": [],
     "JOEUSDT": [],
-    "JSTUSDT": [
-      1795968000000
-    ],
+    "JSTUSDT": [],
     "JTOUSDT": [],
     "JUPUSDT": [],
     "JUVUSDT": [],
@@ -4688,9 +4688,7 @@
     "RIFUSDT": [],
     "RKLBBUSDT": [],
     "RLCUSDT": [],
-    "ROBOUSDT": [
-      1795968000000
-    ],
+    "ROBOUSDT": [],
     "RONINUSDT": [],
     "ROSEUSDT": [],
     "RPLUSDT": [],
@@ -4796,7 +4794,9 @@
     "XTZUSDT": [],
     "XVGUSDT": [],
     "XVSUSDT": [],
-    "YBUSDT": [],
+    "YBUSDT": [
+      1795982400000
+    ],
     "YFIUSDT": [],
     "YGGUSDT": [],
     "ZAMAUSDT": [],
@@ -6980,9 +6980,9 @@
     "exit:JSTUSDT:1795968000000",
     "buy:SSVUSDT:1795968000000:1"
   ],
-  "cycles": 163,
+  "cycles": 164,
   "messages_sent": 376,
-  "last_cycle_ms": 1795997016637,
+  "last_cycle_ms": 1796011425513,
   "daily_report_nw4h": {
     "last_report_day": "2026-11-29",
     "reported_trade_keys": [
