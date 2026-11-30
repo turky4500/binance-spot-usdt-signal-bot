@@ -1,5 +1,5 @@
 {
-  "last_processed_open_time": 1795824000000,
+  "last_processed_open_time": 1795910400000,
   "last_entry_bar_time": {
     "GTCUSDT": 1793404800000,
     "HUMAUSDT": 1793059200000,
@@ -198,17 +198,17 @@
       "trade_id": "JSTUSDT-1793577600000",
       "symbol": "JSTUSDT",
       "entry_price": 0.14037,
-      "stop_price": 0.1417812,
+      "stop_price": 0.1429772,
       "pivot_stop": 0.13515,
       "target_price": 0.15081,
       "stop_dist_pct": 3.7187433212224854,
       "size_suggest_pct": 0.26890804597701135,
       "entry_time": 1793663999999,
       "entry_bar_open_time": 1793577600000,
-      "last_check_ms": 1795978380000,
-      "peak_price": 0.15411,
-      "last_stop_alert_price": 0.14153280000000001,
-      "stop_updates_count": 4,
+      "last_check_ms": 1796000640000,
+      "peak_price": 0.15541,
+      "last_stop_alert_price": 0.1429772,
+      "stop_updates_count": 5,
       "halal_verdict": "⛔ غير مباح",
       "silent": true
     },
@@ -223,7 +223,7 @@
       "size_suggest_pct": 0.12725663716814156,
       "entry_time": 1795737599999,
       "entry_bar_open_time": 1795651200000,
-      "last_check_ms": 1795978380000,
+      "last_check_ms": 1796000640000,
       "peak_price": 0.1463,
       "last_stop_alert_price": 0.13459600000000002,
       "stop_updates_count": 1,
@@ -4706,6 +4706,11 @@
       "type": "stop_alert",
       "symbol": "JSTUSDT",
       "time_ms": 1795976339999
+    },
+    {
+      "type": "stop_alert",
+      "symbol": "JSTUSDT",
+      "time_ms": 1795981259999
     }
   ],
   "daily_report": {
