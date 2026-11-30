@@ -3826,7 +3826,9 @@
     "AXSUSDT": [],
     "AXTIBUSDT": [],
     "BABABUSDT": [],
-    "BABYUSDT": [],
+    "BABYUSDT": [
+      1796022000000
+    ],
     "BANANAS31USDT": [],
     "BANANAUSDT": [],
     "BANDUSDT": [],
@@ -3923,7 +3925,9 @@
     "EULUSDT": [],
     "EWYBUSDT": [],
     "FETUSDT": [],
-    "FFUSDT": [],
+    "FFUSDT": [
+      1796022000000
+    ],
     "FIDAUSDT": [],
     "FILUSDT": [],
     "FLNCBUSDT": [],
@@ -4074,7 +4078,9 @@
     "ONGUSDT": [],
     "ONTUSDT": [],
     "OPENUSDT": [],
-    "OPGUSDT": [],
+    "OPGUSDT": [
+      1796022000000
+    ],
     "OPNUSDT": [],
     "OPUSDT": [],
     "ORCAUSDT": [],
@@ -4498,9 +4504,7 @@
     "JASMYUSDT": [],
     "JOEUSDT": [],
     "JPMBUSDT": [],
-    "JSTUSDT": [
-      1796018400000
-    ],
+    "JSTUSDT": [],
     "JTOUSDT": [],
     "JUPUSDT": [],
     "JUVUSDT": [],
@@ -4533,9 +4537,7 @@
     "LUNCUSDT": [],
     "MAGICUSDT": [],
     "MANAUSDT": [],
-    "MANTAUSDT": [
-      1796018400000
-    ],
+    "MANTAUSDT": [],
     "MANTRAUSDT": [],
     "MARSCOINUSDT": [],
     "MASKUSDT": [],
@@ -4633,7 +4635,9 @@
     "RENDERUSDT": [],
     "REQUSDT": [],
     "RESOLVUSDT": [],
-    "REUSDT": [],
+    "REUSDT": [
+      1796022000000
+    ],
     "REZUSDT": [],
     "RIFUSDT": [],
     "RKLBBUSDT": [],
@@ -4657,7 +4661,9 @@
     "SEIUSDT": [],
     "SENTUSDT": [],
     "SFPUSDT": [],
-    "SHAZBUSDT": [],
+    "SHAZBUSDT": [
+      1796022000000
+    ],
     "SHELLUSDT": [],
     "SHIBUSDT": [],
     "SIGNUSDT": [],
@@ -4752,9 +4758,7 @@
     "XTZUSDT": [],
     "XVGUSDT": [],
     "XVSUSDT": [],
-    "YBUSDT": [
-      1796018400000
-    ],
+    "YBUSDT": [],
     "YFIUSDT": [],
     "YGGUSDT": [],
     "ZAMAUSDT": [],
@@ -8342,7 +8346,8 @@
       1794546000000
     ],
     "BABYUSDT": [
-      1794686400000
+      1794686400000,
+      1796022000000
     ],
     "BANANAS31USDT": [
       1794477600000,
@@ -8844,7 +8849,8 @@
       1795806000000,
       1795975200000,
       1795978800000,
-      1796007600000
+      1796007600000,
+      1796022000000
     ],
     "FIDAUSDT": [
       1794664800000,
@@ -9586,7 +9592,8 @@
       1795608000000,
       1795644000000,
       1795654800000,
-      1795996800000
+      1795996800000,
+      1796022000000
     ],
     "OPNUSDT": [
       1794679200000,
@@ -10936,9 +10943,9 @@
     "exit:KATUSDT:1796004000000",
     "exit:MANTAUSDT:1796004000000"
   ],
-  "cycles": 1162,
+  "cycles": 1163,
   "messages_sent": 3066,
-  "last_cycle_ms": 1796027619591,
+  "last_cycle_ms": 1796029424620,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
