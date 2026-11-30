@@ -4079,9 +4079,7 @@
     "POLUSDT": [],
     "POLYXUSDT": [],
     "PORTALUSDT": [],
-    "PORTOUSDT": [
-      1796058000000
-    ],
+    "PORTOUSDT": [],
     "POWRUSDT": [],
     "PROMUSDT": [],
     "PROVEUSDT": [],
@@ -4241,9 +4239,7 @@
     "币安人生USDT": [],
     "牛来USDT": [],
     "BOTBUSDT": [],
-    "BRKBBUSDT": [
-      1796058000000
-    ],
+    "BRKBBUSDT": [],
     "KSTRBUSDT": [],
     "TMFBUSDT": [],
     "VSTBUSDT": [],
@@ -4317,9 +4313,7 @@
     "AVNTUSDT": [],
     "AWEUSDT": [],
     "AXLUSDT": [],
-    "AXSUSDT": [
-      1796058000000
-    ],
+    "AXSUSDT": [],
     "AXTIBUSDT": [],
     "BABABUSDT": [],
     "BABYUSDT": [],
@@ -4330,9 +4324,7 @@
     "BARDUSDT": [],
     "BARUSDT": [],
     "BATUSDT": [],
-    "BBBUSDT": [
-      1796058000000
-    ],
+    "BBBUSDT": [],
     "BBUSDT": [],
     "BCHUSDT": [],
     "BEAMXUSDT": [],
@@ -4418,7 +4410,9 @@
     "ETCUSDT": [],
     "ETHFIUSDT": [],
     "ETHUSDT": [],
-    "EULUSDT": [],
+    "EULUSDT": [
+      1796061600000
+    ],
     "EWYBUSDT": [],
     "FETUSDT": [],
     "FFUSDT": [],
@@ -4620,13 +4614,9 @@
     "REQUSDT": [],
     "RESOLVUSDT": [],
     "REUSDT": [],
-    "REZUSDT": [
-      1796058000000
-    ],
+    "REZUSDT": [],
     "RIFUSDT": [],
-    "RKLBBUSDT": [
-      1796058000000
-    ],
+    "RKLBBUSDT": [],
     "RLCUSDT": [],
     "ROBOUSDT": [],
     "RONINUSDT": [],
@@ -4698,9 +4688,7 @@
     "TQQQBUSDT": [],
     "TRBUSDT": [],
     "TREEUSDT": [],
-    "TRUMPUSDT": [
-      1796058000000
-    ],
+    "TRUMPUSDT": [],
     "TRXUSDT": [],
     "TSLABUSDT": [],
     "TSMBUSDT": [],
@@ -4727,7 +4715,9 @@
     "WBTCUSDT": [],
     "WCTUSDT": [],
     "WDCBUSDT": [],
-    "WENBUSDT": [],
+    "WENBUSDT": [
+      1796061600000
+    ],
     "WIFUSDT": [],
     "WINUSDT": [],
     "WLDUSDT": [],
@@ -4765,7 +4755,9 @@
     "KSTRBUSDT": [],
     "TMFBUSDT": [],
     "VSTBUSDT": [],
-    "APPBUSDT": [],
+    "APPBUSDT": [
+      1796061600000
+    ],
     "BSPBUSDT": [],
     "GEVBUSDT": [],
     "SKDDBUSDT": [],
@@ -10950,9 +10942,9 @@
     "buy:SSVUSDT:1796050800000:4",
     "exit:AXSUSDT:1796058000000"
   ],
-  "cycles": 1184,
+  "cycles": 1185,
   "messages_sent": 3078,
-  "last_cycle_ms": 1796067219532,
+  "last_cycle_ms": 1796069044978,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
