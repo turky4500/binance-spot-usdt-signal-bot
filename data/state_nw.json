@@ -1437,14 +1437,8 @@
       "last_entry_price": 0.01783
     },
     "ZECUSDT": {
-      "position": {
-        "entry_price": 701.56,
-        "entry_time": 1795705200000,
-        "signal_bar_time": 1795701600000,
-        "signal_price": 693.73,
-        "entry_count": 1
-      },
-      "entry_count": 1,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1795701600000,
       "last_entry_price": 701.56
     },
@@ -3929,9 +3923,7 @@
     "GMTUSDT": [],
     "GMXUSDT": [],
     "GNOUSDT": [],
-    "GNSUSDT": [
-      1796072400000
-    ],
+    "GNSUSDT": [],
     "GOOGLBUSDT": [],
     "GPROBUSDT": [],
     "GPSUSDT": [],
@@ -4315,9 +4307,7 @@
     "AVNTUSDT": [],
     "AWEUSDT": [],
     "AXLUSDT": [],
-    "AXSUSDT": [
-      1796072400000
-    ],
+    "AXSUSDT": [],
     "AXTIBUSDT": [],
     "BABABUSDT": [],
     "BABYUSDT": [],
@@ -4328,9 +4318,7 @@
     "BARDUSDT": [],
     "BARUSDT": [],
     "BATUSDT": [],
-    "BBBUSDT": [
-      1796072400000
-    ],
+    "BBBUSDT": [],
     "BBUSDT": [],
     "BCHUSDT": [],
     "BEAMXUSDT": [],
@@ -4390,7 +4378,9 @@
     "DASHUSDT": [],
     "DCRUSDT": [],
     "DELLBUSDT": [],
-    "DEXEUSDT": [],
+    "DEXEUSDT": [
+      1796076000000
+    ],
     "DGBUSDT": [],
     "DIAUSDT": [],
     "DJTBUSDT": [],
@@ -4416,7 +4406,9 @@
     "ETCUSDT": [],
     "ETHFIUSDT": [],
     "ETHUSDT": [],
-    "EULUSDT": [],
+    "EULUSDT": [
+      1796076000000
+    ],
     "EWYBUSDT": [],
     "FETUSDT": [],
     "FFUSDT": [],
@@ -4520,9 +4512,7 @@
     "MAGICUSDT": [],
     "MANAUSDT": [],
     "MANTAUSDT": [],
-    "MANTRAUSDT": [
-      1796072400000
-    ],
+    "MANTRAUSDT": [],
     "MARSCOINUSDT": [],
     "MASKUSDT": [],
     "MAVUSDT": [],
@@ -4559,7 +4549,9 @@
     "NFLXBUSDT": [],
     "NIGHTUSDT": [],
     "NILUSDT": [],
-    "NMRUSDT": [],
+    "NMRUSDT": [
+      1796076000000
+    ],
     "NOKBUSDT": [],
     "NOMUSDT": [],
     "NOTUSDT": [],
@@ -4579,9 +4571,7 @@
     "ORCLBUSDT": [],
     "ORDIUSDT": [],
     "OSMOUSDT": [],
-    "PARTIUSDT": [
-      1796072400000
-    ],
+    "PARTIUSDT": [],
     "PAXGUSDT": [],
     "PDDBUSDT": [],
     "PENDLEUSDT": [],
@@ -4612,9 +4602,7 @@
     "QNTBUSDT": [],
     "QNTUSDT": [],
     "QQQBUSDT": [],
-    "QTUMUSDT": [
-      1796072400000
-    ],
+    "QTUMUSDT": [],
     "RADUSDT": [],
     "RAREUSDT": [],
     "RAYUSDT": [],
@@ -4747,7 +4735,9 @@
     "YGGUSDT": [],
     "ZAMAUSDT": [],
     "ZBTUSDT": [],
-    "ZECUSDT": [],
+    "ZECUSDT": [
+      1796076000000
+    ],
     "ZENUSDT": [],
     "ZILUSDT": [],
     "ZKCUSDT": [],
@@ -10552,7 +10542,6 @@
     ]
   },
   "sent": [
-    "exit:CAKEUSDT:1795438800000",
     "exit:CELOUSDT:1795438800000",
     "exit:CRCLBUSDT:1795438800000",
     "exit:CRWVBUSDT:1795438800000",
@@ -10951,11 +10940,12 @@
     "exit:GOOGLBUSDT:1796050800000",
     "buy:MANTAUSDT:1796050800000:1",
     "buy:SSVUSDT:1796050800000:4",
-    "exit:AXSUSDT:1796058000000"
+    "exit:AXSUSDT:1796058000000",
+    "exit:ZECUSDT:1796076000000"
   ],
-  "cycles": 1192,
-  "messages_sent": 3078,
-  "last_cycle_ms": 1796081632923,
+  "cycles": 1193,
+  "messages_sent": 3079,
+  "last_cycle_ms": 1796083437644,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
