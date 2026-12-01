@@ -369,10 +369,16 @@
       "last_entry_price": 0.01054
     },
     "EDENUSDT": {
-      "position": null,
-      "entry_count": 0,
-      "last_buy_bar": 1795237200000,
-      "last_entry_price": 0.03836
+      "position": {
+        "entry_price": 0.04213,
+        "entry_time": 1796133600000,
+        "signal_bar_time": 1796130000000,
+        "signal_price": 0.04116,
+        "entry_count": 1
+      },
+      "entry_count": 1,
+      "last_buy_bar": 1796130000000,
+      "last_entry_price": 0.04213
     },
     "EDUUSDT": {
       "position": null,
@@ -3578,7 +3584,9 @@
     "AMCBUSDT": [],
     "AMDBUSDT": [],
     "AMPUSDT": [],
-    "AMZNBUSDT": [],
+    "AMZNBUSDT": [
+      1796130000000
+    ],
     "ANIMEUSDT": [],
     "ANKRUSDT": [],
     "APEUSDT": [],
@@ -3691,7 +3699,9 @@
     "DUSKUSDT": [],
     "DYDXUSDT": [],
     "DYMUSDT": [],
-    "EDENUSDT": [],
+    "EDENUSDT": [
+      1796130000000
+    ],
     "EDUUSDT": [],
     "EGLDUSDT": [],
     "EIGENUSDT": [],
@@ -4062,9 +4072,7 @@
     "AAOIBUSDT": [],
     "AAPLBUSDT": [],
     "AAVEUSDT": [],
-    "ACEUSDT": [
-      1796126400000
-    ],
+    "ACEUSDT": [],
     "ACHUSDT": [],
     "ACMUSDT": [],
     "ACTUSDT": [],
@@ -4123,7 +4131,7 @@
     "BABYUSDT": [],
     "BANANAS31USDT": [],
     "BANANAUSDT": [
-      1796126400000
+      1796130000000
     ],
     "BANDUSDT": [],
     "BANKUSDT": [],
@@ -4173,9 +4181,7 @@
     "COMPUSDT": [],
     "COOKIEUSDT": [],
     "COTIUSDT": [],
-    "COWUSDT": [
-      1796126400000
-    ],
+    "COWUSDT": [],
     "CRCLBUSDT": [],
     "CRDOBUSDT": [],
     "CRMBUSDT": [],
@@ -4188,9 +4194,7 @@
     "CVCUSDT": [],
     "CVXUSDT": [],
     "CYBERUSDT": [],
-    "CYPHBUSDT": [
-      1796126400000
-    ],
+    "CYPHBUSDT": [],
     "DASHUSDT": [],
     "DCRUSDT": [],
     "DELLBUSDT": [],
@@ -4431,9 +4435,7 @@
     "ROSEUSDT": [],
     "RPLUSDT": [],
     "RSRUSDT": [],
-    "RUNEUSDT": [
-      1796126400000
-    ],
+    "RUNEUSDT": [],
     "RVNUSDT": [],
     "RWUSDUSDT": [],
     "SAGAUSDT": [],
@@ -5508,7 +5510,8 @@
     ],
     "EDENUSDT": [
       1794171600000,
-      1795237200000
+      1795237200000,
+      1796130000000
     ],
     "EDUUSDT": [
       1794672000000,
@@ -10365,7 +10368,6 @@
     ]
   },
   "sent": [
-    "exit:PENGUUSDT:1795438800000",
     "exit:PEOPLEUSDT:1795438800000",
     "exit:PNUTUSDT:1795438800000",
     "exit:QCOMBUSDT:1795438800000",
@@ -10764,11 +10766,12 @@
     "buy:HMSTRUSDT:1796112000000:4",
     "buy:QTUMUSDT:1796112000000:2",
     "exit:JASMYUSDT:1796115600000",
-    "exit:STXUSDT:1796122800000"
+    "exit:STXUSDT:1796122800000",
+    "buy:EDENUSDT:1796130000000:1"
   ],
-  "cycles": 1222,
-  "messages_sent": 3119,
-  "last_cycle_ms": 1796135623821,
+  "cycles": 1223,
+  "messages_sent": 3120,
+  "last_cycle_ms": 1796137428476,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
