@@ -1,5 +1,5 @@
 {
-  "last_processed_open_time": 1795910400000,
+  "last_processed_open_time": 1795996800000,
   "last_entry_bar_time": {
     "GTCUSDT": 1793404800000,
     "HUMAUSDT": 1793059200000,
@@ -29,7 +29,7 @@
     "PUMPUSDT": 1794182400000,
     "QIUSDT": 1793491200000,
     "QNTUSDT": 1795651200000,
-    "RAYUSDT": 1794700800000,
+    "RAYUSDT": 1795996800000,
     "SKYUSDT": 1793404800000,
     "SOLUSDT": 1792368000000,
     "SOMIUSDT": 1793750400000,
@@ -59,7 +59,7 @@
     "INITUSDT": 1794700800000,
     "KAVAUSDT": 1794182400000,
     "INJUSDT": 1794182400000,
-    "NEARUSDT": 1794700800000,
+    "NEARUSDT": 1795996800000,
     "PYTHUSDT": 1794182400000,
     "RENDERUSDT": 1792886400000,
     "SYNUSDT": 1793923200000,
@@ -176,7 +176,7 @@
     "ETHFIUSDT": 1794182400000,
     "FLUXUSDT": 1793232000000,
     "MORPHOUSDT": 1793836800000,
-    "JSTUSDT": 1793318400000,
+    "JSTUSDT": 1796083200000,
     "RUNEUSDT": 1794528000000,
     "DODOUSDT": 1795910400000,
     "RLCUSDT": 1793491200000,
@@ -195,21 +195,39 @@
     "KITEUSDT": 1795996800000
   },
   "open_trades": {
-    "JSTUSDT": {
-      "trade_id": "JSTUSDT-1793577600000",
-      "symbol": "JSTUSDT",
-      "entry_price": 0.14037,
-      "stop_price": 0.162196,
-      "pivot_stop": 0.13515,
-      "target_price": 0.15081,
-      "stop_dist_pct": 3.7187433212224854,
-      "size_suggest_pct": 0.26890804597701135,
-      "entry_time": 1793663999999,
-      "entry_bar_open_time": 1793577600000,
-      "last_check_ms": 1796079480000,
-      "peak_price": 0.1763,
-      "last_stop_alert_price": 0.1617268,
-      "stop_updates_count": 15,
+    "NEARUSDT": {
+      "trade_id": "NEARUSDT-1795996800000",
+      "symbol": "NEARUSDT",
+      "entry_price": 3.141,
+      "stop_price": 2.854,
+      "pivot_stop": 2.854,
+      "target_price": 3.715,
+      "stop_dist_pct": 9.137217446673032,
+      "size_suggest_pct": 0.10944250871080141,
+      "entry_time": 1796083199999,
+      "entry_bar_open_time": 1795996800000,
+      "last_check_ms": 1796083259999,
+      "peak_price": 3.142,
+      "last_stop_alert_price": 2.854,
+      "stop_updates_count": 0,
+      "halal_verdict": "✅ مباح",
+      "silent": true
+    },
+    "RAYUSDT": {
+      "trade_id": "RAYUSDT-1795996800000",
+      "symbol": "RAYUSDT",
+      "entry_price": 1.3471,
+      "stop_price": 1.2358,
+      "pivot_stop": 1.2358,
+      "target_price": 1.5696999999999999,
+      "stop_dist_pct": 8.262192858733574,
+      "size_suggest_pct": 0.12103324348607371,
+      "entry_time": 1796083199999,
+      "entry_bar_open_time": 1795996800000,
+      "last_check_ms": 1796083259999,
+      "peak_price": 1.36,
+      "last_stop_alert_price": 1.2358,
+      "stop_updates_count": 0,
       "halal_verdict": "⛔ غير مباح",
       "silent": true
     }
@@ -4749,6 +4767,21 @@
       "type": "stop_alert",
       "symbol": "JSTUSDT",
       "time_ms": 1796076659999
+    },
+    {
+      "type": "exit_win",
+      "symbol": "JSTUSDT",
+      "time_ms": 1796090939999
+    },
+    {
+      "type": "entry",
+      "symbol": "NEARUSDT",
+      "time_ms": 1796083199999
+    },
+    {
+      "type": "entry",
+      "symbol": "RAYUSDT",
+      "time_ms": 1796083199999
     }
   ],
   "daily_report": {
