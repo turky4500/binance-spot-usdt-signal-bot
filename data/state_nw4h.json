@@ -2463,10 +2463,16 @@
       "last_entry_price": 0.0765
     },
     "OPGUSDT": {
-      "position": null,
-      "entry_count": 0,
-      "last_buy_bar": 0,
-      "last_entry_price": 0.0
+      "position": {
+        "entry_price": 0.1522,
+        "entry_time": 1796097600000,
+        "signal_bar_time": 1796083200000,
+        "signal_price": 0.1505,
+        "entry_count": 1
+      },
+      "entry_count": 1,
+      "last_buy_bar": 1796083200000,
+      "last_entry_price": 0.1522
     },
     "OPNUSDT": {
       "position": null,
@@ -3374,11 +3380,11 @@
         "entry_time": 1794758400000,
         "signal_bar_time": 1794744000000,
         "signal_price": 0.3042,
-        "entry_count": 2
+        "entry_count": 3
       },
-      "entry_count": 2,
-      "last_buy_bar": 1795219200000,
-      "last_entry_price": 0.3032
+      "entry_count": 3,
+      "last_buy_bar": 1796083200000,
+      "last_entry_price": 0.29
     },
     "TSLABUSDT": {
       "position": {
@@ -4151,7 +4157,9 @@
     "ONGUSDT": [],
     "ONTUSDT": [],
     "OPENUSDT": [],
-    "OPGUSDT": [],
+    "OPGUSDT": [
+      1796083200000
+    ],
     "OPNUSDT": [],
     "OPUSDT": [],
     "ORCAUSDT": [],
@@ -4266,7 +4274,9 @@
     "TRBUSDT": [],
     "TREEUSDT": [],
     "TRUMPUSDT": [],
-    "TRXUSDT": [],
+    "TRXUSDT": [
+      1796083200000
+    ],
     "TSLABUSDT": [],
     "TSMBUSDT": [],
     "TSTUSDT": [],
@@ -4402,9 +4412,7 @@
     "BBUSDT": [],
     "BCHUSDT": [],
     "BEAMXUSDT": [],
-    "BEBUSDT": [
-      1796068800000
-    ],
+    "BEBUSDT": [],
     "BELUSDT": [],
     "BERAUSDT": [],
     "BICOUSDT": [],
@@ -4456,7 +4464,9 @@
     "DASHUSDT": [],
     "DCRUSDT": [],
     "DELLBUSDT": [],
-    "DEXEUSDT": [],
+    "DEXEUSDT": [
+      1796083200000
+    ],
     "DGBUSDT": [],
     "DIAUSDT": [],
     "DODOUSDT": [],
@@ -4497,7 +4507,9 @@
     "FTTUSDT": [],
     "FUSDT": [],
     "GALAUSDT": [],
-    "GASUSDT": [],
+    "GASUSDT": [
+      1796083200000
+    ],
     "GENIUSUSDT": [],
     "GIGGLEUSDT": [],
     "GLMRUSDT": [],
@@ -4578,9 +4590,7 @@
     "MAGICUSDT": [],
     "MANAUSDT": [],
     "MANTAUSDT": [],
-    "MANTRAUSDT": [
-      1796068800000
-    ],
+    "MANTRAUSDT": [],
     "MASKUSDT": [],
     "MAVUSDT": [],
     "MBLUSDT": [],
@@ -4663,9 +4673,7 @@
     "QNTBUSDT": [],
     "QNTUSDT": [],
     "QQQBUSDT": [],
-    "QTUMUSDT": [
-      1796068800000
-    ],
+    "QTUMUSDT": [],
     "RADUSDT": [],
     "RAREUSDT": [],
     "RAYUSDT": [],
@@ -5463,7 +5471,9 @@
       1795190400000,
       1795219200000
     ],
-    "OPGUSDT": [],
+    "OPGUSDT": [
+      1796083200000
+    ],
     "OPNUSDT": [],
     "OPUSDT": [
       1794686400000
@@ -5696,7 +5706,8 @@
     "TRUMPUSDT": [],
     "TRXUSDT": [
       1794744000000,
-      1795219200000
+      1795219200000,
+      1796083200000
     ],
     "TSLABUSDT": [
       1795190400000
@@ -6987,11 +6998,13 @@
     "buy:PORTALUSDT:1796011200000:2",
     "buy:SSVUSDT:1796040000000:2",
     "exit:VANAUSDT:1796040000000",
-    "exit:GOOGLBUSDT:1796054400000"
+    "exit:GOOGLBUSDT:1796054400000",
+    "buy:OPGUSDT:1796083200000:1",
+    "buy:TRXUSDT:1796083200000:3"
   ],
-  "cycles": 172,
-  "messages_sent": 382,
-  "last_cycle_ms": 1796097841066,
+  "cycles": 173,
+  "messages_sent": 384,
+  "last_cycle_ms": 1796112238142,
   "daily_report_nw4h": {
     "last_report_day": "2026-11-30",
     "reported_trade_keys": [
