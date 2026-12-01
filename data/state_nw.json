@@ -2091,14 +2091,8 @@
       "last_entry_price": 102.75
     },
     "GMEBUSDT": {
-      "position": {
-        "entry_price": 26.86,
-        "entry_time": 1795168800000,
-        "signal_bar_time": 1795165200000,
-        "signal_price": 26.6,
-        "entry_count": 2
-      },
-      "entry_count": 2,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1795230000000,
       "last_entry_price": 26.19
     },
@@ -3584,9 +3578,7 @@
     "AMCBUSDT": [],
     "AMDBUSDT": [],
     "AMPUSDT": [],
-    "AMZNBUSDT": [
-      1796130000000
-    ],
+    "AMZNBUSDT": [],
     "ANIMEUSDT": [],
     "ANKRUSDT": [],
     "APEUSDT": [],
@@ -3699,9 +3691,7 @@
     "DUSKUSDT": [],
     "DYDXUSDT": [],
     "DYMUSDT": [],
-    "EDENUSDT": [
-      1796130000000
-    ],
+    "EDENUSDT": [],
     "EDUUSDT": [],
     "EGLDUSDT": [],
     "EIGENUSDT": [],
@@ -3714,7 +3704,9 @@
     "ETCUSDT": [],
     "ETHFIUSDT": [],
     "ETHUSDT": [],
-    "EULUSDT": [],
+    "EULUSDT": [
+      1796133600000
+    ],
     "EWYBUSDT": [],
     "FETUSDT": [],
     "FFUSDT": [],
@@ -4069,7 +4061,9 @@
     "1INCHUSDT": [],
     "1MBABYDOGEUSDT": [],
     "2ZUSDT": [],
-    "AAOIBUSDT": [],
+    "AAOIBUSDT": [
+      1796133600000
+    ],
     "AAPLBUSDT": [],
     "AAVEUSDT": [],
     "ACEUSDT": [],
@@ -4130,9 +4124,7 @@
     "BABABUSDT": [],
     "BABYUSDT": [],
     "BANANAS31USDT": [],
-    "BANANAUSDT": [
-      1796130000000
-    ],
+    "BANANAUSDT": [],
     "BANDUSDT": [],
     "BANKUSDT": [],
     "BARDUSDT": [],
@@ -4142,7 +4134,9 @@
     "BBUSDT": [],
     "BCHUSDT": [],
     "BEAMXUSDT": [],
-    "BEBUSDT": [],
+    "BEBUSDT": [
+      1796133600000
+    ],
     "BELUSDT": [],
     "BERAUSDT": [],
     "BICOUSDT": [],
@@ -4177,7 +4171,9 @@
     "CITYUSDT": [],
     "CKBUSDT": [],
     "COHRBUSDT": [],
-    "COINBUSDT": [],
+    "COINBUSDT": [
+      1796133600000
+    ],
     "COMPUSDT": [],
     "COOKIEUSDT": [],
     "COTIUSDT": [],
@@ -4201,7 +4197,9 @@
     "DEXEUSDT": [],
     "DGBUSDT": [],
     "DIAUSDT": [],
-    "DJTBUSDT": [],
+    "DJTBUSDT": [
+      1796133600000
+    ],
     "DODOUSDT": [],
     "DOGEUSDT": [],
     "DOGSUSDT": [],
@@ -4217,10 +4215,14 @@
     "EIGENUSDT": [],
     "ENAUSDT": [],
     "ENJUSDT": [],
-    "ENSOUSDT": [],
+    "ENSOUSDT": [
+      1796133600000
+    ],
     "ENSUSDT": [],
     "ERAUSDT": [],
-    "ESPUSDT": [],
+    "ESPUSDT": [
+      1796133600000
+    ],
     "ETCUSDT": [],
     "ETHFIUSDT": [],
     "ETHUSDT": [],
@@ -4230,7 +4232,9 @@
     "FFUSDT": [],
     "FIDAUSDT": [],
     "FILUSDT": [],
-    "FLNCBUSDT": [],
+    "FLNCBUSDT": [
+      1796133600000
+    ],
     "FLOKIUSDT": [],
     "FLOWUSDT": [],
     "FLUXUSDT": [],
@@ -4247,7 +4251,9 @@
     "GLMRUSDT": [],
     "GLMUSDT": [],
     "GLWBUSDT": [],
-    "GMEBUSDT": [],
+    "GMEBUSDT": [
+      1796133600000
+    ],
     "GMTUSDT": [],
     "GMXUSDT": [],
     "GNOUSDT": [],
@@ -4290,7 +4296,9 @@
     "IOTXUSDT": [],
     "IOUSDT": [],
     "IQUSDT": [],
-    "IRENBUSDT": [],
+    "IRENBUSDT": [
+      1796133600000
+    ],
     "JASMYUSDT": [],
     "JOEUSDT": [],
     "JPMBUSDT": [],
@@ -4317,7 +4325,9 @@
     "LINKUSDT": [],
     "LISTAUSDT": [],
     "LITEBUSDT": [],
-    "LLYBUSDT": [],
+    "LLYBUSDT": [
+      1796133600000
+    ],
     "LPTUSDT": [],
     "LQTYUSDT": [],
     "LSKUSDT": [],
@@ -4336,7 +4346,9 @@
     "MDBBUSDT": [],
     "MEGAUSDT": [],
     "MEMEUSDT": [],
-    "METABUSDT": [],
+    "METABUSDT": [
+      1796133600000
+    ],
     "METISUSDT": [],
     "METUSDT": [],
     "MEUSDT": [],
@@ -4356,7 +4368,9 @@
     "MUBUSDT": [],
     "MUUBUSDT": [],
     "MVLLBUSDT": [],
-    "NBISBUSDT": [],
+    "NBISBUSDT": [
+      1796133600000
+    ],
     "NEARUSDT": [],
     "NEIROUSDT": [],
     "NEOUSDT": [],
@@ -4395,7 +4409,9 @@
     "PEPEUSDT": [],
     "PHAUSDT": [],
     "PIXELUSDT": [],
-    "PLTRBUSDT": [],
+    "PLTRBUSDT": [
+      1796133600000
+    ],
     "PLUMEUSDT": [],
     "PNUTUSDT": [],
     "POLUSDT": [],
@@ -4413,7 +4429,9 @@
     "QCOMBUSDT": [],
     "QIUSDT": [],
     "QKCUSDT": [],
-    "QNTBUSDT": [],
+    "QNTBUSDT": [
+      1796133600000
+    ],
     "QNTUSDT": [],
     "QQQBUSDT": [],
     "QTUMUSDT": [],
@@ -4428,7 +4446,9 @@
     "REUSDT": [],
     "REZUSDT": [],
     "RIFUSDT": [],
-    "RKLBBUSDT": [],
+    "RKLBBUSDT": [
+      1796133600000
+    ],
     "RLCUSDT": [],
     "ROBOUSDT": [],
     "RONINUSDT": [],
@@ -4449,7 +4469,9 @@
     "SEIUSDT": [],
     "SENTUSDT": [],
     "SFPUSDT": [],
-    "SHAZBUSDT": [],
+    "SHAZBUSDT": [
+      1796133600000
+    ],
     "SHELLUSDT": [],
     "SHIBUSDT": [],
     "SIGNUSDT": [],
@@ -4500,7 +4522,9 @@
     "TQQQBUSDT": [],
     "TRBUSDT": [],
     "TREEUSDT": [],
-    "TRUMPUSDT": [],
+    "TRUMPUSDT": [
+      1796133600000
+    ],
     "TRXUSDT": [],
     "TSLABUSDT": [],
     "TSMBUSDT": [],
@@ -4560,12 +4584,16 @@
     "ZRXUSDT": [],
     "币安人生USDT": [],
     "牛来USDT": [],
-    "BOTBUSDT": [],
+    "BOTBUSDT": [
+      1796133600000
+    ],
     "BRKBBUSDT": [],
     "KSTRBUSDT": [],
     "TMFBUSDT": [],
     "VSTBUSDT": [],
-    "APPBUSDT": [],
+    "APPBUSDT": [
+      1796133600000
+    ],
     "BSPBUSDT": [],
     "GEVBUSDT": [],
     "SKDDBUSDT": [],
@@ -8638,7 +8666,8 @@
     ],
     "EULUSDT": [
       1794679200000,
-      1796083200000
+      1796083200000,
+      1796133600000
     ],
     "EWYBUSDT": [
       1795190400000,
@@ -10368,7 +10397,6 @@
     ]
   },
   "sent": [
-    "exit:PEOPLEUSDT:1795438800000",
     "exit:PNUTUSDT:1795438800000",
     "exit:QCOMBUSDT:1795438800000",
     "exit:QQQBUSDT:1795438800000",
@@ -10767,11 +10795,12 @@
     "buy:QTUMUSDT:1796112000000:2",
     "exit:JASMYUSDT:1796115600000",
     "exit:STXUSDT:1796122800000",
-    "buy:EDENUSDT:1796130000000:1"
+    "buy:EDENUSDT:1796130000000:1",
+    "exit:GMEBUSDT:1796133600000"
   ],
-  "cycles": 1224,
-  "messages_sent": 3120,
-  "last_cycle_ms": 1796139222130,
+  "cycles": 1225,
+  "messages_sent": 3121,
+  "last_cycle_ms": 1796141039756,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
