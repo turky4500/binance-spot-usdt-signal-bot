@@ -4157,9 +4157,7 @@
     "ONGUSDT": [],
     "ONTUSDT": [],
     "OPENUSDT": [],
-    "OPGUSDT": [
-      1796083200000
-    ],
+    "OPGUSDT": [],
     "OPNUSDT": [],
     "OPUSDT": [],
     "ORCAUSDT": [],
@@ -4274,9 +4272,7 @@
     "TRBUSDT": [],
     "TREEUSDT": [],
     "TRUMPUSDT": [],
-    "TRXUSDT": [
-      1796083200000
-    ],
+    "TRXUSDT": [],
     "TSLABUSDT": [],
     "TSMBUSDT": [],
     "TSTUSDT": [],
@@ -4464,9 +4460,7 @@
     "DASHUSDT": [],
     "DCRUSDT": [],
     "DELLBUSDT": [],
-    "DEXEUSDT": [
-      1796083200000
-    ],
+    "DEXEUSDT": [],
     "DGBUSDT": [],
     "DIAUSDT": [],
     "DODOUSDT": [],
@@ -4491,7 +4485,9 @@
     "ETCUSDT": [],
     "ETHFIUSDT": [],
     "ETHUSDT": [],
-    "EULUSDT": [],
+    "EULUSDT": [
+      1796097600000
+    ],
     "EWYBUSDT": [],
     "FETUSDT": [],
     "FFUSDT": [],
@@ -4507,9 +4503,7 @@
     "FTTUSDT": [],
     "FUSDT": [],
     "GALAUSDT": [],
-    "GASUSDT": [
-      1796083200000
-    ],
+    "GASUSDT": [],
     "GENIUSUSDT": [],
     "GIGGLEUSDT": [],
     "GLMRUSDT": [],
@@ -7002,9 +6996,9 @@
     "buy:OPGUSDT:1796083200000:1",
     "buy:TRXUSDT:1796083200000:3"
   ],
-  "cycles": 173,
+  "cycles": 174,
   "messages_sent": 384,
-  "last_cycle_ms": 1796112238142,
+  "last_cycle_ms": 1796126649161,
   "daily_report_nw4h": {
     "last_report_day": "2026-11-30",
     "reported_trade_keys": [
