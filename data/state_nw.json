@@ -1125,14 +1125,8 @@
       "last_entry_price": 0.00717
     },
     "STXUSDT": {
-      "position": {
-        "entry_price": 0.2531,
-        "entry_time": 1795791600000,
-        "signal_bar_time": 1795788000000,
-        "signal_price": 0.2512,
-        "entry_count": 1
-      },
-      "entry_count": 1,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1795788000000,
       "last_entry_price": 0.2531
     },
@@ -3802,7 +3796,7 @@
     "LINEAUSDT": [],
     "LINKUSDT": [],
     "LISTAUSDT": [
-      1796119200000
+      1796122800000
     ],
     "LITEBUSDT": [],
     "LLYBUSDT": [],
@@ -3981,7 +3975,9 @@
     "THETAUSDT": [],
     "THEUSDT": [],
     "TIAUSDT": [],
-    "TKOUSDT": [],
+    "TKOUSDT": [
+      1796122800000
+    ],
     "TLMUSDT": [],
     "TNSRUSDT": [],
     "TOWNSUSDT": [],
@@ -4077,9 +4073,7 @@
     "ADAUSDT": [],
     "ADBEBUSDT": [],
     "ADXUSDT": [],
-    "AEROUSDT": [
-      1796119200000
-    ],
+    "AEROUSDT": [],
     "AEVOUSDT": [],
     "AGLDUSDT": [],
     "AGPUBUSDT": [],
@@ -4161,10 +4155,10 @@
     "BTTCUSDT": [],
     "C98USDT": [],
     "CAKEUSDT": [],
-    "CATIUSDT": [],
-    "CBRSBUSDT": [
-      1796119200000
+    "CATIUSDT": [
+      1796122800000
     ],
+    "CBRSBUSDT": [],
     "CELOUSDT": [],
     "CELRUSDT": [],
     "CETUSUSDT": [],
@@ -4177,9 +4171,7 @@
     "CITYUSDT": [],
     "CKBUSDT": [],
     "COHRBUSDT": [],
-    "COINBUSDT": [
-      1796119200000
-    ],
+    "COINBUSDT": [],
     "COMPUSDT": [],
     "COOKIEUSDT": [],
     "COTIUSDT": [],
@@ -4216,9 +4208,7 @@
     "EDENUSDT": [],
     "EDUUSDT": [],
     "EGLDUSDT": [],
-    "EIGENUSDT": [
-      1796119200000
-    ],
+    "EIGENUSDT": [],
     "ENAUSDT": [],
     "ENJUSDT": [],
     "ENSOUSDT": [],
@@ -4228,9 +4218,7 @@
     "ETCUSDT": [],
     "ETHFIUSDT": [],
     "ETHUSDT": [],
-    "EULUSDT": [
-      1796119200000
-    ],
+    "EULUSDT": [],
     "EWYBUSDT": [],
     "FETUSDT": [],
     "FFUSDT": [],
@@ -4276,7 +4264,9 @@
     "HMSTRUSDT": [],
     "HOLOUSDT": [],
     "HOMEUSDT": [],
-    "HOODBUSDT": [],
+    "HOODBUSDT": [
+      1796122800000
+    ],
     "HOTUSDT": [],
     "HPEBUSDT": [],
     "HUMAUSDT": [],
@@ -4335,7 +4325,9 @@
     "MANAUSDT": [],
     "MANTAUSDT": [],
     "MANTRAUSDT": [],
-    "MARSCOINUSDT": [],
+    "MARSCOINUSDT": [
+      1796122800000
+    ],
     "MASKUSDT": [],
     "MAVUSDT": [],
     "MBLUSDT": [],
@@ -4370,9 +4362,7 @@
     "NEXOUSDT": [],
     "NFLXBUSDT": [],
     "NIGHTUSDT": [],
-    "NILUSDT": [
-      1796119200000
-    ],
+    "NILUSDT": [],
     "NMRUSDT": [],
     "NOKBUSDT": [],
     "NOMUSDT": [],
@@ -4463,7 +4453,9 @@
     "SIGNUSDT": [],
     "SKHYBUSDT": [],
     "SKLUSDT": [],
-    "SKYUSDT": [],
+    "SKYUSDT": [
+      1796122800000
+    ],
     "SLPUSDT": [],
     "SMCIBUSDT": [],
     "SMHBUSDT": [],
@@ -4486,8 +4478,12 @@
     "STOUSDT": [],
     "STRAXUSDT": [],
     "STRKUSDT": [],
-    "STXBUSDT": [],
-    "STXUSDT": [],
+    "STXBUSDT": [
+      1796122800000
+    ],
+    "STXUSDT": [
+      1796122800000
+    ],
     "SUIUSDT": [],
     "SUNUSDT": [],
     "SUPERUSDT": [],
@@ -4525,7 +4521,9 @@
     "USTCUSDT": [],
     "USUALUSDT": [],
     "UVXYBUSDT": [],
-    "VANAUSDT": [],
+    "VANAUSDT": [
+      1796122800000
+    ],
     "VETUSDT": [],
     "VIRTUALUSDT": [],
     "VTHOUSDT": [],
@@ -9982,7 +9980,8 @@
     "TKOUSDT": [
       1794686400000,
       1794772800000,
-      1795320000000
+      1795320000000,
+      1796122800000
     ],
     "TLMUSDT": [
       1795867200000
@@ -10374,7 +10373,6 @@
     ]
   },
   "sent": [
-    "exit:PDDBUSDT:1795438800000",
     "exit:PENGUUSDT:1795438800000",
     "exit:PEOPLEUSDT:1795438800000",
     "exit:PNUTUSDT:1795438800000",
@@ -10773,11 +10771,12 @@
     "exit:VANAUSDT:1796108400000",
     "buy:HMSTRUSDT:1796112000000:4",
     "buy:QTUMUSDT:1796112000000:2",
-    "exit:JASMYUSDT:1796115600000"
+    "exit:JASMYUSDT:1796115600000",
+    "exit:STXUSDT:1796122800000"
   ],
-  "cycles": 1218,
-  "messages_sent": 3118,
-  "last_cycle_ms": 1796128432707,
+  "cycles": 1219,
+  "messages_sent": 3119,
+  "last_cycle_ms": 1796130238490,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
