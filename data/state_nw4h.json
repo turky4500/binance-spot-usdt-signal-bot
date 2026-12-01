@@ -3919,9 +3919,7 @@
     "AXSUSDT": [],
     "AXTIBUSDT": [],
     "BABABUSDT": [],
-    "BABYUSDT": [
-      1796054400000
-    ],
+    "BABYUSDT": [],
     "BANANAS31USDT": [],
     "BANANAUSDT": [],
     "BANDUSDT": [],
@@ -4031,9 +4029,7 @@
     "GLMRUSDT": [],
     "GLMUSDT": [],
     "GLWBUSDT": [],
-    "GMEBUSDT": [
-      1796054400000
-    ],
+    "GMEBUSDT": [],
     "GMTUSDT": [],
     "GMXUSDT": [],
     "GNOUSDT": [],
@@ -4406,7 +4402,9 @@
     "BBUSDT": [],
     "BCHUSDT": [],
     "BEAMXUSDT": [],
-    "BEBUSDT": [],
+    "BEBUSDT": [
+      1796068800000
+    ],
     "BELUSDT": [],
     "BERAUSDT": [],
     "BICOUSDT": [],
@@ -4510,9 +4508,7 @@
     "GMXUSDT": [],
     "GNOUSDT": [],
     "GNSUSDT": [],
-    "GOOGLBUSDT": [
-      1796054400000
-    ],
+    "GOOGLBUSDT": [],
     "GPSUSDT": [],
     "GRAMUSDT": [],
     "GRTUSDT": [],
@@ -4582,7 +4578,9 @@
     "MAGICUSDT": [],
     "MANAUSDT": [],
     "MANTAUSDT": [],
-    "MANTRAUSDT": [],
+    "MANTRAUSDT": [
+      1796068800000
+    ],
     "MASKUSDT": [],
     "MAVUSDT": [],
     "MBLUSDT": [],
@@ -4665,7 +4663,9 @@
     "QNTBUSDT": [],
     "QNTUSDT": [],
     "QQQBUSDT": [],
-    "QTUMUSDT": [],
+    "QTUMUSDT": [
+      1796068800000
+    ],
     "RADUSDT": [],
     "RAREUSDT": [],
     "RAYUSDT": [],
@@ -4799,9 +4799,7 @@
     "ZRXUSDT": [],
     "币安人生USDT": [],
     "DJTBUSDT": [],
-    "CRWDBUSDT": [
-      1796054400000
-    ],
+    "CRWDBUSDT": [],
     "MRNABUSDT": [],
     "SQQQBUSDT": [],
     "STXBUSDT": [],
@@ -6991,9 +6989,9 @@
     "exit:VANAUSDT:1796040000000",
     "exit:GOOGLBUSDT:1796054400000"
   ],
-  "cycles": 171,
+  "cycles": 172,
   "messages_sent": 382,
-  "last_cycle_ms": 1796083436134,
+  "last_cycle_ms": 1796097841066,
   "daily_report_nw4h": {
     "last_report_day": "2026-11-30",
     "reported_trade_keys": [
