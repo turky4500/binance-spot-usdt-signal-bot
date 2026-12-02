@@ -2061,14 +2061,8 @@
       "last_entry_price": 0.051
     },
     "MEMEUSDT": {
-      "position": {
-        "entry_price": 0.000333,
-        "entry_time": 1794700800000,
-        "signal_bar_time": 1794686400000,
-        "signal_price": 0.000329,
-        "entry_count": 1
-      },
-      "entry_count": 1,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1794686400000,
       "last_entry_price": 0.000333
     },
@@ -4001,7 +3995,9 @@
     "ETCUSDT": [],
     "ETHFIUSDT": [],
     "ETHUSDT": [],
-    "EULUSDT": [],
+    "EULUSDT": [
+      1796198400000
+    ],
     "EWYBUSDT": [],
     "FETUSDT": [],
     "FFUSDT": [],
@@ -4357,7 +4353,9 @@
     "AMDBUSDT": [],
     "AMPUSDT": [],
     "AMZNBUSDT": [],
-    "ANIMEUSDT": [],
+    "ANIMEUSDT": [
+      1796198400000
+    ],
     "ANKRUSDT": [],
     "APEUSDT": [],
     "API3USDT": [],
@@ -4578,7 +4576,9 @@
     "MAVUSDT": [],
     "MBLUSDT": [],
     "MEGAUSDT": [],
-    "MEMEUSDT": [],
+    "MEMEUSDT": [
+      1796198400000
+    ],
     "METABUSDT": [],
     "METISUSDT": [],
     "METUSDT": [],
@@ -4658,9 +4658,7 @@
     "QQQBUSDT": [],
     "QTUMUSDT": [],
     "RADUSDT": [],
-    "RAREUSDT": [
-      1796184000000
-    ],
+    "RAREUSDT": [],
     "RAYUSDT": [],
     "REDUSDT": [],
     "RENDERUSDT": [],
@@ -6071,7 +6069,9 @@
       1794657600000,
       1795176000000
     ],
-    "EULUSDT": [],
+    "EULUSDT": [
+      1796198400000
+    ],
     "EWYBUSDT": [],
     "FETUSDT": [],
     "FFUSDT": [],
@@ -7003,11 +7003,12 @@
     "exit:BANANAUSDT:1796126400000",
     "exit:QNTBUSDT:1796126400000",
     "exit:COHRBUSDT:1796140800000",
-    "exit:GLWBUSDT:1796140800000"
+    "exit:GLWBUSDT:1796140800000",
+    "exit:MEMEUSDT:1796198400000"
   ],
-  "cycles": 182,
-  "messages_sent": 389,
-  "last_cycle_ms": 1796218143547,
+  "cycles": 183,
+  "messages_sent": 390,
+  "last_cycle_ms": 1796227545969,
   "daily_report_nw4h": {
     "last_report_day": "2026-12-01",
     "reported_trade_keys": [
