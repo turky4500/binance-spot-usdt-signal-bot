@@ -1,5 +1,5 @@
 {
-  "last_processed_open_time": 1795996800000,
+  "last_processed_open_time": 1796083200000,
   "last_entry_bar_time": {
     "GTCUSDT": 1793404800000,
     "HUMAUSDT": 1793059200000,
@@ -8,7 +8,7 @@
     "ARKUSDT": 1793145600000,
     "AWEUSDT": 1793923200000,
     "BANDUSDT": 1792368000000,
-    "BEAMXUSDT": 1795305600000,
+    "BEAMXUSDT": 1796083200000,
     "BNBUSDT": 1793318400000,
     "BNSOLUSDT": 1792368000000,
     "BROCCOLI714USDT": 1792368000000,
@@ -28,7 +28,7 @@
     "PHAUSDT": 1792972800000,
     "PUMPUSDT": 1794182400000,
     "QIUSDT": 1793491200000,
-    "QNTUSDT": 1795651200000,
+    "QNTUSDT": 1796083200000,
     "RAYUSDT": 1795996800000,
     "SKYUSDT": 1793404800000,
     "SOLUSDT": 1792368000000,
@@ -47,7 +47,7 @@
     "RSRUSDT": 1792454400000,
     "WINUSDT": 1795824000000,
     "CKBUSDT": 1792540800000,
-    "MAGICUSDT": 1794700800000,
+    "MAGICUSDT": 1796083200000,
     "MUBARAKUSDT": 1793750400000,
     "RADUSDT": 1793059200000,
     "STRKUSDT": 1792540800000,
@@ -155,7 +155,7 @@
     "GMXUSDT": 1793750400000,
     "SYNUSDT": 1794096000000,
     "TRXUSDT": 1793059200000,
-    "NEARUSDT": 1794873600000,
+    "NEARUSDT": 1796169600000,
     "ZAMAUSDT": 1795392000000,
     "AVAUSDT": 1794528000000,
     "PYTHUSDT": 1794355200000,
@@ -195,40 +195,76 @@
     "KITEUSDT": 1795996800000
   },
   "open_trades": {
-    "NEARUSDT": {
-      "trade_id": "NEARUSDT-1795996800000",
-      "symbol": "NEARUSDT",
-      "entry_price": 3.141,
-      "stop_price": 2.854,
-      "pivot_stop": 2.854,
-      "target_price": 3.715,
-      "stop_dist_pct": 9.137217446673032,
-      "size_suggest_pct": 0.10944250871080141,
-      "entry_time": 1796083199999,
-      "entry_bar_open_time": 1795996800000,
-      "last_check_ms": 1796083259999,
-      "peak_price": 3.142,
-      "last_stop_alert_price": 2.854,
-      "stop_updates_count": 0,
-      "halal_verdict": "✅ مباح",
-      "silent": true
-    },
     "RAYUSDT": {
       "trade_id": "RAYUSDT-1795996800000",
       "symbol": "RAYUSDT",
       "entry_price": 1.3471,
-      "stop_price": 1.2358,
+      "stop_price": 1.2831240000000002,
       "pivot_stop": 1.2358,
       "target_price": 1.5696999999999999,
       "stop_dist_pct": 8.262192858733574,
       "size_suggest_pct": 0.12103324348607371,
       "entry_time": 1796083199999,
       "entry_bar_open_time": 1795996800000,
-      "last_check_ms": 1796083259999,
-      "peak_price": 1.36,
-      "last_stop_alert_price": 1.2358,
-      "stop_updates_count": 0,
+      "last_check_ms": 1796203440000,
+      "peak_price": 1.3947,
+      "last_stop_alert_price": 1.279536,
+      "stop_updates_count": 3,
       "halal_verdict": "⛔ غير مباح",
+      "silent": true
+    },
+    "BEAMXUSDT": {
+      "trade_id": "BEAMXUSDT-1796083200000",
+      "symbol": "BEAMXUSDT",
+      "entry_price": 0.003398,
+      "stop_price": 0.002907,
+      "pivot_stop": 0.002907,
+      "target_price": 0.00438,
+      "stop_dist_pct": 14.449676280164805,
+      "size_suggest_pct": 0.06920570264765782,
+      "entry_time": 1796169599999,
+      "entry_bar_open_time": 1796083200000,
+      "last_check_ms": 1796169659999,
+      "peak_price": 0.003466,
+      "last_stop_alert_price": 0.002907,
+      "stop_updates_count": 0,
+      "halal_verdict": "ℹ️ لا يوجد حكم",
+      "silent": true
+    },
+    "MAGICUSDT": {
+      "trade_id": "MAGICUSDT-1796083200000",
+      "symbol": "MAGICUSDT",
+      "entry_price": 0.0686,
+      "stop_price": 0.0629,
+      "pivot_stop": 0.0629,
+      "target_price": 0.07999999999999999,
+      "stop_dist_pct": 8.309037900874632,
+      "size_suggest_pct": 0.12035087719298251,
+      "entry_time": 1796169599999,
+      "entry_bar_open_time": 1796083200000,
+      "last_check_ms": 1796169659999,
+      "peak_price": 0.0698,
+      "last_stop_alert_price": 0.0629,
+      "stop_updates_count": 0,
+      "halal_verdict": "ℹ️ لا يوجد حكم",
+      "silent": true
+    },
+    "QNTUSDT": {
+      "trade_id": "QNTUSDT-1796083200000",
+      "symbol": "QNTUSDT",
+      "entry_price": 143.5,
+      "stop_price": 133.02,
+      "pivot_stop": 133.02,
+      "target_price": 164.45999999999998,
+      "stop_dist_pct": 7.3031358885017355,
+      "size_suggest_pct": 0.13692748091603066,
+      "entry_time": 1796169599999,
+      "entry_bar_open_time": 1796083200000,
+      "last_check_ms": 1796169659999,
+      "peak_price": 147.59,
+      "last_stop_alert_price": 133.02,
+      "stop_updates_count": 0,
+      "halal_verdict": "✅ مباح",
       "silent": true
     }
   },
@@ -4782,6 +4818,71 @@
       "type": "entry",
       "symbol": "RAYUSDT",
       "time_ms": 1796083199999
+    },
+    {
+      "type": "stop_alert",
+      "symbol": "NEARUSDT",
+      "time_ms": 1796083319999
+    },
+    {
+      "type": "stop_alert",
+      "symbol": "NEARUSDT",
+      "time_ms": 1796091419999
+    },
+    {
+      "type": "stop_alert",
+      "symbol": "NEARUSDT",
+      "time_ms": 1796091719999
+    },
+    {
+      "type": "stop_alert",
+      "symbol": "NEARUSDT",
+      "time_ms": 1796092919999
+    },
+    {
+      "type": "stop_alert",
+      "symbol": "NEARUSDT",
+      "time_ms": 1796093519999
+    },
+    {
+      "type": "stop_alert",
+      "symbol": "NEARUSDT",
+      "time_ms": 1796097719999
+    },
+    {
+      "type": "exit_loss",
+      "symbol": "NEARUSDT",
+      "time_ms": 1796181959999
+    },
+    {
+      "type": "stop_alert",
+      "symbol": "RAYUSDT",
+      "time_ms": 1796083319999
+    },
+    {
+      "type": "stop_alert",
+      "symbol": "RAYUSDT",
+      "time_ms": 1796122979999
+    },
+    {
+      "type": "stop_alert",
+      "symbol": "RAYUSDT",
+      "time_ms": 1796151899999
+    },
+    {
+      "type": "entry",
+      "symbol": "BEAMXUSDT",
+      "time_ms": 1796169599999
+    },
+    {
+      "type": "entry",
+      "symbol": "MAGICUSDT",
+      "time_ms": 1796169599999
+    },
+    {
+      "type": "entry",
+      "symbol": "QNTUSDT",
+      "time_ms": 1796169599999
     }
   ],
   "daily_report": {
