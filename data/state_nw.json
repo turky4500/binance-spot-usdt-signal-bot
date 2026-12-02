@@ -939,14 +939,8 @@
       "last_entry_price": 0.192
     },
     "RAREUSDT": {
-      "position": {
-        "entry_price": 0.01386,
-        "entry_time": 1795312800000,
-        "signal_bar_time": 1795309200000,
-        "signal_price": 0.0138,
-        "entry_count": 2
-      },
-      "entry_count": 2,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1795316400000,
       "last_entry_price": 0.0138
     },
@@ -3129,14 +3123,8 @@
       "last_entry_price": 0.1441
     },
     "SXTUSDT": {
-      "position": {
-        "entry_price": 0.00887,
-        "entry_time": 1794646800000,
-        "signal_bar_time": 1794643200000,
-        "signal_price": 0.00883,
-        "entry_count": 6
-      },
-      "entry_count": 6,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1795204800000,
       "last_entry_price": 0.00749
     },
@@ -3642,9 +3630,7 @@
     "COINBUSDT": [],
     "COMPUSDT": [],
     "COOKIEUSDT": [],
-    "COTIUSDT": [
-      1796187600000
-    ],
+    "COTIUSDT": [],
     "COWUSDT": [],
     "CRCLBUSDT": [],
     "CRDOBUSDT": [],
@@ -3715,7 +3701,9 @@
     "GMTUSDT": [],
     "GMXUSDT": [],
     "GNOUSDT": [],
-    "GNSUSDT": [],
+    "GNSUSDT": [
+      1796191200000
+    ],
     "GOOGLBUSDT": [],
     "GPROBUSDT": [],
     "GPSUSDT": [],
@@ -4107,9 +4095,7 @@
     "BANANAUSDT": [],
     "BANDUSDT": [],
     "BANKUSDT": [],
-    "BARDUSDT": [
-      1796187600000
-    ],
+    "BARDUSDT": [],
     "BARUSDT": [],
     "BATUSDT": [],
     "BBBUSDT": [],
@@ -4392,7 +4378,9 @@
     "QQQBUSDT": [],
     "QTUMUSDT": [],
     "RADUSDT": [],
-    "RAREUSDT": [],
+    "RAREUSDT": [
+      1796191200000
+    ],
     "RAYUSDT": [],
     "RDDTBUSDT": [],
     "REDUSDT": [],
@@ -4459,7 +4447,9 @@
     "SUPERUSDT": [],
     "SUSDT": [],
     "SUSHIUSDT": [],
-    "SXTUSDT": [],
+    "SXTUSDT": [
+      1796191200000
+    ],
     "SYNUSDT": [],
     "SYRUPUSDT": [],
     "TAOUSDT": [],
@@ -10366,8 +10356,6 @@
     ]
   },
   "sent": [
-    "exit:SEIUSDT:1795438800000",
-    "exit:SHAZBUSDT:1795438800000",
     "exit:SLPUSDT:1795438800000",
     "exit:SMCIBUSDT:1795438800000",
     "exit:SNXUSDT:1795438800000",
@@ -10765,11 +10753,13 @@
     "exit:XNOUSDT:1796158800000",
     "buy:QTUMUSDT:1796173200000:3",
     "buy:VANAUSDT:1796173200000:1",
-    "exit:VANAUSDT:1796180400000"
+    "exit:VANAUSDT:1796180400000",
+    "exit:RAREUSDT:1796191200000",
+    "exit:SXTUSDT:1796191200000"
   ],
-  "cycles": 1257,
-  "messages_sent": 3127,
-  "last_cycle_ms": 1796196835229,
+  "cycles": 1258,
+  "messages_sent": 3129,
+  "last_cycle_ms": 1796198628244,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
