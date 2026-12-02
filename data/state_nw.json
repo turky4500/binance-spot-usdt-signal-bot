@@ -1100,11 +1100,11 @@
         "entry_time": 1795896000000,
         "signal_bar_time": 1795892400000,
         "signal_price": 2.552,
-        "entry_count": 4
+        "entry_count": 5
       },
-      "entry_count": 4,
-      "last_buy_bar": 1796050800000,
-      "last_entry_price": 2.209
+      "entry_count": 5,
+      "last_buy_bar": 1796205600000,
+      "last_entry_price": 2.207
     },
     "STRAXUSDT": {
       "position": {
@@ -3572,7 +3572,9 @@
     "BANANAS31USDT": [],
     "BANANAUSDT": [],
     "BANDUSDT": [],
-    "BANKUSDT": [],
+    "BANKUSDT": [
+      1796205600000
+    ],
     "BARDUSDT": [],
     "BARUSDT": [],
     "BATUSDT": [],
@@ -3582,7 +3584,9 @@
     "BEAMXUSDT": [],
     "BEBUSDT": [],
     "BELUSDT": [],
-    "BERAUSDT": [],
+    "BERAUSDT": [
+      1796205600000
+    ],
     "BICOUSDT": [],
     "BIGTIMEUSDT": [],
     "BIOUSDT": [],
@@ -3690,7 +3694,7 @@
     "GMXUSDT": [],
     "GNOUSDT": [],
     "GNSUSDT": [
-      1796202000000
+      1796205600000
     ],
     "GOOGLBUSDT": [],
     "GPROBUSDT": [],
@@ -3913,7 +3917,9 @@
     "SPKUSDT": [],
     "SPYBUSDT": [],
     "SQQQBUSDT": [],
-    "SSVUSDT": [],
+    "SSVUSDT": [
+      1796205600000
+    ],
     "STEEMUSDT": [],
     "STOUSDT": [],
     "STRAXUSDT": [],
@@ -3939,9 +3945,7 @@
     "TOWNSUSDT": [],
     "TQQQBUSDT": [],
     "TRBUSDT": [],
-    "TREEUSDT": [
-      1796202000000
-    ],
+    "TREEUSDT": [],
     "TRUMPUSDT": [],
     "TRXUSDT": [],
     "TSLABUSDT": [],
@@ -4285,7 +4289,9 @@
     "MBLUSDT": [],
     "MDBBUSDT": [],
     "MEGAUSDT": [],
-    "MEMEUSDT": [],
+    "MEMEUSDT": [
+      1796205600000
+    ],
     "METABUSDT": [],
     "METISUSDT": [],
     "METUSDT": [],
@@ -4451,9 +4457,7 @@
     "TRBUSDT": [],
     "TREEUSDT": [],
     "TRUMPUSDT": [],
-    "TRXUSDT": [
-      1796202000000
-    ],
+    "TRXUSDT": [],
     "TSLABUSDT": [],
     "TSMBUSDT": [],
     "TSTUSDT": [],
@@ -7127,7 +7131,8 @@
       1795892400000,
       1795899600000,
       1795942800000,
-      1796050800000
+      1796050800000,
+      1796205600000
     ],
     "STEEMUSDT": [
       1794171600000,
@@ -8178,7 +8183,8 @@
       1795230000000
     ],
     "BERAUSDT": [
-      1794639600000
+      1794639600000,
+      1796205600000
     ],
     "BICOUSDT": [
       1794686400000,
@@ -10348,7 +10354,6 @@
     ]
   },
   "sent": [
-    "exit:SNXUSDT:1795438800000",
     "exit:SPYBUSDT:1795438800000",
     "exit:THETAUSDT:1795438800000",
     "exit:TQQQBUSDT:1795438800000",
@@ -10747,11 +10752,12 @@
     "exit:RAREUSDT:1796191200000",
     "exit:SXTUSDT:1796191200000",
     "exit:IDUSDT:1796198400000",
-    "exit:TRXUSDT:1796202000000"
+    "exit:TRXUSDT:1796202000000",
+    "buy:SSVUSDT:1796205600000:5"
   ],
-  "cycles": 1265,
-  "messages_sent": 3131,
-  "last_cycle_ms": 1796211225451,
+  "cycles": 1266,
+  "messages_sent": 3132,
+  "last_cycle_ms": 1796213038468,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
