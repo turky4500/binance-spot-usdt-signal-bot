@@ -3964,9 +3964,7 @@
     "COTIUSDT": [],
     "COWUSDT": [],
     "CRCLBUSDT": [],
-    "CRDOBUSDT": [
-      1796155200000
-    ],
+    "CRDOBUSDT": [],
     "CRVUSDT": [],
     "CRWVBUSDT": [],
     "CTKUSDT": [],
@@ -4067,9 +4065,7 @@
     "IRENBUSDT": [],
     "JASMYUSDT": [],
     "JOEUSDT": [],
-    "JSTUSDT": [
-      1796155200000
-    ],
+    "JSTUSDT": [],
     "JTOUSDT": [],
     "JUPUSDT": [],
     "JUVUSDT": [],
@@ -4506,9 +4502,7 @@
     "GMTUSDT": [],
     "GMXUSDT": [],
     "GNOUSDT": [],
-    "GNSUSDT": [
-      1796155200000
-    ],
+    "GNSUSDT": [],
     "GOOGLBUSDT": [],
     "GPSUSDT": [],
     "GRAMUSDT": [],
@@ -4755,7 +4749,9 @@
     "USARBUSDT": [],
     "USTCUSDT": [],
     "USUALUSDT": [],
-    "VANAUSDT": [],
+    "VANAUSDT": [
+      1796169600000
+    ],
     "VETUSDT": [],
     "VIRTUALUSDT": [],
     "VTHOUSDT": [],
@@ -7009,9 +7005,9 @@
     "exit:COHRBUSDT:1796140800000",
     "exit:GLWBUSDT:1796140800000"
   ],
-  "cycles": 179,
+  "cycles": 180,
   "messages_sent": 389,
-  "last_cycle_ms": 1796184232561,
+  "last_cycle_ms": 1796198629159,
   "daily_report_nw4h": {
     "last_report_day": "2026-12-01",
     "reported_trade_keys": [
