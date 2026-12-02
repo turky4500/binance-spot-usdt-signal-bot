@@ -897,14 +897,8 @@
       "last_entry_price": 0.0
     },
     "COHRBUSDT": {
-      "position": {
-        "entry_price": 219.14,
-        "entry_time": 1794585600000,
-        "signal_bar_time": 1794571200000,
-        "signal_price": 211.66,
-        "entry_count": 2
-      },
-      "entry_count": 2,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1795190400000,
       "last_entry_price": 191.69
     },
@@ -1425,14 +1419,8 @@
       "last_entry_price": 0.0848
     },
     "GLWBUSDT": {
-      "position": {
-        "entry_price": 96.29,
-        "entry_time": 1795204800000,
-        "signal_bar_time": 1795190400000,
-        "signal_price": 95.01,
-        "entry_count": 1
-      },
-      "entry_count": 1,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1795190400000,
       "last_entry_price": 96.29
     },
@@ -4139,9 +4127,7 @@
     "ONGUSDT": [],
     "ONTUSDT": [],
     "OPENUSDT": [],
-    "OPGUSDT": [
-      1796126400000
-    ],
+    "OPGUSDT": [],
     "OPNUSDT": [],
     "OPUSDT": [],
     "ORCAUSDT": [],
@@ -4374,7 +4360,9 @@
     "AUSDT": [],
     "AVAUSDT": [],
     "AVAXUSDT": [],
-    "AVGOBUSDT": [],
+    "AVGOBUSDT": [
+      1796140800000
+    ],
     "AVNTUSDT": [],
     "AWEUSDT": [],
     "AXLUSDT": [],
@@ -4383,9 +4371,7 @@
     "BABABUSDT": [],
     "BABYUSDT": [],
     "BANANAS31USDT": [],
-    "BANANAUSDT": [
-      1796126400000
-    ],
+    "BANANAUSDT": [],
     "BANDUSDT": [],
     "BANKUSDT": [],
     "BARDUSDT": [],
@@ -4427,7 +4413,9 @@
     "CHZUSDT": [],
     "CITYUSDT": [],
     "CKBUSDT": [],
-    "COHRBUSDT": [],
+    "COHRBUSDT": [
+      1796140800000
+    ],
     "COINBUSDT": [],
     "COMPUSDT": [],
     "COOKIEUSDT": [],
@@ -4477,7 +4465,9 @@
     "FFUSDT": [],
     "FIDAUSDT": [],
     "FILUSDT": [],
-    "FLNCBUSDT": [],
+    "FLNCBUSDT": [
+      1796140800000
+    ],
     "FLOKIUSDT": [],
     "FLOWUSDT": [],
     "FLUXUSDT": [],
@@ -4492,13 +4482,17 @@
     "GIGGLEUSDT": [],
     "GLMRUSDT": [],
     "GLMUSDT": [],
-    "GLWBUSDT": [],
+    "GLWBUSDT": [
+      1796140800000
+    ],
     "GMEBUSDT": [],
     "GMTUSDT": [],
     "GMXUSDT": [],
     "GNOUSDT": [],
     "GNSUSDT": [],
-    "GOOGLBUSDT": [],
+    "GOOGLBUSDT": [
+      1796140800000
+    ],
     "GPSUSDT": [],
     "GRAMUSDT": [],
     "GRTUSDT": [],
@@ -4630,9 +4624,7 @@
     "PEPEUSDT": [],
     "PHAUSDT": [],
     "PIXELUSDT": [],
-    "PLTRBUSDT": [
-      1796126400000
-    ],
+    "PLTRBUSDT": [],
     "PLUMEUSDT": [],
     "PNUTUSDT": [],
     "POLUSDT": [],
@@ -4650,9 +4642,7 @@
     "QCOMBUSDT": [],
     "QIUSDT": [],
     "QKCUSDT": [],
-    "QNTBUSDT": [
-      1796126400000
-    ],
+    "QNTBUSDT": [],
     "QNTUSDT": [],
     "QQQBUSDT": [],
     "QTUMUSDT": [],
@@ -4666,7 +4656,9 @@
     "REUSDT": [],
     "REZUSDT": [],
     "RIFUSDT": [],
-    "RKLBBUSDT": [],
+    "RKLBBUSDT": [
+      1796140800000
+    ],
     "RLCUSDT": [],
     "ROBOUSDT": [],
     "RONINUSDT": [],
@@ -4733,9 +4725,7 @@
     "TQQQBUSDT": [],
     "TRBUSDT": [],
     "TREEUSDT": [],
-    "TRUMPUSDT": [
-      1796126400000
-    ],
+    "TRUMPUSDT": [],
     "TRXUSDT": [],
     "TSLABUSDT": [],
     "TSMBUSDT": [],
@@ -4790,9 +4780,7 @@
     "ZROUSDT": [],
     "ZRXUSDT": [],
     "币安人生USDT": [],
-    "DJTBUSDT": [
-      1796126400000
-    ],
+    "DJTBUSDT": [],
     "CRWDBUSDT": [],
     "MRNABUSDT": [],
     "SQQQBUSDT": [],
@@ -6991,11 +6979,13 @@
     "buy:TRXUSDT:1796083200000:3",
     "exit:CBRSBUSDT:1796112000000",
     "exit:BANANAUSDT:1796126400000",
-    "exit:QNTBUSDT:1796126400000"
+    "exit:QNTBUSDT:1796126400000",
+    "exit:COHRBUSDT:1796140800000",
+    "exit:GLWBUSDT:1796140800000"
   ],
-  "cycles": 177,
-  "messages_sent": 387,
-  "last_cycle_ms": 1796155435428,
+  "cycles": 178,
+  "messages_sent": 389,
+  "last_cycle_ms": 1796169840807,
   "daily_report_nw4h": {
     "last_report_day": "2026-12-01",
     "reported_trade_keys": [
