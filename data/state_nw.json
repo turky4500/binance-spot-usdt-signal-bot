@@ -3642,9 +3642,7 @@
     "COINBUSDT": [],
     "COMPUSDT": [],
     "COOKIEUSDT": [],
-    "COTIUSDT": [
-      1796180400000
-    ],
+    "COTIUSDT": [],
     "COWUSDT": [],
     "CRCLBUSDT": [],
     "CRDOBUSDT": [],
@@ -3780,7 +3778,9 @@
     "LINEAUSDT": [],
     "LINKUSDT": [],
     "LISTAUSDT": [],
-    "LITEBUSDT": [],
+    "LITEBUSDT": [
+      1796184000000
+    ],
     "LLYBUSDT": [],
     "LPTUSDT": [],
     "LQTYUSDT": [],
@@ -4116,7 +4116,9 @@
     "BEAMXUSDT": [],
     "BEBUSDT": [],
     "BELUSDT": [],
-    "BERAUSDT": [],
+    "BERAUSDT": [
+      1796184000000
+    ],
     "BICOUSDT": [],
     "BIGTIMEUSDT": [],
     "BIOUSDT": [],
@@ -4266,7 +4268,9 @@
     "JASMYUSDT": [],
     "JOEUSDT": [],
     "JPMBUSDT": [],
-    "JSTUSDT": [],
+    "JSTUSDT": [
+      1796184000000
+    ],
     "JTOUSDT": [],
     "JUPUSDT": [],
     "JUVUSDT": [],
@@ -4489,9 +4493,7 @@
     "USTCUSDT": [],
     "USUALUSDT": [],
     "UVXYBUSDT": [],
-    "VANAUSDT": [
-      1796180400000
-    ],
+    "VANAUSDT": [],
     "VETUSDT": [],
     "VIRTUALUSDT": [],
     "VTHOUSDT": [],
@@ -9084,7 +9086,8 @@
     ],
     "LITEBUSDT": [
       1795532400000,
-      1796176800000
+      1796176800000,
+      1796184000000
     ],
     "LLYBUSDT": [
       1795615200000
@@ -10766,9 +10769,9 @@
     "buy:VANAUSDT:1796173200000:1",
     "exit:VANAUSDT:1796180400000"
   ],
-  "cycles": 1253,
+  "cycles": 1254,
   "messages_sent": 3127,
-  "last_cycle_ms": 1796189636423,
+  "last_cycle_ms": 1796191422207,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
