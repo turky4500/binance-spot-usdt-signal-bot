@@ -1179,14 +1179,8 @@
       "last_entry_price": 0.0291
     },
     "TRXUSDT": {
-      "position": {
-        "entry_price": 0.2882,
-        "entry_time": 1796090400000,
-        "signal_bar_time": 1796086800000,
-        "signal_price": 0.2871,
-        "entry_count": 1
-      },
-      "entry_count": 1,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1796086800000,
       "last_entry_price": 0.2882
     },
@@ -3668,9 +3662,7 @@
     "ETCUSDT": [],
     "ETHFIUSDT": [],
     "ETHUSDT": [],
-    "EULUSDT": [
-      1796198400000
-    ],
+    "EULUSDT": [],
     "EWYBUSDT": [],
     "FETUSDT": [],
     "FFUSDT": [],
@@ -3697,7 +3689,9 @@
     "GMTUSDT": [],
     "GMXUSDT": [],
     "GNOUSDT": [],
-    "GNSUSDT": [],
+    "GNSUSDT": [
+      1796202000000
+    ],
     "GOOGLBUSDT": [],
     "GPROBUSDT": [],
     "GPSUSDT": [],
@@ -3779,9 +3773,7 @@
     "MASKUSDT": [],
     "MAVUSDT": [],
     "MBLUSDT": [],
-    "MDBBUSDT": [
-      1796198400000
-    ],
+    "MDBBUSDT": [],
     "MEGAUSDT": [],
     "MEMEUSDT": [],
     "METABUSDT": [],
@@ -3947,7 +3939,9 @@
     "TOWNSUSDT": [],
     "TQQQBUSDT": [],
     "TRBUSDT": [],
-    "TREEUSDT": [],
+    "TREEUSDT": [
+      1796202000000
+    ],
     "TRUMPUSDT": [],
     "TRXUSDT": [],
     "TSLABUSDT": [],
@@ -4234,9 +4228,7 @@
     "HYPEUSDT": [],
     "IBMBUSDT": [],
     "ICPUSDT": [],
-    "IDUSDT": [
-      1796198400000
-    ],
+    "IDUSDT": [],
     "ILVUSDT": [],
     "IMXUSDT": [],
     "INITUSDT": [],
@@ -4382,9 +4374,7 @@
     "REDUSDT": [],
     "RENDERUSDT": [],
     "REQUSDT": [],
-    "RESOLVUSDT": [
-      1796198400000
-    ],
+    "RESOLVUSDT": [],
     "REUSDT": [],
     "REZUSDT": [],
     "RIFUSDT": [],
@@ -4445,9 +4435,7 @@
     "SUPERUSDT": [],
     "SUSDT": [],
     "SUSHIUSDT": [],
-    "SXTUSDT": [
-      1796198400000
-    ],
+    "SXTUSDT": [],
     "SYNUSDT": [],
     "SYRUPUSDT": [],
     "TAOUSDT": [],
@@ -4463,7 +4451,9 @@
     "TRBUSDT": [],
     "TREEUSDT": [],
     "TRUMPUSDT": [],
-    "TRXUSDT": [],
+    "TRXUSDT": [
+      1796202000000
+    ],
     "TSLABUSDT": [],
     "TSMBUSDT": [],
     "TSTUSDT": [],
@@ -8747,7 +8737,8 @@
       1794193200000,
       1794279600000,
       1796065200000,
-      1796072400000
+      1796072400000,
+      1796202000000
     ],
     "GOOGLBUSDT": [
       1794582000000,
@@ -9991,7 +9982,8 @@
     ],
     "TREEUSDT": [
       1795186800000,
-      1795230000000
+      1795230000000,
+      1796202000000
     ],
     "TRUMPUSDT": [
       1794682800000,
@@ -10356,7 +10348,6 @@
     ]
   },
   "sent": [
-    "exit:SMCIBUSDT:1795438800000",
     "exit:SNXUSDT:1795438800000",
     "exit:SPYBUSDT:1795438800000",
     "exit:THETAUSDT:1795438800000",
@@ -10755,11 +10746,12 @@
     "exit:VANAUSDT:1796180400000",
     "exit:RAREUSDT:1796191200000",
     "exit:SXTUSDT:1796191200000",
-    "exit:IDUSDT:1796198400000"
+    "exit:IDUSDT:1796198400000",
+    "exit:TRXUSDT:1796202000000"
   ],
-  "cycles": 1263,
-  "messages_sent": 3130,
-  "last_cycle_ms": 1796207637072,
+  "cycles": 1264,
+  "messages_sent": 3131,
+  "last_cycle_ms": 1796209431897,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
