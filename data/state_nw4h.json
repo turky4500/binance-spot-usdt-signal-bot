@@ -4658,7 +4658,9 @@
     "QQQBUSDT": [],
     "QTUMUSDT": [],
     "RADUSDT": [],
-    "RAREUSDT": [],
+    "RAREUSDT": [
+      1796184000000
+    ],
     "RAYUSDT": [],
     "REDUSDT": [],
     "RENDERUSDT": [],
@@ -4749,9 +4751,7 @@
     "USARBUSDT": [],
     "USTCUSDT": [],
     "USUALUSDT": [],
-    "VANAUSDT": [
-      1796169600000
-    ],
+    "VANAUSDT": [],
     "VETUSDT": [],
     "VIRTUALUSDT": [],
     "VTHOUSDT": [],
@@ -7005,9 +7005,9 @@
     "exit:COHRBUSDT:1796140800000",
     "exit:GLWBUSDT:1796140800000"
   ],
-  "cycles": 180,
+  "cycles": 181,
   "messages_sent": 389,
-  "last_cycle_ms": 1796198629159,
+  "last_cycle_ms": 1796213037553,
   "daily_report_nw4h": {
     "last_report_day": "2026-12-01",
     "reported_trade_keys": [
