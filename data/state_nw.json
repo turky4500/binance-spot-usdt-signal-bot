@@ -3756,9 +3756,7 @@
     "JASMYUSDT": [],
     "JOEUSDT": [],
     "JPMBUSDT": [],
-    "JSTUSDT": [
-      1796162400000
-    ],
+    "JSTUSDT": [],
     "JTOUSDT": [],
     "JUPUSDT": [],
     "JUVUSDT": [],
@@ -3819,9 +3817,7 @@
     "MUBARAKUSDT": [],
     "MUBUSDT": [],
     "MUUBUSDT": [],
-    "MVLLBUSDT": [
-      1796162400000
-    ],
+    "MVLLBUSDT": [],
     "NBISBUSDT": [],
     "NEARUSDT": [],
     "NEIROUSDT": [],
@@ -3943,9 +3939,7 @@
     "STEEMUSDT": [],
     "STOUSDT": [],
     "STRAXUSDT": [],
-    "STRKUSDT": [
-      1796162400000
-    ],
+    "STRKUSDT": [],
     "STXBUSDT": [],
     "STXUSDT": [],
     "SUIUSDT": [],
@@ -4029,7 +4023,9 @@
     "币安人生USDT": [],
     "牛来USDT": [],
     "BOTBUSDT": [],
-    "BRKBBUSDT": [],
+    "BRKBBUSDT": [
+      1796166000000
+    ],
     "KSTRBUSDT": [],
     "TMFBUSDT": [],
     "VSTBUSDT": [],
@@ -4050,9 +4046,7 @@
     "AAOIBUSDT": [],
     "AAPLBUSDT": [],
     "AAVEUSDT": [],
-    "ACEUSDT": [
-      1796162400000
-    ],
+    "ACEUSDT": [],
     "ACHUSDT": [],
     "ACMUSDT": [],
     "ACTUSDT": [],
@@ -4202,7 +4196,9 @@
     "ETCUSDT": [],
     "ETHFIUSDT": [],
     "ETHUSDT": [],
-    "EULUSDT": [],
+    "EULUSDT": [
+      1796166000000
+    ],
     "EWYBUSDT": [],
     "FETUSDT": [],
     "FFUSDT": [],
@@ -4356,9 +4352,7 @@
     "ONGUSDT": [],
     "ONTUSDT": [],
     "OPENUSDT": [],
-    "OPGUSDT": [
-      1796162400000
-    ],
+    "OPGUSDT": [],
     "OPNUSDT": [],
     "OPUSDT": [],
     "ORCAUSDT": [],
@@ -10330,7 +10324,9 @@
       1794582000000,
       1795532400000
     ],
-    "BRKBBUSDT": [],
+    "BRKBBUSDT": [
+      1796166000000
+    ],
     "KSTRBUSDT": [
       1794546000000,
       1794805200000,
@@ -10764,9 +10760,9 @@
     "exit:AVGOBUSDT:1796140800000",
     "exit:XNOUSDT:1796158800000"
   ],
-  "cycles": 1243,
+  "cycles": 1244,
   "messages_sent": 3124,
-  "last_cycle_ms": 1796170320068,
+  "last_cycle_ms": 1796173423996,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
