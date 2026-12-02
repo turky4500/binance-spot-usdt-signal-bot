@@ -3285,14 +3285,8 @@
       "last_entry_price": 24.45
     },
     "VANAUSDT": {
-      "position": {
-        "entry_price": 0.733,
-        "entry_time": 1796176800000,
-        "signal_bar_time": 1796173200000,
-        "signal_price": 0.698,
-        "entry_count": 1
-      },
-      "entry_count": 1,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1796173200000,
       "last_entry_price": 0.733
     },
@@ -3548,9 +3542,7 @@
     "ACTUSDT": [],
     "ADAUSDT": [],
     "ADBEBUSDT": [],
-    "ADXUSDT": [
-      1796176800000
-    ],
+    "ADXUSDT": [],
     "AEROUSDT": [],
     "AEVOUSDT": [],
     "AGLDUSDT": [],
@@ -3630,9 +3622,7 @@
     "BREVUSDT": [],
     "BROCCOLI714USDT": [],
     "BTCUSDT": [],
-    "BTTCUSDT": [
-      1796176800000
-    ],
+    "BTTCUSDT": [],
     "C98USDT": [],
     "CAKEUSDT": [],
     "CATIUSDT": [],
@@ -3652,7 +3642,9 @@
     "COINBUSDT": [],
     "COMPUSDT": [],
     "COOKIEUSDT": [],
-    "COTIUSDT": [],
+    "COTIUSDT": [
+      1796180400000
+    ],
     "COWUSDT": [],
     "CRCLBUSDT": [],
     "CRDOBUSDT": [],
@@ -3788,9 +3780,7 @@
     "LINEAUSDT": [],
     "LINKUSDT": [],
     "LISTAUSDT": [],
-    "LITEBUSDT": [
-      1796176800000
-    ],
+    "LITEBUSDT": [],
     "LLYBUSDT": [],
     "LPTUSDT": [],
     "LQTYUSDT": [],
@@ -3822,18 +3812,14 @@
     "MOVEUSDT": [],
     "MOVRUSDT": [],
     "MRNABUSDT": [],
-    "MRVLBUSDT": [
-      1796176800000
-    ],
+    "MRVLBUSDT": [],
     "MSFTBUSDT": [],
     "MSTRBUSDT": [],
     "MTLUSDT": [],
     "MUBARAKUSDT": [],
     "MUBUSDT": [],
     "MUUBUSDT": [],
-    "MVLLBUSDT": [
-      1796176800000
-    ],
+    "MVLLBUSDT": [],
     "NBISBUSDT": [],
     "NEARUSDT": [],
     "NEIROUSDT": [],
@@ -4210,9 +4196,7 @@
     "ETCUSDT": [],
     "ETHFIUSDT": [],
     "ETHUSDT": [],
-    "EULUSDT": [
-      1796176800000
-    ],
+    "EULUSDT": [],
     "EWYBUSDT": [],
     "FETUSDT": [],
     "FFUSDT": [],
@@ -4505,7 +4489,9 @@
     "USTCUSDT": [],
     "USUALUSDT": [],
     "UVXYBUSDT": [],
-    "VANAUSDT": [],
+    "VANAUSDT": [
+      1796180400000
+    ],
     "VETUSDT": [],
     "VIRTUALUSDT": [],
     "VTHOUSDT": [],
@@ -10379,7 +10365,6 @@
     ]
   },
   "sent": [
-    "exit:SAPIENUSDT:1795438800000",
     "exit:SEIUSDT:1795438800000",
     "exit:SHAZBUSDT:1795438800000",
     "exit:SLPUSDT:1795438800000",
@@ -10778,11 +10763,12 @@
     "exit:AVGOBUSDT:1796140800000",
     "exit:XNOUSDT:1796158800000",
     "buy:QTUMUSDT:1796173200000:3",
-    "buy:VANAUSDT:1796173200000:1"
+    "buy:VANAUSDT:1796173200000:1",
+    "exit:VANAUSDT:1796180400000"
   ],
-  "cycles": 1251,
-  "messages_sent": 3126,
-  "last_cycle_ms": 1796186029433,
+  "cycles": 1252,
+  "messages_sent": 3127,
+  "last_cycle_ms": 1796187834027,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
