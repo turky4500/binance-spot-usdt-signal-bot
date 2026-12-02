@@ -3765,9 +3765,7 @@
     "MASKUSDT": [],
     "MAVUSDT": [],
     "MBLUSDT": [],
-    "MDBBUSDT": [
-      1796238000000
-    ],
+    "MDBBUSDT": [],
     "MEGAUSDT": [],
     "MEMEUSDT": [],
     "METABUSDT": [],
@@ -3842,7 +3840,9 @@
     "PSGUSDT": [],
     "PUMPUSDT": [],
     "PUNDIXUSDT": [],
-    "PYPLBUSDT": [],
+    "PYPLBUSDT": [
+      1796241600000
+    ],
     "PYTHUSDT": [],
     "QCOMBUSDT": [],
     "QIUSDT": [],
@@ -3858,7 +3858,9 @@
     "REDUSDT": [],
     "RENDERUSDT": [],
     "REQUSDT": [],
-    "RESOLVUSDT": [],
+    "RESOLVUSDT": [
+      1796241600000
+    ],
     "REUSDT": [],
     "REZUSDT": [],
     "RIFUSDT": [],
@@ -4030,9 +4032,7 @@
     "AIGENSYNUSDT": [],
     "AIUSDT": [],
     "AIXBTUSDT": [],
-    "ALABBUSDT": [
-      1796238000000
-    ],
+    "ALABBUSDT": [],
     "ALGOUSDT": [],
     "ALICEUSDT": [],
     "ALLOUSDT": [],
@@ -4127,13 +4127,11 @@
     "COTIUSDT": [],
     "COWUSDT": [],
     "CRCLBUSDT": [],
-    "CRDOBUSDT": [
-      1796238000000
-    ],
+    "CRDOBUSDT": [],
     "CRMBUSDT": [],
     "CRVUSDT": [],
     "CRWDBUSDT": [
-      1796238000000
+      1796241600000
     ],
     "CRWVBUSDT": [],
     "CTKUSDT": [],
@@ -4145,9 +4143,7 @@
     "CYPHBUSDT": [],
     "DASHUSDT": [],
     "DCRUSDT": [],
-    "DELLBUSDT": [
-      1796238000000
-    ],
+    "DELLBUSDT": [],
     "DEXEUSDT": [],
     "DGBUSDT": [],
     "DIAUSDT": [],
@@ -4170,7 +4166,9 @@
     "ENSOUSDT": [],
     "ENSUSDT": [],
     "ERAUSDT": [],
-    "ESPUSDT": [],
+    "ESPUSDT": [
+      1796241600000
+    ],
     "ETCUSDT": [],
     "ETHFIUSDT": [],
     "ETHUSDT": [],
@@ -4266,9 +4264,7 @@
     "LINEAUSDT": [],
     "LINKUSDT": [],
     "LISTAUSDT": [],
-    "LITEBUSDT": [
-      1796238000000
-    ],
+    "LITEBUSDT": [],
     "LLYBUSDT": [],
     "LPTUSDT": [],
     "LQTYUSDT": [],
@@ -4300,20 +4296,18 @@
     "MOVEUSDT": [],
     "MOVRUSDT": [],
     "MRNABUSDT": [],
-    "MRVLBUSDT": [
-      1796238000000
-    ],
+    "MRVLBUSDT": [],
     "MSFTBUSDT": [],
     "MSTRBUSDT": [],
     "MTLUSDT": [],
     "MUBARAKUSDT": [],
     "MUBUSDT": [],
     "MUUBUSDT": [],
-    "MVLLBUSDT": [
-      1796238000000
-    ],
+    "MVLLBUSDT": [],
     "NBISBUSDT": [],
-    "NEARUSDT": [],
+    "NEARUSDT": [
+      1796241600000
+    ],
     "NEIROUSDT": [],
     "NEOUSDT": [],
     "NEWTUSDT": [],
@@ -4396,7 +4390,7 @@
     "RWUSDUSDT": [],
     "SAGAUSDT": [],
     "SAHARAUSDT": [
-      1796238000000
+      1796241600000
     ],
     "SANDUSDT": [],
     "SANTOSUSDT": [],
@@ -4485,7 +4479,9 @@
     "WBTCUSDT": [],
     "WCTUSDT": [],
     "WDCBUSDT": [],
-    "WENBUSDT": [],
+    "WENBUSDT": [
+      1796241600000
+    ],
     "WIFUSDT": [],
     "WINUSDT": [],
     "WLDUSDT": [],
@@ -4519,11 +4515,9 @@
     "币安人生USDT": [],
     "牛来USDT": [],
     "BOTBUSDT": [
-      1796238000000
+      1796241600000
     ],
-    "BRKBBUSDT": [
-      1796238000000
-    ],
+    "BRKBBUSDT": [],
     "KSTRBUSDT": [],
     "TMFBUSDT": [],
     "VSTBUSDT": [],
@@ -10775,9 +10769,9 @@
     "exit:RADUSDT:1796223600000",
     "buy:VANAUSDT:1796223600000:2"
   ],
-  "cycles": 1284,
+  "cycles": 1285,
   "messages_sent": 3140,
-  "last_cycle_ms": 1796248535661,
+  "last_cycle_ms": 1796250844479,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
