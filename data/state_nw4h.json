@@ -1827,10 +1827,16 @@
       "last_entry_price": 0.011171
     },
     "KITEUSDT": {
-      "position": null,
-      "entry_count": 0,
-      "last_buy_bar": 0,
-      "last_entry_price": 0.0
+      "position": {
+        "entry_price": 0.1091,
+        "entry_time": 1796284800000,
+        "signal_bar_time": 1796270400000,
+        "signal_price": 0.1015,
+        "entry_count": 1
+      },
+      "entry_count": 1,
+      "last_buy_bar": 1796270400000,
+      "last_entry_price": 0.1091
     },
     "KMNOUSDT": {
       "position": null,
@@ -3872,7 +3878,9 @@
     "AMZNBUSDT": [],
     "ANIMEUSDT": [],
     "ANKRUSDT": [],
-    "APEUSDT": [],
+    "APEUSDT": [
+      1796270400000
+    ],
     "API3USDT": [],
     "APTUSDT": [],
     "ARBUSDT": [],
@@ -3883,7 +3891,9 @@
     "ARUSDT": [],
     "ASMLBUSDT": [],
     "ASRUSDT": [],
-    "ASTERUSDT": [],
+    "ASTERUSDT": [
+      1796270400000
+    ],
     "ASTRUSDT": [],
     "ASTSBUSDT": [],
     "ATMUSDT": [],
@@ -3928,7 +3938,9 @@
     "BONKUSDT": [],
     "BREVUSDT": [],
     "BROCCOLI714USDT": [],
-    "BTCUSDT": [],
+    "BTCUSDT": [
+      1796270400000
+    ],
     "BTTCUSDT": [],
     "C98USDT": [],
     "CAKEUSDT": [],
@@ -3990,7 +4002,7 @@
     "ETHFIUSDT": [],
     "ETHUSDT": [],
     "EULUSDT": [
-      1796256000000
+      1796270400000
     ],
     "EWYBUSDT": [],
     "FETUSDT": [],
@@ -4065,7 +4077,9 @@
     "KAVAUSDT": [],
     "KERNELUSDT": [],
     "KGSTUSDT": [],
-    "KITEUSDT": [],
+    "KITEUSDT": [
+      1796270400000
+    ],
     "KMNOUSDT": [],
     "KNCUSDT": [],
     "KORUBUSDT": [],
@@ -4084,9 +4098,7 @@
     "LTCUSDT": [],
     "LUMIAUSDT": [],
     "LUNAUSDT": [],
-    "LUNCUSDT": [
-      1796256000000
-    ],
+    "LUNCUSDT": [],
     "MAGICUSDT": [],
     "MANAUSDT": [],
     "MANTAUSDT": [],
@@ -4144,9 +4156,7 @@
     "ORCLBUSDT": [],
     "ORDIUSDT": [],
     "OSMOUSDT": [],
-    "PARTIUSDT": [
-      1796256000000
-    ],
+    "PARTIUSDT": [],
     "PAXGUSDT": [],
     "PENDLEUSDT": [],
     "PENGUUSDT": [],
@@ -4275,11 +4285,15 @@
     "WALUSDT": [],
     "WAXPUSDT": [],
     "WBETHUSDT": [],
-    "WBTCUSDT": [],
+    "WBTCUSDT": [
+      1796270400000
+    ],
     "WCTUSDT": [],
     "WDCBUSDT": [],
     "WIFUSDT": [],
-    "WINUSDT": [],
+    "WINUSDT": [
+      1796270400000
+    ],
     "WLDUSDT": [],
     "WLFIUSDT": [],
     "WOOUSDT": [],
@@ -4321,9 +4335,7 @@
   "prev_sell_bars": {
     "0GUSDT": [],
     "1000CATUSDT": [],
-    "1000CHEEMSUSDT": [
-      1796256000000
-    ],
+    "1000CHEEMSUSDT": [],
     "1000SATSUSDT": [],
     "1INCHUSDT": [],
     "1MBABYDOGEUSDT": [],
@@ -4390,7 +4402,9 @@
     "BANDUSDT": [],
     "BANKUSDT": [],
     "BARDUSDT": [],
-    "BARUSDT": [],
+    "BARUSDT": [
+      1796270400000
+    ],
     "BATUSDT": [],
     "BBUSDT": [],
     "BCHUSDT": [],
@@ -4416,9 +4430,7 @@
     "C98USDT": [],
     "CAKEUSDT": [],
     "CATIUSDT": [],
-    "CBRSBUSDT": [
-      1796256000000
-    ],
+    "CBRSBUSDT": [],
     "CELOUSDT": [],
     "CELRUSDT": [],
     "CETUSUSDT": [],
@@ -4675,9 +4687,7 @@
     "RUNEUSDT": [],
     "RVNUSDT": [],
     "SAGAUSDT": [],
-    "SAHARAUSDT": [
-      1796256000000
-    ],
+    "SAHARAUSDT": [],
     "SANDUSDT": [],
     "SANTOSUSDT": [],
     "SAPIENUSDT": [],
@@ -4746,9 +4756,7 @@
     "TWTUSDT": [],
     "UMAUSDT": [],
     "UNIUSDT": [],
-    "USARBUSDT": [
-      1796256000000
-    ],
+    "USARBUSDT": [],
     "USTCUSDT": [],
     "USUALUSDT": [],
     "VANAUSDT": [],
@@ -4792,7 +4800,9 @@
     "ZRXUSDT": [],
     "币安人生USDT": [],
     "DJTBUSDT": [],
-    "CRWDBUSDT": [],
+    "CRWDBUSDT": [
+      1796270400000
+    ],
     "MRNABUSDT": [],
     "SQQQBUSDT": [],
     "STXBUSDT": [],
@@ -5292,7 +5302,9 @@
     "KGSTUSDT": [
       1794556800000
     ],
-    "KITEUSDT": [],
+    "KITEUSDT": [
+      1796270400000
+    ],
     "KMNOUSDT": [],
     "KNCUSDT": [],
     "KORUBUSDT": [],
@@ -5876,7 +5888,8 @@
     "ANIMEUSDT": [],
     "ANKRUSDT": [],
     "APEUSDT": [
-      1796227200000
+      1796227200000,
+      1796270400000
     ],
     "API3USDT": [],
     "APTUSDT": [],
@@ -5895,7 +5908,9 @@
     "ASRUSDT": [
       1795176000000
     ],
-    "ASTERUSDT": [],
+    "ASTERUSDT": [
+      1796270400000
+    ],
     "ASTRUSDT": [],
     "ASTSBUSDT": [],
     "ATMUSDT": [],
@@ -5982,7 +5997,8 @@
     "BTCUSDT": [
       1794528000000,
       1794657600000,
-      1795176000000
+      1795176000000,
+      1796270400000
     ],
     "BTTCUSDT": [
       1794484800000,
@@ -6075,7 +6091,8 @@
     ],
     "EULUSDT": [
       1796198400000,
-      1796256000000
+      1796256000000,
+      1796270400000
     ],
     "EWYBUSDT": [],
     "FETUSDT": [],
@@ -6559,14 +6576,16 @@
     ],
     "WBTCUSDT": [
       1794528000000,
-      1795176000000
+      1795176000000,
+      1796270400000
     ],
     "WCTUSDT": [],
     "WDCBUSDT": [],
     "WIFUSDT": [],
     "WINUSDT": [
       1794585600000,
-      1794600000000
+      1794600000000,
+      1796270400000
     ],
     "WLDUSDT": [],
     "WLFIUSDT": [
@@ -7012,11 +7031,12 @@
     "exit:COHRBUSDT:1796140800000",
     "exit:GLWBUSDT:1796140800000",
     "exit:MEMEUSDT:1796198400000",
-    "exit:1000CHEEMSUSDT:1796227200000"
+    "exit:1000CHEEMSUSDT:1796227200000",
+    "buy:KITEUSDT:1796270400000:1"
   ],
-  "cycles": 187,
-  "messages_sent": 391,
-  "last_cycle_ms": 1796285028799,
+  "cycles": 188,
+  "messages_sent": 392,
+  "last_cycle_ms": 1796299422747,
   "daily_report_nw4h": {
     "last_report_day": "2026-12-02",
     "reported_trade_keys": [
