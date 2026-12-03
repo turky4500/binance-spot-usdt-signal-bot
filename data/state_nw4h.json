@@ -3989,7 +3989,9 @@
     "ETCUSDT": [],
     "ETHFIUSDT": [],
     "ETHUSDT": [],
-    "EULUSDT": [],
+    "EULUSDT": [
+      1796256000000
+    ],
     "EWYBUSDT": [],
     "FETUSDT": [],
     "FFUSDT": [],
@@ -4082,7 +4084,9 @@
     "LTCUSDT": [],
     "LUMIAUSDT": [],
     "LUNAUSDT": [],
-    "LUNCUSDT": [],
+    "LUNCUSDT": [
+      1796256000000
+    ],
     "MAGICUSDT": [],
     "MANAUSDT": [],
     "MANTAUSDT": [],
@@ -4140,7 +4144,9 @@
     "ORCLBUSDT": [],
     "ORDIUSDT": [],
     "OSMOUSDT": [],
-    "PARTIUSDT": [],
+    "PARTIUSDT": [
+      1796256000000
+    ],
     "PAXGUSDT": [],
     "PENDLEUSDT": [],
     "PENGUUSDT": [],
@@ -4308,16 +4314,16 @@
     "SQQQBUSDT": [],
     "STXBUSDT": [],
     "MARSCOINUSDT": [],
-    "CRMBUSDT": [
-      1796241600000
-    ],
+    "CRMBUSDT": [],
     "HIMSBUSDT": [],
     "牛来USDT": []
   },
   "prev_sell_bars": {
     "0GUSDT": [],
     "1000CATUSDT": [],
-    "1000CHEEMSUSDT": [],
+    "1000CHEEMSUSDT": [
+      1796256000000
+    ],
     "1000SATSUSDT": [],
     "1INCHUSDT": [],
     "1MBABYDOGEUSDT": [],
@@ -4410,7 +4416,9 @@
     "C98USDT": [],
     "CAKEUSDT": [],
     "CATIUSDT": [],
-    "CBRSBUSDT": [],
+    "CBRSBUSDT": [
+      1796256000000
+    ],
     "CELOUSDT": [],
     "CELRUSDT": [],
     "CETUSUSDT": [],
@@ -4667,7 +4675,9 @@
     "RUNEUSDT": [],
     "RVNUSDT": [],
     "SAGAUSDT": [],
-    "SAHARAUSDT": [],
+    "SAHARAUSDT": [
+      1796256000000
+    ],
     "SANDUSDT": [],
     "SANTOSUSDT": [],
     "SAPIENUSDT": [],
@@ -4736,7 +4746,9 @@
     "TWTUSDT": [],
     "UMAUSDT": [],
     "UNIUSDT": [],
-    "USARBUSDT": [],
+    "USARBUSDT": [
+      1796256000000
+    ],
     "USTCUSDT": [],
     "USUALUSDT": [],
     "VANAUSDT": [],
@@ -6062,7 +6074,8 @@
       1795176000000
     ],
     "EULUSDT": [
-      1796198400000
+      1796198400000,
+      1796256000000
     ],
     "EWYBUSDT": [],
     "FETUSDT": [],
@@ -6204,7 +6217,8 @@
     "LUMIAUSDT": [],
     "LUNAUSDT": [],
     "LUNCUSDT": [
-      1795276800000
+      1795276800000,
+      1796256000000
     ],
     "MAGICUSDT": [],
     "MANAUSDT": [],
@@ -6306,7 +6320,8 @@
     "ORDIUSDT": [],
     "OSMOUSDT": [],
     "PARTIUSDT": [
-      1794254400000
+      1794254400000,
+      1796256000000
     ],
     "PAXGUSDT": [
       1795089600000,
@@ -6999,9 +7014,9 @@
     "exit:MEMEUSDT:1796198400000",
     "exit:1000CHEEMSUSDT:1796227200000"
   ],
-  "cycles": 186,
+  "cycles": 187,
   "messages_sent": 391,
-  "last_cycle_ms": 1796270633016,
+  "last_cycle_ms": 1796285028799,
   "daily_report_nw4h": {
     "last_report_day": "2026-12-02",
     "reported_trade_keys": [
