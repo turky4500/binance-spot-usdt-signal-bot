@@ -3598,9 +3598,7 @@
     "BREVUSDT": [],
     "BROCCOLI714USDT": [],
     "BTCUSDT": [],
-    "BTTCUSDT": [
-      1796252400000
-    ],
+    "BTTCUSDT": [],
     "C98USDT": [],
     "CAKEUSDT": [],
     "CATIUSDT": [],
@@ -3848,7 +3846,9 @@
     "PSGUSDT": [],
     "PUMPUSDT": [],
     "PUNDIXUSDT": [],
-    "PYPLBUSDT": [],
+    "PYPLBUSDT": [
+      1796256000000
+    ],
     "PYTHUSDT": [],
     "QCOMBUSDT": [],
     "QIUSDT": [],
@@ -3930,9 +3930,7 @@
     "SYRUPUSDT": [],
     "TAOUSDT": [],
     "TFUELUSDT": [],
-    "THETAUSDT": [
-      1796252400000
-    ],
+    "THETAUSDT": [],
     "THEUSDT": [],
     "TIAUSDT": [],
     "TKOUSDT": [],
@@ -10768,9 +10766,9 @@
     "buy:VANAUSDT:1796223600000:2",
     "buy:LUNCUSDT:1796245200000:1"
   ],
-  "cycles": 1291,
+  "cycles": 1292,
   "messages_sent": 3141,
-  "last_cycle_ms": 1796261619708,
+  "last_cycle_ms": 1796263423899,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
