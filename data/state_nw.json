@@ -3598,7 +3598,9 @@
     "BREVUSDT": [],
     "BROCCOLI714USDT": [],
     "BTCUSDT": [],
-    "BTTCUSDT": [],
+    "BTTCUSDT": [
+      1796252400000
+    ],
     "C98USDT": [],
     "CAKEUSDT": [],
     "CATIUSDT": [],
@@ -3665,9 +3667,7 @@
     "EULUSDT": [],
     "EWYBUSDT": [],
     "FETUSDT": [],
-    "FFUSDT": [
-      1796248800000
-    ],
+    "FFUSDT": [],
     "FIDAUSDT": [],
     "FILUSDT": [],
     "FLNCBUSDT": [],
@@ -3930,7 +3930,9 @@
     "SYRUPUSDT": [],
     "TAOUSDT": [],
     "TFUELUSDT": [],
-    "THETAUSDT": [],
+    "THETAUSDT": [
+      1796252400000
+    ],
     "THEUSDT": [],
     "TIAUSDT": [],
     "TKOUSDT": [],
@@ -4182,9 +4184,7 @@
     "FLOKIUSDT": [],
     "FLOWUSDT": [],
     "FLUXUSDT": [],
-    "FOGOUSDT": [
-      1796248800000
-    ],
+    "FOGOUSDT": [],
     "FORMUSDT": [],
     "FRAXUSDT": [],
     "FTTUSDT": [],
@@ -4285,9 +4285,7 @@
     "MBLUSDT": [],
     "MDBBUSDT": [],
     "MEGAUSDT": [],
-    "MEMEUSDT": [
-      1796248800000
-    ],
+    "MEMEUSDT": [],
     "METABUSDT": [],
     "METISUSDT": [],
     "METUSDT": [],
@@ -8319,7 +8317,8 @@
       1796140800000,
       1796155200000,
       1796176800000,
-      1796212800000
+      1796212800000,
+      1796252400000
     ],
     "C98USDT": [
       1794664800000,
@@ -9951,7 +9950,8 @@
       1795748400000
     ],
     "THETAUSDT": [
-      1794686400000
+      1794686400000,
+      1796252400000
     ],
     "THEUSDT": [
       1794686400000,
@@ -10768,9 +10768,9 @@
     "buy:VANAUSDT:1796223600000:2",
     "buy:LUNCUSDT:1796245200000:1"
   ],
-  "cycles": 1289,
+  "cycles": 1290,
   "messages_sent": 3141,
-  "last_cycle_ms": 1796258035872,
+  "last_cycle_ms": 1796259825153,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
