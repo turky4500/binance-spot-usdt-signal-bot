@@ -699,14 +699,8 @@
       "last_entry_price": 0.0651
     },
     "MANTAUSDT": {
-      "position": {
-        "entry_price": 0.0328,
-        "entry_time": 1796054400000,
-        "signal_bar_time": 1796050800000,
-        "signal_price": 0.0326,
-        "entry_count": 1
-      },
-      "entry_count": 1,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1796050800000,
       "last_entry_price": 0.0328
     },
@@ -3732,9 +3726,7 @@
     "JASMYUSDT": [],
     "JOEUSDT": [],
     "JPMBUSDT": [],
-    "JSTUSDT": [
-      1796259600000
-    ],
+    "JSTUSDT": [],
     "JTOUSDT": [],
     "JUPUSDT": [],
     "JUVUSDT": [],
@@ -3765,7 +3757,7 @@
     "LUMIAUSDT": [],
     "LUNAUSDT": [],
     "LUNCUSDT": [
-      1796259600000
+      1796263200000
     ],
     "MAGICUSDT": [],
     "MANAUSDT": [],
@@ -3827,9 +3819,7 @@
     "ORCLBUSDT": [],
     "ORDIUSDT": [],
     "OSMOUSDT": [],
-    "PARTIUSDT": [
-      1796259600000
-    ],
+    "PARTIUSDT": [],
     "PAXGUSDT": [],
     "PDDBUSDT": [],
     "PENDLEUSDT": [],
@@ -4018,9 +4008,7 @@
   "prev_sell_bars": {
     "0GUSDT": [],
     "1000CATUSDT": [],
-    "1000CHEEMSUSDT": [
-      1796259600000
-    ],
+    "1000CHEEMSUSDT": [],
     "1000SATSUSDT": [],
     "1INCHUSDT": [],
     "1MBABYDOGEUSDT": [],
@@ -4111,9 +4099,7 @@
     "BNTUSDT": [],
     "BOMEUSDT": [],
     "BONKUSDT": [],
-    "BREVUSDT": [
-      1796259600000
-    ],
+    "BREVUSDT": [],
     "BROCCOLI714USDT": [],
     "BTCUSDT": [],
     "BTTCUSDT": [],
@@ -4142,9 +4128,7 @@
     "CRDOBUSDT": [],
     "CRMBUSDT": [],
     "CRVUSDT": [],
-    "CRWDBUSDT": [
-      1796259600000
-    ],
+    "CRWDBUSDT": [],
     "CRWVBUSDT": [],
     "CTKUSDT": [],
     "CTSIUSDT": [],
@@ -4285,7 +4269,9 @@
     "LUNCUSDT": [],
     "MAGICUSDT": [],
     "MANAUSDT": [],
-    "MANTAUSDT": [],
+    "MANTAUSDT": [
+      1796263200000
+    ],
     "MANTRAUSDT": [],
     "MARSCOINUSDT": [],
     "MASKUSDT": [],
@@ -4371,9 +4357,7 @@
     "QCOMBUSDT": [],
     "QIUSDT": [],
     "QKCUSDT": [],
-    "QNTBUSDT": [
-      1796259600000
-    ],
+    "QNTBUSDT": [],
     "QNTUSDT": [],
     "QQQBUSDT": [],
     "QTUMUSDT": [],
@@ -4399,7 +4383,9 @@
     "RVNUSDT": [],
     "RWUSDUSDT": [],
     "SAGAUSDT": [],
-    "SAHARAUSDT": [],
+    "SAHARAUSDT": [
+      1796263200000
+    ],
     "SANDUSDT": [],
     "SANTOSUSDT": [],
     "SAPIENUSDT": [],
@@ -9121,7 +9107,8 @@
       1795161600000,
       1795179600000,
       1795222800000,
-      1796259600000
+      1796259600000,
+      1796263200000
     ],
     "MAGICUSDT": [
       1794672000000,
@@ -10379,7 +10366,6 @@
     ]
   },
   "sent": [
-    "exit:XAIUSDT:1795438800000",
     "exit:XVSUSDT:1795438800000",
     "exit:ZENUSDT:1795438800000",
     "exit:ZKUSDT:1795438800000",
@@ -10778,11 +10764,12 @@
     "exit:BRKBBUSDT:1796223600000",
     "exit:RADUSDT:1796223600000",
     "buy:VANAUSDT:1796223600000:2",
-    "buy:LUNCUSDT:1796245200000:1"
+    "buy:LUNCUSDT:1796245200000:1",
+    "exit:MANTAUSDT:1796263200000"
   ],
-  "cycles": 1295,
-  "messages_sent": 3141,
-  "last_cycle_ms": 1796268839179,
+  "cycles": 1296,
+  "messages_sent": 3142,
+  "last_cycle_ms": 1796270628638,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
