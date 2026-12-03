@@ -22,7 +22,9 @@ import os
 import time
 import uuid
 from dataclasses import dataclass
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from src.binance_client import BinanceClient
 from src.config import AppConfig
@@ -82,9 +84,6 @@ def pct_label(value: float) -> str:
 
 
 def stamp_ms(ms: int, timezone_name: str) -> str:
-    from datetime import datetime, timezone
-    from zoneinfo import ZoneInfo
-
     moment = datetime.fromtimestamp(ms / 1000, tz=timezone.utc).astimezone(ZoneInfo(timezone_name))
     hour12 = moment.hour % 12 or 12
     day_part = "صباحًا" if moment.hour < 12 else "مساءً"
@@ -261,8 +260,12 @@ class Rsi3SignalBot:
         gross = (exit_price / entry - 1.0) * 100.0
         net = gross - 2.0 * self.settings.commission_side_pct
         symbol = trade["symbol"]
-        won = net > 0
-        head = "✅ رابحة" if won else "🛑 خاسرة"
+        if reason == "stop_loss":
+            head = "🛑 وقف خسارة"
+        elif net > 0:
+            head = "✅ رابحة"
+        else:
+            head = "🛑 خاسرة"
         duration = humanize_duration_ar(int(trade["entry_time"]), exit_time_ms)
         return (
             f"{head} — {symbol}\n"
@@ -330,6 +333,99 @@ class Rsi3SignalBot:
         self.state["event_log"] = self.state["event_log"][-500:]
         self._send(self._exit_text(trade, exit_price, reason, exit_time_ms))
 
+    # ── رسائل بوابة السوق ──────────────────────────────
+    def _handle_gate_flip(self, gate_open: bool, gate_close: float, gate_ema: float, now_ms: int) -> None:
+        """رسالة عند كل انقلاب لبوابة BTC (فتح/إغلاق)؛ أول رصد يُخزَّن بصمت."""
+        prev = self.state.get("gate_open")
+        self.state["gate_open"] = gate_open
+        if prev is None or bool(prev) == gate_open:
+            return
+        close_txt = format_price(gate_close, self.ticks.get("BTCUSDT"))
+        ema_txt = format_price(gate_ema, self.ticks.get("BTCUSDT"))
+        if gate_open:
+            text = (
+                "🟢 بوابة السوق مفتوحة — النظام التاسع\n"
+                "\n"
+                f"إغلاق BTC اليومي رجع فوق EMA20 اليومي ({close_txt} ← {ema_txt}).\n"
+                "الإشارات الآن منتظرة: أول RSI(3) تحت 10 على زوج مباح فوق EMA200 = دخول.\n"
+                "\n"
+                f"⏱ {stamp_ms(now_ms, self.config.timezone_name)}"
+            )
+        else:
+            text = (
+                "🔴 بوابة السوق أُغلقت — النظام التاسع\n"
+                "\n"
+                f"إغلاق BTC اليومي نزل تحت EMA20 اليومي ({close_txt} ← {ema_txt}).\n"
+                "لا دخول جديد حتى تفتح البوابة من جديد.\n"
+                "الصفقات المفتوحة تُدار طبيعيًا (وقف / خروج RSI / مهلة).\n"
+                "\n"
+                f"⏱ {stamp_ms(now_ms, self.config.timezone_name)}"
+            )
+        self.state["event_log"].append({"type": "gate_open" if gate_open else "gate_closed", "time_ms": now_ms})
+        self.state["event_log"] = self.state["event_log"][-500:]
+        self._send(text)
+
+    # ── التقرير اليومي ──────────────────────────────
+    def _read_journal(self) -> list[dict]:
+        path = Path(self.settings.journal_file)
+        if not path.exists():
+            return []
+        try:
+            with path.open("r", newline="", encoding="utf-8") as f:
+                return list(csv.DictReader(f))
+        except (OSError, csv.Error):
+            return []
+
+    def send_daily_report_if_due(self, now_ms: int, gate_open: bool) -> None:
+        """تقرير يوم الأمس، يُرسل في أول ساعة بعد منتصف الليل بتوقيت الرياض (مرة واحدة)."""
+        tz = ZoneInfo(self.config.timezone_name)
+        now_local = datetime.fromtimestamp(now_ms / 1000, tz=timezone.utc).astimezone(tz)
+        if now_local.hour != 0:
+            return
+        report_day = (now_local - timedelta(days=1)).date()
+        key = report_day.isoformat()
+        if self.state["daily_report"].get("last_reported_for_date") == key:
+            return
+        day_start = datetime(report_day.year, report_day.month, report_day.day, tzinfo=tz)
+        start_ms = int(day_start.timestamp() * 1000)
+        end_ms = start_ms + 86_400_000
+
+        def _ms(row: dict, field: str) -> int:
+            try:
+                return int(float(row.get(field) or 0))
+            except (TypeError, ValueError):
+                return 0
+
+        rows = self._read_journal()
+        entries = [r for r in rows if start_ms <= _ms(r, "entry_time_ms") < end_ms]
+        exits = [r for r in rows if start_ms <= _ms(r, "exit_time_ms") < end_ms and r.get("outcome")]
+
+        def _net(r: dict) -> float:
+            try:
+                return float(r.get("net_return_pct") or 0.0)
+            except (TypeError, ValueError):
+                return 0.0
+
+        wins = [r for r in exits if _net(r) > 0]
+        losses = [r for r in exits if _net(r) <= 0]
+        total_net = sum(_net(r) for r in exits)
+        win_rate = (100.0 * len(wins) / len(exits)) if exits else 0.0
+        open_count = len(self.state["open_trades"])
+        gate_txt = "🟢 مفتوحة" if gate_open else "🔴 مغلقة"
+        day_name = ["الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت", "الأحد"][day_start.weekday()]
+        text = (
+            f"📊 التقرير اليومي — {STRATEGY_LABEL}\n"
+            f"{day_name} {key}\n"
+            "\n"
+            f"📥 إشارات الدخول: {len(entries)}\n"
+            f"✅ رابحة: {len(wins)}   🛑 خاسرة: {len(losses)}   (نسبة النجاح {win_rate:.0f}%)\n"
+            f"💰 مجموع الصافي بعد العمولة: {pct_label(total_net)}\n"
+            f"📂 صفقات مفتوحة الآن: {open_count}\n"
+            f"🚪 بوابة السوق: {gate_txt}"
+        )
+        self._send(text)
+        self.state["daily_report"]["last_reported_for_date"] = key
+
     # ── الدورة الرئيسية ──────────────────────────────
     def run_cycle(self) -> None:
         settings = self.settings
@@ -344,6 +440,7 @@ class Rsi3SignalBot:
 
         gate_open, gate_close, gate_ema = self.gate_state()
         log.info("gate: %s (btc close %.2f vs ema %.2f)", "open" if gate_open else "CLOSED", gate_close, gate_ema)
+        self._handle_gate_flip(gate_open, gate_close, gate_ema, server_time)
 
         klines_map = self.client.get_klines_for_symbols(symbols, settings.interval, settings.kline_limit)
         failed = getattr(self.client, "last_failed_symbols", [])
@@ -437,6 +534,8 @@ class Rsi3SignalBot:
                 })
                 self.state["event_log"] = self.state["event_log"][-500:]
                 self._send(self._entry_text(new_trade))
+
+        self.send_daily_report_if_due(server_time, gate_open)
 
         self.store.save(self.state)
 
