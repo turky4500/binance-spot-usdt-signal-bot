@@ -3872,9 +3872,7 @@
     "AMZNBUSDT": [],
     "ANIMEUSDT": [],
     "ANKRUSDT": [],
-    "APEUSDT": [
-      1796227200000
-    ],
+    "APEUSDT": [],
     "API3USDT": [],
     "APTUSDT": [],
     "ARBUSDT": [],
@@ -4310,16 +4308,16 @@
     "SQQQBUSDT": [],
     "STXBUSDT": [],
     "MARSCOINUSDT": [],
-    "CRMBUSDT": [],
+    "CRMBUSDT": [
+      1796241600000
+    ],
     "HIMSBUSDT": [],
     "牛来USDT": []
   },
   "prev_sell_bars": {
     "0GUSDT": [],
     "1000CATUSDT": [],
-    "1000CHEEMSUSDT": [
-      1796227200000
-    ],
+    "1000CHEEMSUSDT": [],
     "1000SATSUSDT": [],
     "1INCHUSDT": [],
     "1MBABYDOGEUSDT": [],
@@ -4412,9 +4410,7 @@
     "C98USDT": [],
     "CAKEUSDT": [],
     "CATIUSDT": [],
-    "CBRSBUSDT": [
-      1796227200000
-    ],
+    "CBRSBUSDT": [],
     "CELOUSDT": [],
     "CELRUSDT": [],
     "CETUSUSDT": [],
@@ -4517,9 +4513,7 @@
     "HOTUSDT": [],
     "HUMAUSDT": [],
     "HYPERUSDT": [],
-    "IBMBUSDT": [
-      1796227200000
-    ],
+    "IBMBUSDT": [],
     "ICPUSDT": [],
     "IDUSDT": [],
     "ILVUSDT": [],
@@ -4649,9 +4643,7 @@
     "QCOMBUSDT": [],
     "QIUSDT": [],
     "QKCUSDT": [],
-    "QNTBUSDT": [
-      1796227200000
-    ],
+    "QNTBUSDT": [],
     "QNTUSDT": [],
     "QQQBUSDT": [],
     "QTUMUSDT": [],
@@ -7007,9 +6999,9 @@
     "exit:MEMEUSDT:1796198400000",
     "exit:1000CHEEMSUSDT:1796227200000"
   ],
-  "cycles": 185,
+  "cycles": 186,
   "messages_sent": 391,
-  "last_cycle_ms": 1796256233829,
+  "last_cycle_ms": 1796270633016,
   "daily_report_nw4h": {
     "last_report_day": "2026-12-02",
     "reported_trade_keys": [
