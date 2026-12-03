@@ -513,14 +513,8 @@
       "last_entry_price": 5.86
     },
     "ETHUSDT": {
-      "position": {
-        "entry_price": 1595.72,
-        "entry_time": 1796277600000,
-        "signal_bar_time": 1796274000000,
-        "signal_price": 1583.52,
-        "entry_count": 1
-      },
-      "entry_count": 1,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1796274000000,
       "last_entry_price": 1595.72
     },
@@ -4348,9 +4342,7 @@
   "prev_sell_bars": {
     "0GUSDT": [],
     "1000CATUSDT": [],
-    "1000CHEEMSUSDT": [
-      1796328000000
-    ],
+    "1000CHEEMSUSDT": [],
     "1000SATSUSDT": [],
     "1INCHUSDT": [],
     "1MBABYDOGEUSDT": [],
@@ -4427,7 +4419,9 @@
     "BCHUSDT": [],
     "BEAMXUSDT": [],
     "BEBUSDT": [],
-    "BELUSDT": [],
+    "BELUSDT": [
+      1796331600000
+    ],
     "BERAUSDT": [],
     "BICOUSDT": [],
     "BIGTIMEUSDT": [],
@@ -4437,7 +4431,9 @@
     "BMTUSDT": [],
     "BNBUSDT": [],
     "BNCBUSDT": [],
-    "BNSOLUSDT": [],
+    "BNSOLUSDT": [
+      1796331600000
+    ],
     "BNTUSDT": [],
     "BOMEUSDT": [],
     "BONKUSDT": [],
@@ -4478,9 +4474,7 @@
     "CVCUSDT": [],
     "CVXUSDT": [],
     "CYBERUSDT": [],
-    "CYPHBUSDT": [
-      1796328000000
-    ],
+    "CYPHBUSDT": [],
     "DASHUSDT": [],
     "DCRUSDT": [],
     "DELLBUSDT": [],
@@ -4509,7 +4503,9 @@
     "ESPUSDT": [],
     "ETCUSDT": [],
     "ETHFIUSDT": [],
-    "ETHUSDT": [],
+    "ETHUSDT": [
+      1796331600000
+    ],
     "EULUSDT": [],
     "EWYBUSDT": [],
     "FETUSDT": [],
@@ -4642,10 +4638,10 @@
     "MUBUSDT": [],
     "MUUBUSDT": [],
     "MVLLBUSDT": [],
-    "NBISBUSDT": [
-      1796328000000
+    "NBISBUSDT": [],
+    "NEARUSDT": [
+      1796331600000
     ],
-    "NEARUSDT": [],
     "NEIROUSDT": [],
     "NEOUSDT": [],
     "NEWTUSDT": [],
@@ -4749,7 +4745,9 @@
     "SMHBUSDT": [],
     "SNDKBUSDT": [],
     "SNXUSDT": [],
-    "SNXXBUSDT": [],
+    "SNXXBUSDT": [
+      1796331600000
+    ],
     "SOLUSDT": [],
     "SOLVUSDT": [],
     "SOMIUSDT": [],
@@ -4773,7 +4771,9 @@
     "SUPERUSDT": [],
     "SUSDT": [],
     "SUSHIUSDT": [],
-    "SXTUSDT": [],
+    "SXTUSDT": [
+      1796331600000
+    ],
     "SYNUSDT": [],
     "SYRUPUSDT": [],
     "TAOUSDT": [],
@@ -4811,13 +4811,13 @@
     "VTHOUSDT": [],
     "WALUSDT": [],
     "WAXPUSDT": [],
-    "WBETHUSDT": [],
+    "WBETHUSDT": [
+      1796331600000
+    ],
     "WBTCUSDT": [],
     "WCTUSDT": [],
     "WDCBUSDT": [],
-    "WENBUSDT": [
-      1796328000000
-    ],
+    "WENBUSDT": [],
     "WIFUSDT": [],
     "WINUSDT": [],
     "WLDUSDT": [],
@@ -11272,7 +11272,6 @@
     ]
   },
   "sent": [
-    "exit:AEROUSDT:1796094000000",
     "exit:ETHUSDT:1796094000000",
     "exit:KSMUSDT:1796094000000",
     "exit:NOTUSDT:1796094000000",
@@ -11671,11 +11670,12 @@
     "buy:NEWTUSDT:1796324400000:1",
     "buy:OPNUSDT:1796324400000:4",
     "buy:PROVEUSDT:1796324400000:2",
-    "buy:VETUSDT:1796324400000:3"
+    "buy:VETUSDT:1796324400000:3",
+    "exit:ETHUSDT:1796331600000"
   ],
-  "cycles": 1334,
-  "messages_sent": 3502,
-  "last_cycle_ms": 1796337241516,
+  "cycles": 1335,
+  "messages_sent": 3503,
+  "last_cycle_ms": 1796339022726,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
