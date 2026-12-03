@@ -1,0 +1,99 @@
+name: RSI3 Bot Cron
+
+# النظام التاسع — RSI3 (فريم 4H): اصطياد الهبوط الحاد داخل الاتجاه الصاعد.
+# نظام مستقل تمامًا: حالة ودفتر وكاش شرعي منفصلة، لا يلمس ملفات الأنظمة الأخرى.
+# إشارات فقط — لا أوامر شراء/بيع. الإيقاف: متغير RSI3_DISABLED=true في إعدادات المستودع.
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'  # كل 5 دقائق UTC — أقل تكرار يدعمه GitHub Actions
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rsi3-signal-bot-cron
+  cancel-in-progress: false
+
+jobs:
+  run-bot:
+    if: ${{ vars.RSI3_DISABLED != 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      TELEGRAM_MUTE: "0"   # النظام نشط رسائيًا بقرار المستخدم (2026-12-03)
+      TIMEZONE: Asia/Riyadh
+      BINANCE_BASE_URL: https://data-api.binance.vision
+      BINANCE_QUOTE_ASSET: USDT
+      REQUEST_TIMEOUT: 20
+      MAX_WORKERS: 10
+      HALAL_REFRESH_HOURS: 6
+      LOG_LEVEL: INFO
+      # ── النظام التاسع (RSI3) — مسارات مستقلة ──
+      RSI3_STATE_FILE: data/state_rsi3.json
+      RSI3_JOURNAL_FILE: data/trades_log_rsi3.csv
+      RSI3_HALAL_DIR: data/rsi3
+      # ── قواعد النظام (اعتمدها المستخدم 2026-12-03) ──
+      RSI3_INTERVAL: "4h"
+      RSI3_KLINE_LIMIT: 300          # EMA200 + هامش؛ وزن الطلب = 2
+      RSI3_RSI_LEN: 3
+      RSI3_ENTRY_BELOW: "10"         # دخول: RSI(3) أقل من 10
+      RSI3_EXIT_ABOVE: "50"          # خروج: RSI(3) فوق 50
+      RSI3_EMA_LEN: "200"            # لا دخول إلا فوق EMA200 (4H)
+      RSI3_ATR_LEN: "14"
+      RSI3_STOP_ATR_MULT: "3"        # الوقف = الدخول − 3×ATR(14)
+      RSI3_MAX_BARS: 30              # مهلة الخروج: 30 شمعة (5 أيام)
+      RSI3_GATE_ENABLED: "1"         # بوابة السوق: إغلاق BTC اليومي فوق EMA20 اليومي
+      RSI3_GATE_SYMBOL: BTCUSDT
+      RSI3_GATE_INTERVAL: "1d"
+      RSI3_GATE_EMA_LEN: "20"
+      RSI3_HALAL_ONLY: "1"           # الأزواج المباحة فقط (حكم 0)
+      RSI3_COMMISSION_SIDE_PCT: "0.1"  # العمولة لكل جهة % (للدفتر فقط)
+      RSI3_FAIL_SKIP_PCT: "5"        # تجاوز الدورة إذا فشل جلب أكثر من 5% من الرموز
+      EXCLUDE_PEGGED_STABLES: "1"
+      TELEGRAM_MIN_INTERVAL_SECONDS: "1.05"
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run RSI3 bot once
+        run: python run_rsi3_once.py
+
+      - name: Commit state updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No state changes to commit"
+            exit 0
+          fi
+          git commit -m "chore: update RSI3 bot state [skip ci]"
+
+          # دورات متزامنة قد تتصادم على data/ — نُبقي نسختنا (الأحدث) عبر -X theirs.
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            if git rebase -X theirs origin/main; then
+              if git push origin HEAD:main; then
+                echo "State pushed on attempt $attempt"
+                exit 0
+              fi
+            fi
+            git rebase --abort 2>/dev/null || true
+            echo "Retry $attempt: another run updated the state first, retrying..."
+            sleep $((attempt * 5))
+          done
+          echo "::warning::Could not push state after 5 attempts; next run will pick it up."
