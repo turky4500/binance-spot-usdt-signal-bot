@@ -1,5 +1,5 @@
 {
-  "last_processed_open_time": 1796169600000,
+  "last_processed_open_time": 1796256000000,
   "last_entry_bar_time": {
     "GTCUSDT": 1793404800000,
     "HUMAUSDT": 1793059200000,
@@ -191,7 +191,7 @@
     "HOTUSDT": 1794182400000,
     "HAEDALUSDT": 1794528000000,
     "MMTUSDT": 1795564800000,
-    "LISTAUSDT": 1795910400000,
+    "LISTAUSDT": 1796256000000,
     "KITEUSDT": 1795996800000
   },
   "open_trades": {
@@ -206,29 +206,11 @@
       "size_suggest_pct": 0.06920570264765782,
       "entry_time": 1796169599999,
       "entry_bar_open_time": 1796083200000,
-      "last_check_ms": 1796298840000,
+      "last_check_ms": 1796369400000,
       "peak_price": 0.003516,
       "last_stop_alert_price": 0.00322828,
       "stop_updates_count": 2,
       "halal_verdict": "ℹ️ لا يوجد حكم",
-      "silent": true
-    },
-    "LISTAUSDT": {
-      "trade_id": "LISTAUSDT-1796169600000",
-      "symbol": "LISTAUSDT",
-      "entry_price": 0.0871,
-      "stop_price": 0.0839,
-      "pivot_stop": 0.0839,
-      "target_price": 0.09349999999999999,
-      "stop_dist_pct": 3.673938002296205,
-      "size_suggest_pct": 0.27218750000000047,
-      "entry_time": 1796255999999,
-      "entry_bar_open_time": 1796169600000,
-      "last_check_ms": 1796256059999,
-      "peak_price": 0.0962,
-      "last_stop_alert_price": 0.0839,
-      "stop_updates_count": 0,
-      "halal_verdict": "⛔ غير مباح",
       "silent": true
     }
   },
@@ -4907,6 +4889,11 @@
       "type": "entry",
       "symbol": "LISTAUSDT",
       "time_ms": 1796255999999
+    },
+    {
+      "type": "exit_loss",
+      "symbol": "LISTAUSDT",
+      "time_ms": 1796256119999
     }
   ],
   "daily_report": {
