@@ -1,7 +1,7 @@
-name: NW 1M TSLAB (حلقة كل دقيقة بلا موعد نهاية)
+name: NW 1H TSLAB (دورة كل إغلاق شمعة ساعة بلا موعد نهاية)
 
 # ملف جديد بالتوازي: ما يلمس أي workflow موجود ولا ملفات الحالة الأخرى.
-# يشغّل نظام NW (Nadaraya-Watson Envelope) على TSLABUSDT فريم 1 دقيقة، بنفس
+# يشغّل نظام NW (Nadaraya-Watson Envelope) على TSLABUSDT فريم 1 ساعة، بنفس
 # شروط الريبو، في حلقة داخل job واحد كل ~60 ثانية. مفتوح بلا موعد نهاية: كل
 # تشغيل يعمل 5 ساعات ثم يطلق التشغيل التالي تلقائيًا (حد GitHub 6 ساعات).
 # الحالة (المركز المفتوح) تنتقل عبر actions/cache، بلا commits.
@@ -38,8 +38,8 @@ jobs:
       REQUEST_TIMEOUT: "20"
       MAX_WORKERS: "4"
       LOG_LEVEL: INFO
-      NW_STATE_FILE: data/state_nw1m.json
-      NW_TRADE_LOG: data/trades_log_nw1m.csv
+      NW_STATE_FILE: data/state_nw1h_tslab.json
+      NW_TRADE_LOG: data/trades_log_nw1h_tslab.csv
       NW_HALAL_PRIMARY: data/daily_trend/halal_academy.json
       NW_HALAL_EXTRA: data/daily_trend/halal_extra.json
       NW_HALAL_CACHE: data/zigzag/halal_verdicts.json
@@ -59,6 +59,7 @@ jobs:
       # بوابة الحكم الشرعي على GitHub Actions تقرأ الملف عبر هذا التوكن (بدونه تُحجب كل التوصيات الجديدة بصمت)
       NW_HALAL_GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       NW1M_SYMBOL: TSLABUSDT
+      NW1M_INTERVAL: 1h
       NW1M_RUN_MINUTES: "300"
       NW1M_SEED_ENTRY: ${{ github.event.inputs.seed_entry }}
     steps:
@@ -76,35 +77,35 @@ jobs:
       - name: Restore state (open position carry-over)
         uses: actions/cache/restore@v4
         with:
-          path: data/state_nw1m.json
-          key: nw1m-tslab-state-restore-${{ github.run_id }}
+          path: data/state_nw1h_tslab.json
+          key: nw1h-tslab-state-restore-${{ github.run_id }}
           restore-keys: |
-            nw1m-tslab-state-
+            nw1h-tslab-state-
 
       - name: Restore trade log (for the daily report)
         uses: actions/cache/restore@v4
         with:
-          path: data/trades_log_nw1m.csv
-          key: nw1m-tslab-log-restore-${{ github.run_id }}
+          path: data/trades_log_nw1h_tslab.csv
+          key: nw1h-tslab-log-restore-${{ github.run_id }}
           restore-keys: |
-            nw1m-tslab-log-
+            nw1h-tslab-log-
 
-      - name: NW 1M loop (5h per run)
+      - name: NW 1H loop (5h per run, one cycle per hourly close)
         run: python run_nw1m_loop.py
 
       - name: Save state
         if: ${{ success() }}
         uses: actions/cache/save@v4
         with:
-          path: data/state_nw1m.json
-          key: nw1m-tslab-state-${{ github.run_id }}-${{ github.run_attempt }}
+          path: data/state_nw1h_tslab.json
+          key: nw1h-tslab-state-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Save trade log
         if: ${{ success() }}
         uses: actions/cache/save@v4
         with:
-          path: data/trades_log_nw1m.csv
-          key: nw1m-tslab-log-${{ github.run_id }}-${{ github.run_attempt }}
+          path: data/trades_log_nw1h_tslab.csv
+          key: nw1h-tslab-log-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Chain next run (open-ended)
         if: ${{ success() }}
