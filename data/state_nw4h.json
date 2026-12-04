@@ -3392,11 +3392,11 @@
         "entry_time": 1794758400000,
         "signal_bar_time": 1794744000000,
         "signal_price": 0.3042,
-        "entry_count": 5
+        "entry_count": 6
       },
-      "entry_count": 5,
-      "last_buy_bar": 1796313600000,
-      "last_entry_price": 0.283
+      "entry_count": 6,
+      "last_buy_bar": 1796356800000,
+      "last_entry_price": 0.2814
     },
     "TSLABUSDT": {
       "position": {
@@ -3507,10 +3507,16 @@
       "last_entry_price": 0.0
     },
     "VANAUSDT": {
-      "position": null,
-      "entry_count": 0,
-      "last_buy_bar": 1795219200000,
-      "last_entry_price": 0.534
+      "position": {
+        "entry_price": 0.591,
+        "entry_time": 1796371200000,
+        "signal_bar_time": 1796356800000,
+        "signal_price": 0.586,
+        "entry_count": 1
+      },
+      "entry_count": 1,
+      "last_buy_bar": 1796356800000,
+      "last_entry_price": 0.591
     },
     "VETUSDT": {
       "position": null,
@@ -3976,7 +3982,7 @@
     "BMNRBUSDT": [],
     "BMTUSDT": [],
     "BNBUSDT": [
-      1796342400000
+      1796356800000
     ],
     "BNSOLUSDT": [],
     "BNTUSDT": [],
@@ -4033,7 +4039,9 @@
     "DYDXUSDT": [],
     "DYMUSDT": [],
     "EDENUSDT": [],
-    "EDUUSDT": [],
+    "EDUUSDT": [
+      1796356800000
+    ],
     "EGLDUSDT": [],
     "EIGENUSDT": [],
     "ENAUSDT": [],
@@ -4109,9 +4117,7 @@
     "IRENBUSDT": [],
     "JASMYUSDT": [],
     "JOEUSDT": [],
-    "JSTUSDT": [
-      1796342400000
-    ],
+    "JSTUSDT": [],
     "JTOUSDT": [],
     "JUPUSDT": [],
     "JUVUSDT": [],
@@ -4149,9 +4155,7 @@
     "MAVUSDT": [],
     "MBLUSDT": [],
     "MEGAUSDT": [],
-    "MEMEUSDT": [
-      1796342400000
-    ],
+    "MEMEUSDT": [],
     "METABUSDT": [],
     "METISUSDT": [],
     "METUSDT": [],
@@ -4176,7 +4180,9 @@
     "NEIROUSDT": [],
     "NEOUSDT": [],
     "NEWTUSDT": [],
-    "NEXOUSDT": [],
+    "NEXOUSDT": [
+      1796356800000
+    ],
     "NFLXBUSDT": [],
     "NIGHTUSDT": [],
     "NILUSDT": [],
@@ -4193,7 +4199,9 @@
     "ONGUSDT": [],
     "ONTUSDT": [],
     "OPENUSDT": [],
-    "OPGUSDT": [],
+    "OPGUSDT": [
+      1796356800000
+    ],
     "OPNUSDT": [],
     "OPUSDT": [],
     "ORCAUSDT": [],
@@ -4218,9 +4226,7 @@
     "POWRUSDT": [],
     "PROMUSDT": [],
     "PROVEUSDT": [],
-    "PSGUSDT": [
-      1796342400000
-    ],
+    "PSGUSDT": [],
     "PUMPUSDT": [],
     "PUNDIXUSDT": [],
     "PYPLBUSDT": [],
@@ -4238,9 +4244,7 @@
     "REDUSDT": [],
     "RENDERUSDT": [],
     "REQUSDT": [],
-    "RESOLVUSDT": [
-      1796342400000
-    ],
+    "RESOLVUSDT": [],
     "REUSDT": [],
     "REZUSDT": [],
     "RIFUSDT": [],
@@ -4292,7 +4296,9 @@
     "STRKUSDT": [],
     "STXUSDT": [],
     "SUIUSDT": [],
-    "SUNUSDT": [],
+    "SUNUSDT": [
+      1796356800000
+    ],
     "SUPERUSDT": [],
     "SUSDT": [],
     "SUSHIUSDT": [],
@@ -4313,7 +4319,7 @@
     "TREEUSDT": [],
     "TRUMPUSDT": [],
     "TRXUSDT": [
-      1796342400000
+      1796356800000
     ],
     "TSLABUSDT": [],
     "TSMBUSDT": [],
@@ -4328,7 +4334,9 @@
     "USARBUSDT": [],
     "USTCUSDT": [],
     "USUALUSDT": [],
-    "VANAUSDT": [],
+    "VANAUSDT": [
+      1796356800000
+    ],
     "VETUSDT": [],
     "VIRTUALUSDT": [],
     "VTHOUSDT": [],
@@ -4392,7 +4400,9 @@
     "ACEUSDT": [],
     "ACHUSDT": [],
     "ACMUSDT": [],
-    "ACTUSDT": [],
+    "ACTUSDT": [
+      1796356800000
+    ],
     "ADAUSDT": [],
     "ADXUSDT": [],
     "AEROUSDT": [],
@@ -4457,7 +4467,9 @@
     "BELUSDT": [],
     "BERAUSDT": [],
     "BICOUSDT": [],
-    "BIGTIMEUSDT": [],
+    "BIGTIMEUSDT": [
+      1796356800000
+    ],
     "BIOUSDT": [],
     "BLURUSDT": [],
     "BMNRBUSDT": [],
@@ -4485,9 +4497,7 @@
     "CHRUSDT": [],
     "CHZUSDT": [],
     "CITYUSDT": [],
-    "CKBUSDT": [
-      1796342400000
-    ],
+    "CKBUSDT": [],
     "COHRBUSDT": [],
     "COINBUSDT": [],
     "COMPUSDT": [],
@@ -5784,7 +5794,8 @@
       1795219200000,
       1796083200000,
       1796284800000,
-      1796313600000
+      1796313600000,
+      1796356800000
     ],
     "TSLABUSDT": [
       1795190400000
@@ -5816,7 +5827,8 @@
     ],
     "USUALUSDT": [],
     "VANAUSDT": [
-      1795219200000
+      1795219200000,
+      1796356800000
     ],
     "VETUSDT": [],
     "VIRTUALUSDT": [
@@ -6065,7 +6077,8 @@
       1794528000000,
       1794657600000,
       1795176000000,
-      1796342400000
+      1796342400000,
+      1796356800000
     ],
     "BNSOLUSDT": [],
     "BNTUSDT": [
@@ -6156,7 +6169,9 @@
     "DYDXUSDT": [],
     "DYMUSDT": [],
     "EDENUSDT": [],
-    "EDUUSDT": [],
+    "EDUUSDT": [
+      1796356800000
+    ],
     "EGLDUSDT": [],
     "EIGENUSDT": [],
     "ENAUSDT": [],
@@ -6382,7 +6397,8 @@
     "NEOUSDT": [],
     "NEWTUSDT": [],
     "NEXOUSDT": [
-      1794614400000
+      1794614400000,
+      1796356800000
     ],
     "NFLXBUSDT": [],
     "NIGHTUSDT": [
@@ -6416,7 +6432,8 @@
     "OPGUSDT": [
       1796011200000,
       1796126400000,
-      1796299200000
+      1796299200000,
+      1796356800000
     ],
     "OPNUSDT": [],
     "OPUSDT": [],
@@ -6599,7 +6616,8 @@
     "STXUSDT": [],
     "SUIUSDT": [],
     "SUNUSDT": [
-      1795219200000
+      1795219200000,
+      1796356800000
     ],
     "SUPERUSDT": [],
     "SUSDT": [],
@@ -6735,8 +6753,6 @@
     "牛来USDT": []
   },
   "sent": [
-    "buy:QNTBUSDT:1794528000000:1",
-    "buy:TURTLEUSDT:1794528000000:1",
     "buy:WBETHUSDT:1794528000000:2",
     "buy:KGSTUSDT:1794556800000:1",
     "buy:AMATBUSDT:1794571200000:1",
@@ -7134,11 +7150,13 @@
     "buy:TRXUSDT:1796313600000:5",
     "buy:XNOUSDT:1796313600000:2",
     "buy:XRPUSDT:1796313600000:4",
-    "exit:ZECUSDT:1796328000000"
+    "exit:ZECUSDT:1796328000000",
+    "buy:TRXUSDT:1796356800000:6",
+    "buy:VANAUSDT:1796356800000:1"
   ],
-  "cycles": 195,
-  "messages_sent": 424,
-  "last_cycle_ms": 1796378687802,
+  "cycles": 196,
+  "messages_sent": 426,
+  "last_cycle_ms": 1796385820203,
   "daily_report_nw4h": {
     "last_report_day": "2026-12-03",
     "reported_trade_keys": [
