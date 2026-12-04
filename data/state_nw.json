@@ -285,14 +285,8 @@
       "last_entry_price": 0.00833
     },
     "CKBUSDT": {
-      "position": {
-        "entry_price": 0.000876,
-        "entry_time": 1796371200000,
-        "signal_bar_time": 1796367600000,
-        "signal_price": 0.000871,
-        "entry_count": 1
-      },
-      "entry_count": 1,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1796367600000,
       "last_entry_price": 0.000876
     },
@@ -3459,14 +3453,8 @@
       "last_entry_price": 0.1124
     },
     "SUSDT": {
-      "position": {
-        "entry_price": 0.02545,
-        "entry_time": 1796292000000,
-        "signal_bar_time": 1796288400000,
-        "signal_price": 0.02532,
-        "entry_count": 1
-      },
-      "entry_count": 1,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1796288400000,
       "last_entry_price": 0.02545
     },
@@ -3994,7 +3982,9 @@
     "CRWVBUSDT": [],
     "CTKUSDT": [],
     "CTSIUSDT": [],
-    "CUSDT": [],
+    "CUSDT": [
+      1796385600000
+    ],
     "CVCUSDT": [],
     "CVXUSDT": [],
     "CYBERUSDT": [],
@@ -4112,9 +4102,7 @@
     "KMNOUSDT": [],
     "KNCUSDT": [],
     "KORUBUSDT": [],
-    "KSMUSDT": [
-      1796382000000
-    ],
+    "KSMUSDT": [],
     "LAUSDT": [],
     "LAYERUSDT": [],
     "LAZIOUSDT": [],
@@ -4188,9 +4176,7 @@
     "OPNUSDT": [],
     "OPUSDT": [],
     "ORCAUSDT": [],
-    "ORCLBUSDT": [
-      1796382000000
-    ],
+    "ORCLBUSDT": [],
     "ORDIUSDT": [],
     "OSMOUSDT": [],
     "PARTIUSDT": [],
@@ -4393,7 +4379,9 @@
     "ACEUSDT": [],
     "ACHUSDT": [],
     "ACMUSDT": [],
-    "ACTUSDT": [],
+    "ACTUSDT": [
+      1796385600000
+    ],
     "ADAUSDT": [],
     "ADBEBUSDT": [],
     "ADXUSDT": [],
@@ -4405,9 +4393,7 @@
     "AIUSDT": [],
     "AIXBTUSDT": [],
     "ALABBUSDT": [],
-    "ALGOUSDT": [
-      1796382000000
-    ],
+    "ALGOUSDT": [],
     "ALICEUSDT": [],
     "ALLOUSDT": [],
     "ALPINEUSDT": [],
@@ -4493,7 +4479,9 @@
     "CHRUSDT": [],
     "CHZUSDT": [],
     "CITYUSDT": [],
-    "CKBUSDT": [],
+    "CKBUSDT": [
+      1796385600000
+    ],
     "COHRBUSDT": [],
     "COINBUSDT": [],
     "COMPUSDT": [],
@@ -4791,9 +4779,7 @@
     "SPKUSDT": [],
     "SPYBUSDT": [],
     "SQQQBUSDT": [],
-    "SSVUSDT": [
-      1796382000000
-    ],
+    "SSVUSDT": [],
     "STEEMUSDT": [],
     "STOUSDT": [],
     "STRAXUSDT": [],
@@ -4803,7 +4789,9 @@
     "SUIUSDT": [],
     "SUNUSDT": [],
     "SUPERUSDT": [],
-    "SUSDT": [],
+    "SUSDT": [
+      1796385600000
+    ],
     "SUSHIUSDT": [],
     "SXTUSDT": [],
     "SYNUSDT": [],
@@ -4881,7 +4869,9 @@
     "币安人生USDT": [],
     "牛来USDT": [],
     "BOTBUSDT": [],
-    "BRKBBUSDT": [],
+    "BRKBBUSDT": [
+      1796385600000
+    ],
     "KSTRBUSDT": [],
     "TMFBUSDT": [],
     "VSTBUSDT": [],
@@ -9237,7 +9227,8 @@
       1794679200000,
       1794686400000,
       1796281200000,
-      1796288400000
+      1796288400000,
+      1796385600000
     ],
     "CVCUSDT": [
       1794686400000,
@@ -11401,8 +11392,6 @@
     ]
   },
   "sent": [
-    "buy:SSVUSDT:1796205600000:5",
-    "buy:VANAUSDT:1796209200000:1",
     "buy:EDUUSDT:1796212800000:1",
     "buy:XNOUSDT:1796216400000:1",
     "exit:GSBUSDT:1796220000000",
@@ -11800,11 +11789,13 @@
     "buy:TWTUSDT:1796374800000:4",
     "buy:XRPUSDT:1796374800000:3",
     "buy:KSMUSDT:1796382000000:2",
-    "exit:SSVUSDT:1796382000000"
+    "exit:SSVUSDT:1796382000000",
+    "exit:CKBUSDT:1796385600000",
+    "exit:SUSDT:1796385600000"
   ],
-  "cycles": 1362,
-  "messages_sent": 3531,
-  "last_cycle_ms": 1796391223055,
+  "cycles": 1363,
+  "messages_sent": 3533,
+  "last_cycle_ms": 1796393028201,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
