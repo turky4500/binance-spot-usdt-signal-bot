@@ -788,10 +788,10 @@
         "entry_time": 1796378400000,
         "signal_bar_time": 1796374800000,
         "signal_price": 2.26,
-        "entry_count": 1
+        "entry_count": 2
       },
-      "entry_count": 1,
-      "last_buy_bar": 1796374800000,
+      "entry_count": 2,
+      "last_buy_bar": 1796382000000,
       "last_entry_price": 2.27
     },
     "LAUSDT": {
@@ -1341,14 +1341,8 @@
       "last_entry_price": 0.002
     },
     "SSVUSDT": {
-      "position": {
-        "entry_price": 2.575,
-        "entry_time": 1795896000000,
-        "signal_bar_time": 1795892400000,
-        "signal_price": 2.552,
-        "entry_count": 5
-      },
-      "entry_count": 5,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1796205600000,
       "last_entry_price": 2.207
     },
@@ -4118,7 +4112,9 @@
     "KMNOUSDT": [],
     "KNCUSDT": [],
     "KORUBUSDT": [],
-    "KSMUSDT": [],
+    "KSMUSDT": [
+      1796382000000
+    ],
     "LAUSDT": [],
     "LAYERUSDT": [],
     "LAZIOUSDT": [],
@@ -4192,7 +4188,9 @@
     "OPNUSDT": [],
     "OPUSDT": [],
     "ORCAUSDT": [],
-    "ORCLBUSDT": [],
+    "ORCLBUSDT": [
+      1796382000000
+    ],
     "ORDIUSDT": [],
     "OSMOUSDT": [],
     "PARTIUSDT": [],
@@ -4407,7 +4405,9 @@
     "AIUSDT": [],
     "AIXBTUSDT": [],
     "ALABBUSDT": [],
-    "ALGOUSDT": [],
+    "ALGOUSDT": [
+      1796382000000
+    ],
     "ALICEUSDT": [],
     "ALLOUSDT": [],
     "ALPINEUSDT": [],
@@ -4791,7 +4791,9 @@
     "SPKUSDT": [],
     "SPYBUSDT": [],
     "SQQQBUSDT": [],
-    "SSVUSDT": [],
+    "SSVUSDT": [
+      1796382000000
+    ],
     "STEEMUSDT": [],
     "STOUSDT": [],
     "STRAXUSDT": [],
@@ -6618,7 +6620,8 @@
       1796281200000,
       1796288400000,
       1796299200000,
-      1796374800000
+      1796374800000,
+      1796382000000
     ],
     "LAUSDT": [
       1794672000000,
@@ -11398,8 +11401,6 @@
     ]
   },
   "sent": [
-    "exit:IDUSDT:1796198400000",
-    "exit:TRXUSDT:1796202000000",
     "buy:SSVUSDT:1796205600000:5",
     "buy:VANAUSDT:1796209200000:1",
     "buy:EDUUSDT:1796212800000:1",
@@ -11797,11 +11798,13 @@
     "buy:KSMUSDT:1796374800000:1",
     "buy:STRAXUSDT:1796374800000:5",
     "buy:TWTUSDT:1796374800000:4",
-    "buy:XRPUSDT:1796374800000:3"
+    "buy:XRPUSDT:1796374800000:3",
+    "buy:KSMUSDT:1796382000000:2",
+    "exit:SSVUSDT:1796382000000"
   ],
-  "cycles": 1360,
-  "messages_sent": 3529,
-  "last_cycle_ms": 1796387618932,
+  "cycles": 1361,
+  "messages_sent": 3531,
+  "last_cycle_ms": 1796389418934,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
