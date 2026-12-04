@@ -10,7 +10,7 @@
   "unknown": [],
   "note": "هذا الملف مصدر الحكم الأساسي للبوت (الأولوية على cryptohalal.cc). القيمة: 0=مباح، 1=غير مباح، 2=مشبوه.",
   "precedence": "halal_academy.json > halal_extra.json > data/zigzag/halal_verdicts.json",
-  "last_check_utc": "2026-12-04T01:33:29Z",
+  "last_check_utc": "2026-12-04T02:08:37Z",
   "refresh_hours": 0.5,
   "merge_only": true,
   "site_directory_rows": 848,
@@ -21,13 +21,7 @@
   ],
   "unclear_articles": [],
   "added_last_run": [],
-  "changed_last_run": [
-    {
-      "symbol": "OG",
-      "from": 2,
-      "to": 0
-    }
-  ],
+  "changed_last_run": [],
   "retained_not_on_site": 7,
   "unverified_symbols": [],
   "primary_sha256": "4ec3c1fda35c86fa154e8f455025080fbce1e7cddf0dd819b1e0eb1db98c08ab",
