@@ -21,6 +21,7 @@ os.environ.setdefault("NW_STATE_FILE", "data/state_nw1m.json")
 os.environ.setdefault("NW_TRADE_LOG", "data/trades_log_nw1m.csv")
 
 from nw_bot import build_nw_bot
+from src.nw_halal_gate import Decision
 from src.nw_state import NWStateStore, symbol_state
 from src.telegram_client import install_redaction
 
@@ -45,6 +46,20 @@ def build():
                                  state_key="daily_report_nw1m", interval_ms=60_000)
 
     bot.send_daily_report_if_due = daily
+
+    # استثناء صريح بأمر المستخدم (2026-12-04 12:29): TSLABUSDT وحده يتجاوز بوابة
+    # الأكاديمية في مراقب 1M هذا فقط. أي رمز آخر يمرّ على البوابة الأصلية كما هي.
+    gate = bot._entry_check
+
+    def entry_check(symbol):
+        if symbol == "TSLABUSDT":
+            return Decision(True, "halal")
+        return gate(symbol)
+
+    for name in ("begin_cycle",):
+        if hasattr(gate, name):
+            setattr(entry_check, name, getattr(gate, name))
+    bot._entry_check = entry_check
     original = bot._send_once
 
     def send_once(state, key, text):
