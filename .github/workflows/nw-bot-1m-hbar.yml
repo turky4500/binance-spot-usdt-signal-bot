@@ -1,7 +1,7 @@
-name: NW 1M HBAR (حلقة كل دقيقة لين 11 مساء)
+name: NW 1M TSLAB (حلقة كل دقيقة بلا موعد نهاية)
 
 # ملف جديد بالتوازي: ما يلمس أي workflow موجود ولا ملفات الحالة الأخرى.
-# يشغّل نظام NW (Nadaraya-Watson Envelope) على HBARUSDT فريم 1 دقيقة، بنفس
+# يشغّل نظام NW (Nadaraya-Watson Envelope) على TSLABUSDT فريم 1 دقيقة، بنفس
 # شروط الريبو، في حلقة داخل job واحد كل ~60 ثانية. مفتوح بلا موعد نهاية: كل
 # تشغيل يعمل 5 ساعات ثم يطلق التشغيل التالي تلقائيًا (حد GitHub 6 ساعات).
 # الحالة (المركز المفتوح) تنتقل عبر actions/cache، بلا commits.
@@ -58,7 +58,7 @@ jobs:
       NW_USE_EXCLUDE_FILE: "0"
       # بوابة الحكم الشرعي على GitHub Actions تقرأ الملف عبر هذا التوكن (بدونه تُحجب كل التوصيات الجديدة بصمت)
       NW_HALAL_GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      NW1M_SYMBOL: HBARUSDT
+      NW1M_SYMBOL: TSLABUSDT
       NW1M_RUN_MINUTES: "300"
       NW1M_SEED_ENTRY: ${{ github.event.inputs.seed_entry }}
     steps:
@@ -77,17 +77,17 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: data/state_nw1m.json
-          key: nw1m-state-restore-${{ github.run_id }}
+          key: nw1m-tslab-state-restore-${{ github.run_id }}
           restore-keys: |
-            nw1m-state-
+            nw1m-tslab-state-
 
       - name: Restore trade log (for the daily report)
         uses: actions/cache/restore@v4
         with:
           path: data/trades_log_nw1m.csv
-          key: nw1m-log-restore-${{ github.run_id }}
+          key: nw1m-tslab-log-restore-${{ github.run_id }}
           restore-keys: |
-            nw1m-log-
+            nw1m-tslab-log-
 
       - name: NW 1M loop (5h per run)
         run: python run_nw1m_loop.py
@@ -97,14 +97,14 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: data/state_nw1m.json
-          key: nw1m-state-${{ github.run_id }}-${{ github.run_attempt }}
+          key: nw1m-tslab-state-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Save trade log
         if: ${{ success() }}
         uses: actions/cache/save@v4
         with:
           path: data/trades_log_nw1m.csv
-          key: nw1m-log-${{ github.run_id }}-${{ github.run_attempt }}
+          key: nw1m-tslab-log-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Chain next run (open-ended)
         if: ${{ success() }}

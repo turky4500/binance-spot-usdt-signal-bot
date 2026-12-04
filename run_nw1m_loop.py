@@ -1,8 +1,8 @@
-"""NW (Nadaraya-Watson Envelope) على HBARUSDT فريم 1 دقيقة، حلقة كل دقيقة بلا موعد نهاية.
+"""NW (Nadaraya-Watson Envelope) على TSLABUSDT فريم 1 دقيقة، حلقة كل دقيقة بلا موعد نهاية.
 
 ملف جديد بالتوازي مع البوتات الحالية: ما يعدّل أي ملف موجود. يعيد استخدام
 build_nw_bot() كما هو (نفس الشروط والرسائل والحكم الشرعي)، ويبدّل فقط:
-الفريم = 1m، الكون = HBARUSDT فقط، سطر الفريم في الرسالة، وملف حالة منفصل.
+الفريم = 1m، الكون = TSLABUSDT فقط، سطر الفريم في الرسالة، وملف حالة منفصل.
 الحلقة تشتغل NW1M_RUN_MINUTES دقيقة ثم تنتهي، والـ workflow يعيد تشغيل نفسه
 (حد GitHub للمهمة الواحدة 6 ساعات). الحالة تنتقل بين التشغيلات عبر actions/cache،
 بدون أي commit على المستودع.
@@ -25,7 +25,7 @@ from src.nw_state import NWStateStore, symbol_state
 from src.telegram_client import install_redaction
 
 RIYADH = ZoneInfo("Asia/Riyadh")
-SYMBOL = os.getenv("NW1M_SYMBOL", "HBARUSDT")
+SYMBOL = os.getenv("NW1M_SYMBOL", "TSLABUSDT")
 RUN_MINUTES = float(os.getenv("NW1M_RUN_MINUTES", "300"))
 FRAME_1H = "🕐 فريم الساعة (1H) · Nadaraya"
 FRAME_1M = "🕐 فريم دقيقة (1M) · Nadaraya"
@@ -41,7 +41,7 @@ def build():
     def daily(now_ms):
         # تقرير يومي عبر تيليجرام 12:00 AM الرياض، بدالة المستودع نفسها ومفتاح حالة مستقل
         from src.nw_daily_report import send_daily_report_if_due
-        send_daily_report_if_due(bot, now_ms, frame_label="NW 1M · HBARUSDT",
+        send_daily_report_if_due(bot, now_ms, frame_label=f"NW 1M · {SYMBOL}",
                                  state_key="daily_report_nw1m", interval_ms=60_000)
 
     bot.send_daily_report_if_due = daily
