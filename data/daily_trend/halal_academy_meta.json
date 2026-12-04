@@ -1,7 +1,7 @@
 {
   "source": "btcacademy.online",
   "source_url": "https://btcacademy.online/عملات-رقمية-حلال-أم-حرام/",
-  "fetched_at": "2026-12-03",
+  "fetched_at": "2026-12-04",
   "methodology": "الموقع: إن لم يجد خدمات حرام أو مشبوهة ⇒ حلال. الحكم يُقرأ من جملة «فإن عملة X …» في المقال؛ وإن لم توجد تُستخدم جملة «جميع الخدمات التي تقدمها حرام أو مشبوهة» ⇒ حرام، أو وسم الموقع «عملة X حلال».",
   "total": 854,
   "halal": 479,
@@ -10,7 +10,7 @@
   "unknown": [],
   "note": "هذا الملف مصدر الحكم الأساسي للبوت (الأولوية على cryptohalal.cc). القيمة: 0=مباح، 1=غير مباح، 2=مشبوه.",
   "precedence": "halal_academy.json > halal_extra.json > data/zigzag/halal_verdicts.json",
-  "last_check_utc": "2026-12-03T23:58:33Z",
+  "last_check_utc": "2026-12-04T00:29:00Z",
   "refresh_hours": 0.5,
   "merge_only": true,
   "site_directory_rows": 848,
@@ -20,21 +20,8 @@
     "STRK"
   ],
   "unclear_articles": [],
-  "added_last_run": [
-    "DIA"
-  ],
-  "changed_last_run": [
-    {
-      "symbol": "CHZ",
-      "from": 0,
-      "to": 2
-    },
-    {
-      "symbol": "OG",
-      "from": 0,
-      "to": 2
-    }
-  ],
+  "added_last_run": [],
+  "changed_last_run": [],
   "retained_not_on_site": 7,
   "unverified_symbols": [],
   "primary_sha256": "9013823d91dc82e75fb124c429d68bd6c098ca3fe16729dce4f068ed5fbca6a6",
