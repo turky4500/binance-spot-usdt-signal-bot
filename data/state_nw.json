@@ -69,14 +69,8 @@
       "last_entry_price": 0.00414
     },
     "AMPUSDT": {
-      "position": {
-        "entry_price": 0.000445,
-        "entry_time": 1796292000000,
-        "signal_bar_time": 1796288400000,
-        "signal_price": 0.000441,
-        "entry_count": 3
-      },
-      "entry_count": 3,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1796360400000,
       "last_entry_price": 0.000448
     },
@@ -1443,14 +1437,8 @@
       "last_entry_price": 0.0241
     },
     "TRXUSDT": {
-      "position": {
-        "entry_price": 0.2897,
-        "entry_time": 1796277600000,
-        "signal_bar_time": 1796274000000,
-        "signal_price": 0.2885,
-        "entry_count": 3
-      },
-      "entry_count": 3,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1796367600000,
       "last_entry_price": 0.2807
     },
@@ -3982,9 +3970,7 @@
     "CRWVBUSDT": [],
     "CTKUSDT": [],
     "CTSIUSDT": [],
-    "CUSDT": [
-      1796385600000
-    ],
+    "CUSDT": [],
     "CVCUSDT": [],
     "CVXUSDT": [],
     "CYBERUSDT": [],
@@ -4379,9 +4365,7 @@
     "ACEUSDT": [],
     "ACHUSDT": [],
     "ACMUSDT": [],
-    "ACTUSDT": [
-      1796385600000
-    ],
+    "ACTUSDT": [],
     "ADAUSDT": [],
     "ADBEBUSDT": [],
     "ADXUSDT": [],
@@ -4401,7 +4385,9 @@
     "AMATBUSDT": [],
     "AMCBUSDT": [],
     "AMDBUSDT": [],
-    "AMPUSDT": [],
+    "AMPUSDT": [
+      1796389200000
+    ],
     "AMZNBUSDT": [],
     "ANIMEUSDT": [],
     "ANKRUSDT": [],
@@ -4479,9 +4465,7 @@
     "CHRUSDT": [],
     "CHZUSDT": [],
     "CITYUSDT": [],
-    "CKBUSDT": [
-      1796385600000
-    ],
+    "CKBUSDT": [],
     "COHRBUSDT": [],
     "COINBUSDT": [],
     "COMPUSDT": [],
@@ -4680,7 +4664,9 @@
     "OGNUSDT": [],
     "OGUSDT": [],
     "ONDOUSDT": [],
-    "ONEUSDT": [],
+    "ONEUSDT": [
+      1796389200000
+    ],
     "ONGUSDT": [],
     "ONTUSDT": [],
     "OPENUSDT": [],
@@ -4789,9 +4775,7 @@
     "SUIUSDT": [],
     "SUNUSDT": [],
     "SUPERUSDT": [],
-    "SUSDT": [
-      1796385600000
-    ],
+    "SUSDT": [],
     "SUSHIUSDT": [],
     "SXTUSDT": [],
     "SYNUSDT": [],
@@ -4809,7 +4793,9 @@
     "TRBUSDT": [],
     "TREEUSDT": [],
     "TRUMPUSDT": [],
-    "TRXUSDT": [],
+    "TRXUSDT": [
+      1796389200000
+    ],
     "TSLABUSDT": [],
     "TSMBUSDT": [],
     "TSTUSDT": [],
@@ -4869,9 +4855,7 @@
     "币安人生USDT": [],
     "牛来USDT": [],
     "BOTBUSDT": [],
-    "BRKBBUSDT": [
-      1796385600000
-    ],
+    "BRKBBUSDT": [],
     "KSTRBUSDT": [],
     "TMFBUSDT": [],
     "VSTBUSDT": [],
@@ -11392,8 +11376,6 @@
     ]
   },
   "sent": [
-    "buy:EDUUSDT:1796212800000:1",
-    "buy:XNOUSDT:1796216400000:1",
     "exit:GSBUSDT:1796220000000",
     "exit:AMPUSDT:1796223600000",
     "exit:BRKBBUSDT:1796223600000",
@@ -11791,11 +11773,13 @@
     "buy:KSMUSDT:1796382000000:2",
     "exit:SSVUSDT:1796382000000",
     "exit:CKBUSDT:1796385600000",
-    "exit:SUSDT:1796385600000"
+    "exit:SUSDT:1796385600000",
+    "exit:AMPUSDT:1796389200000",
+    "exit:TRXUSDT:1796389200000"
   ],
-  "cycles": 1364,
-  "messages_sent": 3533,
-  "last_cycle_ms": 1796394830503,
+  "cycles": 1365,
+  "messages_sent": 3535,
+  "last_cycle_ms": 1796396625869,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
