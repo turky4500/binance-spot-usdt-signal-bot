@@ -26,11 +26,11 @@
         "entry_time": 1796292000000,
         "signal_bar_time": 1796288400000,
         "signal_price": 0.0366,
-        "entry_count": 1
+        "entry_count": 2
       },
-      "entry_count": 1,
-      "last_buy_bar": 1796288400000,
-      "last_entry_price": 0.0369
+      "entry_count": 2,
+      "last_buy_bar": 1796421600000,
+      "last_entry_price": 0.034
     },
     "AIXBTUSDT": {
       "position": null,
@@ -87,10 +87,16 @@
       "last_entry_price": 0.000448
     },
     "ANKRUSDT": {
-      "position": null,
-      "entry_count": 0,
-      "last_buy_bar": 1796299200000,
-      "last_entry_price": 0.00295
+      "position": {
+        "entry_price": 0.00253,
+        "entry_time": 1796425200000,
+        "signal_bar_time": 1796421600000,
+        "signal_price": 0.00249,
+        "entry_count": 1
+      },
+      "entry_count": 1,
+      "last_buy_bar": 1796421600000,
+      "last_entry_price": 0.00253
     },
     "APEUSDT": {
       "position": null,
@@ -188,11 +194,11 @@
         "entry_time": 1796277600000,
         "signal_bar_time": 1796274000000,
         "signal_price": 6.148,
-        "entry_count": 1
+        "entry_count": 2
       },
-      "entry_count": 1,
-      "last_buy_bar": 1796274000000,
-      "last_entry_price": 6.171
+      "entry_count": 2,
+      "last_buy_bar": 1796421600000,
+      "last_entry_price": 5.442
     },
     "AXLUSDT": {
       "position": {
@@ -296,11 +302,11 @@
         "entry_time": 1796277600000,
         "signal_bar_time": 1796274000000,
         "signal_price": 0.01285,
-        "entry_count": 3
+        "entry_count": 4
       },
-      "entry_count": 3,
-      "last_buy_bar": 1796396400000,
-      "last_entry_price": 0.01184
+      "entry_count": 4,
+      "last_buy_bar": 1796421600000,
+      "last_entry_price": 0.0103
     },
     "CHZUSDT": {
       "position": null,
@@ -543,16 +549,28 @@
       "last_entry_price": 4.99
     },
     "ETHUSDT": {
-      "position": null,
-      "entry_count": 0,
-      "last_buy_bar": 1796274000000,
-      "last_entry_price": 1595.72
+      "position": {
+        "entry_price": 1414.43,
+        "entry_time": 1796425200000,
+        "signal_bar_time": 1796421600000,
+        "signal_price": 1407.8,
+        "entry_count": 1
+      },
+      "entry_count": 1,
+      "last_buy_bar": 1796421600000,
+      "last_entry_price": 1414.43
     },
     "FETUSDT": {
-      "position": null,
-      "entry_count": 0,
-      "last_buy_bar": 1796288400000,
-      "last_entry_price": 0.1141
+      "position": {
+        "entry_price": 0.0962,
+        "entry_time": 1796425200000,
+        "signal_bar_time": 1796421600000,
+        "signal_price": 0.096,
+        "entry_count": 1
+      },
+      "entry_count": 1,
+      "last_buy_bar": 1796421600000,
+      "last_entry_price": 0.0962
     },
     "FIDAUSDT": {
       "position": null,
@@ -651,10 +669,16 @@
       "last_entry_price": 0.979
     },
     "GRTUSDT": {
-      "position": null,
-      "entry_count": 0,
-      "last_buy_bar": 1796299200000,
-      "last_entry_price": 0.01511
+      "position": {
+        "entry_price": 0.01332,
+        "entry_time": 1796425200000,
+        "signal_bar_time": 1796421600000,
+        "signal_price": 0.01321,
+        "entry_count": 1
+      },
+      "entry_count": 1,
+      "last_buy_bar": 1796421600000,
+      "last_entry_price": 0.01332
     },
     "GTCUSDT": {
       "position": {
@@ -686,11 +710,11 @@
         "entry_time": 1796410800000,
         "signal_bar_time": 1796407200000,
         "signal_price": 0.04648,
-        "entry_count": 1
+        "entry_count": 2
       },
-      "entry_count": 1,
-      "last_buy_bar": 1796407200000,
-      "last_entry_price": 0.04684
+      "entry_count": 2,
+      "last_buy_bar": 1796421600000,
+      "last_entry_price": 0.04404
     },
     "HIVEUSDT": {
       "position": null,
@@ -704,11 +728,11 @@
         "entry_time": 1796277600000,
         "signal_bar_time": 1796274000000,
         "signal_price": 0.000312,
-        "entry_count": 3
+        "entry_count": 4
       },
-      "entry_count": 3,
-      "last_buy_bar": 1796360400000,
-      "last_entry_price": 0.000294
+      "entry_count": 4,
+      "last_buy_bar": 1796421600000,
+      "last_entry_price": 0.000266
     },
     "HYPEUSDT": {
       "position": null,
@@ -812,11 +836,11 @@
         "entry_time": 1796378400000,
         "signal_bar_time": 1796374800000,
         "signal_price": 2.26,
-        "entry_count": 3
+        "entry_count": 4
       },
-      "entry_count": 3,
-      "last_buy_bar": 1796407200000,
-      "last_entry_price": 2.19
+      "entry_count": 4,
+      "last_buy_bar": 1796421600000,
+      "last_entry_price": 1.98
     },
     "LAUSDT": {
       "position": {
@@ -836,11 +860,11 @@
         "entry_time": 1795791600000,
         "signal_bar_time": 1795788000000,
         "signal_price": 9.178,
-        "entry_count": 3
+        "entry_count": 4
       },
-      "entry_count": 3,
-      "last_buy_bar": 1796288400000,
-      "last_entry_price": 8.356
+      "entry_count": 4,
+      "last_buy_bar": 1796421600000,
+      "last_entry_price": 7.562
     },
     "LPTUSDT": {
       "position": {
@@ -1113,10 +1137,16 @@
       "last_entry_price": 0.02316
     },
     "PORTALUSDT": {
-      "position": null,
-      "entry_count": 0,
-      "last_buy_bar": 1795230000000,
-      "last_entry_price": 0.01169
+      "position": {
+        "entry_price": 0.0083,
+        "entry_time": 1796425200000,
+        "signal_bar_time": 1796421600000,
+        "signal_price": 0.00817,
+        "entry_count": 1
+      },
+      "entry_count": 1,
+      "last_buy_bar": 1796421600000,
+      "last_entry_price": 0.0083
     },
     "POWRUSDT": {
       "position": {
@@ -1166,11 +1196,11 @@
         "entry_time": 1796284800000,
         "signal_bar_time": 1796281200000,
         "signal_price": 0.04614,
-        "entry_count": 1
+        "entry_count": 2
       },
-      "entry_count": 1,
-      "last_buy_bar": 1796281200000,
-      "last_entry_price": 0.04659
+      "entry_count": 2,
+      "last_buy_bar": 1796421600000,
+      "last_entry_price": 0.03786
     },
     "QKCUSDT": {
       "position": null,
@@ -1184,11 +1214,11 @@
         "entry_time": 1796292000000,
         "signal_bar_time": 1796288400000,
         "signal_price": 134.24,
-        "entry_count": 1
+        "entry_count": 2
       },
-      "entry_count": 1,
-      "last_buy_bar": 1796288400000,
-      "last_entry_price": 134.84
+      "entry_count": 2,
+      "last_buy_bar": 1796421600000,
+      "last_entry_price": 117.42
     },
     "QTUMUSDT": {
       "position": {
@@ -1310,11 +1340,11 @@
         "entry_time": 1795438800000,
         "signal_bar_time": 1795435200000,
         "signal_price": 0.000573,
-        "entry_count": 3
+        "entry_count": 4
       },
-      "entry_count": 3,
-      "last_buy_bar": 1796299200000,
-      "last_entry_price": 0.000541
+      "entry_count": 4,
+      "last_buy_bar": 1796421600000,
+      "last_entry_price": 0.0005
     },
     "SEIUSDT": {
       "position": {
@@ -1413,16 +1443,28 @@
       "last_entry_price": 0.213
     },
     "SUIUSDT": {
-      "position": null,
-      "entry_count": 0,
-      "last_buy_bar": 1796274000000,
-      "last_entry_price": 0.6353
+      "position": {
+        "entry_price": 0.5556,
+        "entry_time": 1796425200000,
+        "signal_bar_time": 1796421600000,
+        "signal_price": 0.5496,
+        "entry_count": 1
+      },
+      "entry_count": 1,
+      "last_buy_bar": 1796421600000,
+      "last_entry_price": 0.5556
     },
     "TFUELUSDT": {
-      "position": null,
-      "entry_count": 0,
-      "last_buy_bar": 1795762800000,
-      "last_entry_price": 0.00679
+      "position": {
+        "entry_price": 0.00551,
+        "entry_time": 1796425200000,
+        "signal_bar_time": 1796421600000,
+        "signal_price": 0.00549,
+        "entry_count": 1
+      },
+      "entry_count": 1,
+      "last_buy_bar": 1796421600000,
+      "last_entry_price": 0.00551
     },
     "THETAUSDT": {
       "position": null,
@@ -1472,11 +1514,11 @@
         "entry_time": 1795791600000,
         "signal_bar_time": 1795788000000,
         "signal_price": 13.01,
-        "entry_count": 4
+        "entry_count": 5
       },
-      "entry_count": 4,
-      "last_buy_bar": 1796299200000,
-      "last_entry_price": 12.63
+      "entry_count": 5,
+      "last_buy_bar": 1796421600000,
+      "last_entry_price": 11.02
     },
     "TREEUSDT": {
       "position": {
@@ -1514,11 +1556,11 @@
         "entry_time": 1796277600000,
         "signal_bar_time": 1796274000000,
         "signal_price": 0.004466,
-        "entry_count": 3
+        "entry_count": 4
       },
-      "entry_count": 3,
-      "last_buy_bar": 1796324400000,
-      "last_entry_price": 0.004394
+      "entry_count": 4,
+      "last_buy_bar": 1796421600000,
+      "last_entry_price": 0.003749
     },
     "VTHOUSDT": {
       "position": {
@@ -1598,11 +1640,11 @@
         "entry_time": 1795791600000,
         "signal_bar_time": 1795788000000,
         "signal_price": 0.1253,
-        "entry_count": 3
+        "entry_count": 4
       },
-      "entry_count": 3,
-      "last_buy_bar": 1796288400000,
-      "last_entry_price": 0.1132
+      "entry_count": 4,
+      "last_buy_bar": 1796421600000,
+      "last_entry_price": 0.1036
     },
     "XNOUSDT": {
       "position": {
@@ -1622,11 +1664,11 @@
         "entry_time": 1795791600000,
         "signal_bar_time": 1795788000000,
         "signal_price": 0.9387,
-        "entry_count": 3
+        "entry_count": 4
       },
-      "entry_count": 3,
-      "last_buy_bar": 1796374800000,
-      "last_entry_price": 0.8143
+      "entry_count": 4,
+      "last_buy_bar": 1796421600000,
+      "last_entry_price": 0.7356
     },
     "XTZUSDT": {
       "position": {
@@ -2595,10 +2637,16 @@
       "last_entry_price": 2.16
     },
     "IMXUSDT": {
-      "position": null,
-      "entry_count": 0,
-      "last_buy_bar": 1796288400000,
-      "last_entry_price": 0.0843
+      "position": {
+        "entry_price": 0.0736,
+        "entry_time": 1796425200000,
+        "signal_bar_time": 1796421600000,
+        "signal_price": 0.0732,
+        "entry_count": 1
+      },
+      "entry_count": 1,
+      "last_buy_bar": 1796421600000,
+      "last_entry_price": 0.0736
     },
     "INITUSDT": {
       "position": null,
@@ -3668,11 +3716,11 @@
         "entry_time": 1796212800000,
         "signal_bar_time": 1796209200000,
         "signal_price": 0.683,
-        "entry_count": 2
+        "entry_count": 3
       },
-      "entry_count": 2,
-      "last_buy_bar": 1796223600000,
-      "last_entry_price": 0.687
+      "entry_count": 3,
+      "last_buy_bar": 1796421600000,
+      "last_entry_price": 0.528
     },
     "VIRTUALUSDT": {
       "position": null,
@@ -3771,10 +3819,16 @@
       "last_entry_price": 1595.0
     },
     "ZAMAUSDT": {
-      "position": null,
-      "entry_count": 0,
-      "last_buy_bar": 1796299200000,
-      "last_entry_price": 0.04808
+      "position": {
+        "entry_price": 0.04571,
+        "entry_time": 1796425200000,
+        "signal_bar_time": 1796421600000,
+        "signal_price": 0.04515,
+        "entry_count": 1
+      },
+      "entry_count": 1,
+      "last_buy_bar": 1796421600000,
+      "last_entry_price": 0.04571
     },
     "ZBTUSDT": {
       "position": null,
@@ -3898,556 +3952,1226 @@
     }
   },
   "prev_buy_bars": {
-    "0GUSDT": [],
-    "1000CATUSDT": [
-      1796418000000
+    "0GUSDT": [
+      1796421600000
     ],
-    "1000CHEEMSUSDT": [],
-    "1000SATSUSDT": [],
-    "1INCHUSDT": [],
-    "1MBABYDOGEUSDT": [],
-    "2ZUSDT": [],
+    "1000CATUSDT": [
+      1796421600000
+    ],
+    "1000CHEEMSUSDT": [
+      1796421600000
+    ],
+    "1000SATSUSDT": [
+      1796421600000
+    ],
+    "1INCHUSDT": [
+      1796421600000
+    ],
+    "1MBABYDOGEUSDT": [
+      1796421600000
+    ],
+    "2ZUSDT": [
+      1796421600000
+    ],
     "AAOIBUSDT": [],
     "AAPLBUSDT": [],
-    "AAVEUSDT": [],
-    "ACEUSDT": [],
-    "ACHUSDT": [],
-    "ACMUSDT": [],
+    "AAVEUSDT": [
+      1796421600000
+    ],
+    "ACEUSDT": [
+      1796421600000
+    ],
+    "ACHUSDT": [
+      1796421600000
+    ],
+    "ACMUSDT": [
+      1796421600000
+    ],
     "ACTUSDT": [],
-    "ADAUSDT": [],
+    "ADAUSDT": [
+      1796421600000
+    ],
     "ADBEBUSDT": [],
-    "ADXUSDT": [],
-    "AEROUSDT": [],
-    "AEVOUSDT": [],
-    "AGLDUSDT": [],
+    "ADXUSDT": [
+      1796421600000
+    ],
+    "AEROUSDT": [
+      1796421600000
+    ],
+    "AEVOUSDT": [
+      1796421600000
+    ],
+    "AGLDUSDT": [
+      1796421600000
+    ],
     "AGPUBUSDT": [],
-    "AIGENSYNUSDT": [],
-    "AIUSDT": [],
-    "AIXBTUSDT": [],
+    "AIGENSYNUSDT": [
+      1796421600000
+    ],
+    "AIUSDT": [
+      1796421600000
+    ],
+    "AIXBTUSDT": [
+      1796421600000
+    ],
     "ALABBUSDT": [],
     "ALGOUSDT": [],
-    "ALICEUSDT": [],
-    "ALLOUSDT": [],
-    "ALPINEUSDT": [],
-    "ALTUSDT": [],
+    "ALICEUSDT": [
+      1796421600000
+    ],
+    "ALLOUSDT": [
+      1796421600000
+    ],
+    "ALPINEUSDT": [
+      1796421600000
+    ],
+    "ALTUSDT": [
+      1796421600000
+    ],
     "AMATBUSDT": [],
     "AMCBUSDT": [],
     "AMDBUSDT": [],
-    "AMPUSDT": [],
+    "AMPUSDT": [
+      1796421600000
+    ],
     "AMZNBUSDT": [],
-    "ANIMEUSDT": [],
-    "ANKRUSDT": [],
-    "APEUSDT": [],
-    "API3USDT": [],
-    "APTUSDT": [],
-    "ARBUSDT": [],
-    "ARKMUSDT": [],
-    "ARKUSDT": [],
+    "ANIMEUSDT": [
+      1796421600000
+    ],
+    "ANKRUSDT": [
+      1796421600000
+    ],
+    "APEUSDT": [
+      1796421600000
+    ],
+    "API3USDT": [
+      1796421600000
+    ],
+    "APTUSDT": [
+      1796421600000
+    ],
+    "ARBUSDT": [
+      1796421600000
+    ],
+    "ARKMUSDT": [
+      1796421600000
+    ],
+    "ARKUSDT": [
+      1796421600000
+    ],
     "ARMBUSDT": [],
-    "ARPAUSDT": [],
-    "ARUSDT": [],
+    "ARPAUSDT": [
+      1796421600000
+    ],
+    "ARUSDT": [
+      1796421600000
+    ],
     "ASMLBUSDT": [],
     "ASRUSDT": [
-      1796418000000
+      1796421600000
     ],
-    "ASTERUSDT": [],
-    "ASTRUSDT": [],
+    "ASTERUSDT": [
+      1796421600000
+    ],
+    "ASTRUSDT": [
+      1796421600000
+    ],
     "ASTSBUSDT": [],
-    "ATMUSDT": [],
-    "ATOMUSDT": [],
-    "ATUSDT": [
-      1796418000000
+    "ATMUSDT": [
+      1796421600000
     ],
-    "AUCTIONUSDT": [],
+    "ATOMUSDT": [
+      1796421600000
+    ],
+    "ATUSDT": [],
+    "AUCTIONUSDT": [
+      1796421600000
+    ],
     "AUDIOUSDT": [],
-    "AUSDT": [],
-    "AVAUSDT": [],
-    "AVAXUSDT": [],
-    "AVGOBUSDT": [],
-    "AVNTUSDT": [],
-    "AWEUSDT": [],
-    "AXLUSDT": [
-      1796418000000
+    "AUSDT": [
+      1796421600000
     ],
-    "AXSUSDT": [],
+    "AVAUSDT": [
+      1796421600000
+    ],
+    "AVAXUSDT": [
+      1796421600000
+    ],
+    "AVGOBUSDT": [],
+    "AVNTUSDT": [
+      1796421600000
+    ],
+    "AWEUSDT": [
+      1796421600000
+    ],
+    "AXLUSDT": [
+      1796421600000
+    ],
+    "AXSUSDT": [
+      1796421600000
+    ],
     "AXTIBUSDT": [],
     "BABABUSDT": [],
-    "BABYUSDT": [],
-    "BANANAS31USDT": [],
-    "BANANAUSDT": [],
-    "BANDUSDT": [],
-    "BANKUSDT": [],
-    "BARDUSDT": [],
+    "BABYUSDT": [
+      1796421600000
+    ],
+    "BANANAS31USDT": [
+      1796421600000
+    ],
+    "BANANAUSDT": [
+      1796421600000
+    ],
+    "BANDUSDT": [
+      1796421600000
+    ],
+    "BANKUSDT": [
+      1796421600000
+    ],
+    "BARDUSDT": [
+      1796421600000
+    ],
     "BARUSDT": [],
-    "BATUSDT": [],
+    "BATUSDT": [
+      1796421600000
+    ],
     "BBBUSDT": [],
-    "BBUSDT": [],
-    "BCHUSDT": [],
+    "BBUSDT": [
+      1796421600000
+    ],
+    "BCHUSDT": [
+      1796421600000
+    ],
     "BEAMXUSDT": [],
     "BEBUSDT": [],
-    "BELUSDT": [],
-    "BERAUSDT": [],
-    "BICOUSDT": [],
-    "BIGTIMEUSDT": [],
-    "BIOUSDT": [],
-    "BLURUSDT": [],
-    "BMNRBUSDT": [],
-    "BMTUSDT": [],
-    "BNBUSDT": [],
-    "BNCBUSDT": [],
-    "BNSOLUSDT": [
-      1796418000000
+    "BELUSDT": [
+      1796421600000
     ],
-    "BNTUSDT": [],
-    "BOMEUSDT": [],
-    "BONKUSDT": [],
+    "BERAUSDT": [
+      1796421600000
+    ],
+    "BICOUSDT": [
+      1796421600000
+    ],
+    "BIGTIMEUSDT": [],
+    "BIOUSDT": [
+      1796421600000
+    ],
+    "BLURUSDT": [],
+    "BMNRBUSDT": [
+      1796421600000
+    ],
+    "BMTUSDT": [
+      1796421600000
+    ],
+    "BNBUSDT": [
+      1796421600000
+    ],
+    "BNCBUSDT": [
+      1796421600000
+    ],
+    "BNSOLUSDT": [],
+    "BNTUSDT": [
+      1796421600000
+    ],
+    "BOMEUSDT": [
+      1796421600000
+    ],
+    "BONKUSDT": [
+      1796421600000
+    ],
     "BREVUSDT": [],
-    "BROCCOLI714USDT": [],
+    "BROCCOLI714USDT": [
+      1796421600000
+    ],
     "BTCUSDT": [
-      1796418000000
+      1796421600000
     ],
     "BTTCUSDT": [],
-    "C98USDT": [],
-    "CAKEUSDT": [],
-    "CATIUSDT": [],
-    "CBRSBUSDT": [],
-    "CELOUSDT": [],
-    "CELRUSDT": [],
-    "CETUSUSDT": [],
-    "CFGUSDT": [],
-    "CFXUSDT": [],
-    "CGPTUSDT": [],
-    "CHIPUSDT": [],
-    "CHRUSDT": [],
-    "CHZUSDT": [],
-    "CITYUSDT": [],
+    "C98USDT": [
+      1796421600000
+    ],
+    "CAKEUSDT": [
+      1796421600000
+    ],
+    "CATIUSDT": [
+      1796421600000
+    ],
+    "CBRSBUSDT": [
+      1796421600000
+    ],
+    "CELOUSDT": [
+      1796421600000
+    ],
+    "CELRUSDT": [
+      1796421600000
+    ],
+    "CETUSUSDT": [
+      1796421600000
+    ],
+    "CFGUSDT": [
+      1796421600000
+    ],
+    "CFXUSDT": [
+      1796421600000
+    ],
+    "CGPTUSDT": [
+      1796421600000
+    ],
+    "CHIPUSDT": [
+      1796421600000
+    ],
+    "CHRUSDT": [
+      1796421600000
+    ],
+    "CHZUSDT": [
+      1796421600000
+    ],
+    "CITYUSDT": [
+      1796421600000
+    ],
     "CKBUSDT": [],
     "COHRBUSDT": [],
     "COINBUSDT": [],
-    "COMPUSDT": [],
-    "COOKIEUSDT": [],
-    "COTIUSDT": [],
-    "COWUSDT": [],
+    "COMPUSDT": [
+      1796421600000
+    ],
+    "COOKIEUSDT": [
+      1796421600000
+    ],
+    "COTIUSDT": [
+      1796421600000
+    ],
+    "COWUSDT": [
+      1796421600000
+    ],
     "CRCLBUSDT": [],
     "CRDOBUSDT": [],
     "CRMBUSDT": [],
-    "CRVUSDT": [],
+    "CRVUSDT": [
+      1796421600000
+    ],
     "CRWDBUSDT": [],
     "CRWVBUSDT": [],
-    "CTKUSDT": [],
-    "CTSIUSDT": [],
-    "CUSDT": [],
-    "CVCUSDT": [],
-    "CVXUSDT": [],
-    "CYBERUSDT": [],
+    "CTKUSDT": [
+      1796421600000
+    ],
+    "CTSIUSDT": [
+      1796421600000
+    ],
+    "CUSDT": [
+      1796421600000
+    ],
+    "CVCUSDT": [
+      1796421600000
+    ],
+    "CVXUSDT": [
+      1796421600000
+    ],
+    "CYBERUSDT": [
+      1796421600000
+    ],
     "CYPHBUSDT": [],
-    "DASHUSDT": [],
-    "DCRUSDT": [],
+    "DASHUSDT": [
+      1796421600000
+    ],
+    "DCRUSDT": [
+      1796421600000
+    ],
     "DELLBUSDT": [],
-    "DEXEUSDT": [],
+    "DEXEUSDT": [
+      1796421600000
+    ],
     "DGBUSDT": [],
-    "DIAUSDT": [],
-    "DJTBUSDT": [],
+    "DIAUSDT": [
+      1796421600000
+    ],
+    "DJTBUSDT": [
+      1796421600000
+    ],
     "DODOUSDT": [],
-    "DOGEUSDT": [],
-    "DOGSUSDT": [],
-    "DOLOUSDT": [],
-    "DOTUSDT": [],
+    "DOGEUSDT": [
+      1796421600000
+    ],
+    "DOGSUSDT": [
+      1796421600000
+    ],
+    "DOLOUSDT": [
+      1796421600000
+    ],
+    "DOTUSDT": [
+      1796421600000
+    ],
     "DRAMBUSDT": [],
-    "DUSKUSDT": [],
-    "DYDXUSDT": [],
-    "DYMUSDT": [],
-    "EDENUSDT": [],
-    "EDUUSDT": [],
-    "EGLDUSDT": [],
-    "EIGENUSDT": [],
-    "ENAUSDT": [],
-    "ENJUSDT": [],
-    "ENSOUSDT": [],
-    "ENSUSDT": [],
-    "ERAUSDT": [],
-    "ESPUSDT": [],
-    "ETCUSDT": [],
-    "ETHFIUSDT": [],
-    "ETHUSDT": [],
+    "DUSKUSDT": [
+      1796421600000
+    ],
+    "DYDXUSDT": [
+      1796421600000
+    ],
+    "DYMUSDT": [
+      1796421600000
+    ],
+    "EDENUSDT": [
+      1796421600000
+    ],
+    "EDUUSDT": [
+      1796421600000
+    ],
+    "EGLDUSDT": [
+      1796421600000
+    ],
+    "EIGENUSDT": [
+      1796421600000
+    ],
+    "ENAUSDT": [
+      1796421600000
+    ],
+    "ENJUSDT": [
+      1796421600000
+    ],
+    "ENSOUSDT": [
+      1796421600000
+    ],
+    "ENSUSDT": [
+      1796421600000
+    ],
+    "ERAUSDT": [
+      1796421600000
+    ],
+    "ESPUSDT": [
+      1796421600000
+    ],
+    "ETCUSDT": [
+      1796421600000
+    ],
+    "ETHFIUSDT": [
+      1796421600000
+    ],
+    "ETHUSDT": [
+      1796421600000
+    ],
     "EULUSDT": [],
     "EWYBUSDT": [],
-    "FETUSDT": [],
+    "FETUSDT": [
+      1796421600000
+    ],
     "FFUSDT": [],
-    "FIDAUSDT": [],
+    "FIDAUSDT": [
+      1796421600000
+    ],
     "FILUSDT": [
-      1796418000000
+      1796421600000
     ],
     "FLNCBUSDT": [],
-    "FLOKIUSDT": [],
-    "FLOWUSDT": [],
-    "FLUXUSDT": [],
-    "FOGOUSDT": [
-      1796418000000
+    "FLOKIUSDT": [
+      1796421600000
     ],
-    "FORMUSDT": [],
-    "FRAXUSDT": [],
-    "FTTUSDT": [],
-    "FUSDT": [],
-    "FWDIBUSDT": [],
-    "GALAUSDT": [],
-    "GASUSDT": [],
-    "GENIUSUSDT": [],
-    "GIGGLEUSDT": [],
-    "GLMRUSDT": [],
-    "GLMUSDT": [],
+    "FLOWUSDT": [
+      1796421600000
+    ],
+    "FLUXUSDT": [
+      1796421600000
+    ],
+    "FOGOUSDT": [
+      1796421600000
+    ],
+    "FORMUSDT": [
+      1796421600000
+    ],
+    "FRAXUSDT": [
+      1796421600000
+    ],
+    "FTTUSDT": [
+      1796421600000
+    ],
+    "FUSDT": [
+      1796421600000
+    ],
+    "FWDIBUSDT": [
+      1796421600000
+    ],
+    "GALAUSDT": [
+      1796421600000
+    ],
+    "GASUSDT": [
+      1796421600000
+    ],
+    "GENIUSUSDT": [
+      1796421600000
+    ],
+    "GIGGLEUSDT": [
+      1796421600000
+    ],
+    "GLMRUSDT": [
+      1796421600000
+    ],
+    "GLMUSDT": [
+      1796421600000
+    ],
     "GLWBUSDT": [],
     "GMEBUSDT": [],
-    "GMTUSDT": [],
-    "GMXUSDT": [],
-    "GNOUSDT": [],
-    "GNSUSDT": [],
+    "GMTUSDT": [
+      1796421600000
+    ],
+    "GMXUSDT": [
+      1796421600000
+    ],
+    "GNOUSDT": [
+      1796421600000
+    ],
+    "GNSUSDT": [
+      1796421600000
+    ],
     "GOOGLBUSDT": [],
     "GPROBUSDT": [],
-    "GPSUSDT": [
-      1796418000000
+    "GPSUSDT": [],
+    "GRAMUSDT": [
+      1796421600000
     ],
-    "GRAMUSDT": [],
-    "GRTUSDT": [],
+    "GRTUSDT": [
+      1796421600000
+    ],
     "GSBUSDT": [],
-    "GTCUSDT": [],
-    "GUNUSDT": [],
+    "GTCUSDT": [
+      1796421600000
+    ],
+    "GUNUSDT": [
+      1796421600000
+    ],
     "GUSDT": [],
-    "HAEDALUSDT": [],
-    "HBARUSDT": [],
-    "HEIUSDT": [],
-    "HEMIUSDT": [],
+    "HAEDALUSDT": [
+      1796421600000
+    ],
+    "HBARUSDT": [
+      1796421600000
+    ],
+    "HEIUSDT": [
+      1796421600000
+    ],
+    "HEMIUSDT": [
+      1796421600000
+    ],
     "HIMSBUSDT": [],
-    "HIVEUSDT": [],
-    "HMSTRUSDT": [],
-    "HOLOUSDT": [],
-    "HOMEUSDT": [],
+    "HIVEUSDT": [
+      1796421600000
+    ],
+    "HMSTRUSDT": [
+      1796421600000
+    ],
+    "HOLOUSDT": [
+      1796421600000
+    ],
+    "HOMEUSDT": [
+      1796421600000
+    ],
     "HOODBUSDT": [],
-    "HOTUSDT": [],
+    "HOTUSDT": [
+      1796421600000
+    ],
     "HPEBUSDT": [],
-    "HUMAUSDT": [],
-    "HYPERUSDT": [],
+    "HUMAUSDT": [
+      1796421600000
+    ],
+    "HYPERUSDT": [
+      1796421600000
+    ],
     "HYPEUSDT": [],
-    "IBMBUSDT": [],
-    "ICPUSDT": [],
-    "IDUSDT": [],
-    "ILVUSDT": [],
-    "IMXUSDT": [],
+    "IBMBUSDT": [
+      1796421600000
+    ],
+    "ICPUSDT": [
+      1796421600000
+    ],
+    "IDUSDT": [
+      1796421600000
+    ],
+    "ILVUSDT": [
+      1796421600000
+    ],
+    "IMXUSDT": [
+      1796421600000
+    ],
     "INITUSDT": [],
-    "INJUSDT": [],
+    "INJUSDT": [
+      1796421600000
+    ],
     "INTCBUSDT": [],
     "INTWBUSDT": [],
-    "IOSTUSDT": [],
-    "IOTAUSDT": [],
-    "IOTXUSDT": [
-      1796418000000
+    "IOSTUSDT": [
+      1796421600000
     ],
-    "IOUSDT": [],
+    "IOTAUSDT": [
+      1796421600000
+    ],
+    "IOTXUSDT": [
+      1796421600000
+    ],
+    "IOUSDT": [
+      1796421600000
+    ],
     "IQUSDT": [],
     "IRENBUSDT": [],
-    "JASMYUSDT": [],
-    "JOEUSDT": [],
+    "JASMYUSDT": [
+      1796421600000
+    ],
+    "JOEUSDT": [
+      1796421600000
+    ],
     "JPMBUSDT": [],
-    "JSTUSDT": [],
-    "JTOUSDT": [],
-    "JUPUSDT": [],
-    "JUVUSDT": [],
-    "KAIAUSDT": [],
-    "KAITOUSDT": [],
-    "KATUSDT": [],
+    "JSTUSDT": [
+      1796421600000
+    ],
+    "JTOUSDT": [
+      1796421600000
+    ],
+    "JUPUSDT": [
+      1796421600000
+    ],
+    "JUVUSDT": [
+      1796421600000
+    ],
+    "KAIAUSDT": [
+      1796421600000
+    ],
+    "KAITOUSDT": [
+      1796421600000
+    ],
+    "KATUSDT": [
+      1796421600000
+    ],
     "KAVAUSDT": [],
-    "KERNELUSDT": [],
+    "KERNELUSDT": [
+      1796421600000
+    ],
     "KGSTUSDT": [],
-    "KITEUSDT": [],
-    "KMNOUSDT": [],
-    "KNCUSDT": [],
+    "KITEUSDT": [
+      1796421600000
+    ],
+    "KMNOUSDT": [
+      1796421600000
+    ],
+    "KNCUSDT": [
+      1796421600000
+    ],
     "KORUBUSDT": [],
-    "KSMUSDT": [],
-    "LAUSDT": [],
-    "LAYERUSDT": [],
+    "KSMUSDT": [
+      1796421600000
+    ],
+    "LAUSDT": [
+      1796421600000
+    ],
+    "LAYERUSDT": [
+      1796421600000
+    ],
     "LAZIOUSDT": [],
-    "LDOUSDT": [],
-    "LINEAUSDT": [],
-    "LINKUSDT": [],
+    "LDOUSDT": [
+      1796421600000
+    ],
+    "LINEAUSDT": [
+      1796421600000
+    ],
+    "LINKUSDT": [
+      1796421600000
+    ],
     "LISTAUSDT": [],
     "LITEBUSDT": [],
     "LLYBUSDT": [],
-    "LPTUSDT": [],
-    "LQTYUSDT": [],
-    "LSKUSDT": [],
-    "LTCUSDT": [],
-    "LUMIAUSDT": [],
-    "LUNAUSDT": [
-      1796418000000
+    "LPTUSDT": [
+      1796421600000
     ],
-    "LUNCUSDT": [],
-    "MAGICUSDT": [],
-    "MANAUSDT": [],
-    "MANTAUSDT": [],
-    "MANTRAUSDT": [],
-    "MARSCOINUSDT": [],
-    "MASKUSDT": [],
-    "MAVUSDT": [],
-    "MBLUSDT": [],
+    "LQTYUSDT": [
+      1796421600000
+    ],
+    "LSKUSDT": [
+      1796421600000
+    ],
+    "LTCUSDT": [
+      1796421600000
+    ],
+    "LUMIAUSDT": [
+      1796421600000
+    ],
+    "LUNAUSDT": [
+      1796421600000
+    ],
+    "LUNCUSDT": [
+      1796421600000
+    ],
+    "MAGICUSDT": [
+      1796421600000
+    ],
+    "MANAUSDT": [
+      1796421600000
+    ],
+    "MANTAUSDT": [
+      1796421600000
+    ],
+    "MANTRAUSDT": [
+      1796421600000
+    ],
+    "MARSCOINUSDT": [
+      1796421600000
+    ],
+    "MASKUSDT": [
+      1796421600000
+    ],
+    "MAVUSDT": [
+      1796421600000
+    ],
+    "MBLUSDT": [
+      1796421600000
+    ],
     "MDBBUSDT": [],
-    "MEGAUSDT": [],
-    "MEMEUSDT": [],
+    "MEGAUSDT": [
+      1796421600000
+    ],
+    "MEMEUSDT": [
+      1796421600000
+    ],
     "METABUSDT": [],
     "METISUSDT": [
-      1796418000000
+      1796421600000
     ],
-    "METUSDT": [],
-    "MEUSDT": [],
-    "MINAUSDT": [],
-    "MIRAUSDT": [],
-    "MITOUSDT": [],
+    "METUSDT": [
+      1796421600000
+    ],
+    "MEUSDT": [
+      1796421600000
+    ],
+    "MINAUSDT": [
+      1796421600000
+    ],
+    "MIRAUSDT": [
+      1796421600000
+    ],
+    "MITOUSDT": [
+      1796421600000
+    ],
     "MMTUSDT": [],
-    "MORPHOUSDT": [],
-    "MOVEUSDT": [
-      1796418000000
+    "MORPHOUSDT": [
+      1796421600000
     ],
-    "MOVRUSDT": [],
+    "MOVEUSDT": [
+      1796421600000
+    ],
+    "MOVRUSDT": [
+      1796421600000
+    ],
     "MRNABUSDT": [],
     "MRVLBUSDT": [],
     "MSFTBUSDT": [],
     "MSTRBUSDT": [],
-    "MTLUSDT": [],
-    "MUBARAKUSDT": [],
+    "MTLUSDT": [
+      1796421600000
+    ],
+    "MUBARAKUSDT": [
+      1796421600000
+    ],
     "MUBUSDT": [],
     "MUUBUSDT": [],
     "MVLLBUSDT": [],
     "NBISBUSDT": [],
-    "NEARUSDT": [],
-    "NEIROUSDT": [],
-    "NEOUSDT": [],
-    "NEWTUSDT": [],
-    "NEXOUSDT": [
-      1796418000000
+    "NEARUSDT": [
+      1796421600000
     ],
+    "NEIROUSDT": [
+      1796421600000
+    ],
+    "NEOUSDT": [
+      1796421600000
+    ],
+    "NEWTUSDT": [
+      1796421600000
+    ],
+    "NEXOUSDT": [],
     "NFLXBUSDT": [],
-    "NIGHTUSDT": [],
-    "NILUSDT": [],
-    "NMRUSDT": [],
+    "NIGHTUSDT": [
+      1796421600000
+    ],
+    "NILUSDT": [
+      1796421600000
+    ],
+    "NMRUSDT": [
+      1796421600000
+    ],
     "NOKBUSDT": [],
-    "NOMUSDT": [],
-    "NOTUSDT": [],
+    "NOMUSDT": [
+      1796421600000
+    ],
+    "NOTUSDT": [
+      1796421600000
+    ],
     "NVDABUSDT": [],
-    "NXPCUSDT": [],
-    "OGNUSDT": [],
-    "OGUSDT": [],
-    "ONDOUSDT": [],
-    "ONEUSDT": [],
-    "ONGUSDT": [],
-    "ONTUSDT": [],
-    "OPENUSDT": [],
-    "OPGUSDT": [],
-    "OPNUSDT": [],
-    "OPUSDT": [],
-    "ORCAUSDT": [],
+    "NXPCUSDT": [
+      1796421600000
+    ],
+    "OGNUSDT": [
+      1796421600000
+    ],
+    "OGUSDT": [
+      1796421600000
+    ],
+    "ONDOUSDT": [
+      1796421600000
+    ],
+    "ONEUSDT": [
+      1796421600000
+    ],
+    "ONGUSDT": [
+      1796421600000
+    ],
+    "ONTUSDT": [
+      1796421600000
+    ],
+    "OPENUSDT": [
+      1796421600000
+    ],
+    "OPGUSDT": [
+      1796421600000
+    ],
+    "OPNUSDT": [
+      1796421600000
+    ],
+    "OPUSDT": [
+      1796421600000
+    ],
+    "ORCAUSDT": [
+      1796421600000
+    ],
     "ORCLBUSDT": [],
-    "ORDIUSDT": [],
-    "OSMOUSDT": [],
-    "PARTIUSDT": [],
+    "ORDIUSDT": [
+      1796421600000
+    ],
+    "OSMOUSDT": [
+      1796421600000
+    ],
+    "PARTIUSDT": [
+      1796421600000
+    ],
     "PAXGUSDT": [],
     "PDDBUSDT": [],
-    "PENDLEUSDT": [],
+    "PENDLEUSDT": [
+      1796421600000
+    ],
     "PENGBUSDT": [],
-    "PENGUUSDT": [],
-    "PEOPLEUSDT": [],
-    "PEPEUSDT": [],
-    "PHAUSDT": [],
-    "PIXELUSDT": [],
+    "PENGUUSDT": [
+      1796421600000
+    ],
+    "PEOPLEUSDT": [
+      1796421600000
+    ],
+    "PEPEUSDT": [
+      1796421600000
+    ],
+    "PHAUSDT": [
+      1796421600000
+    ],
+    "PIXELUSDT": [
+      1796421600000
+    ],
     "PLTRBUSDT": [],
-    "PLUMEUSDT": [],
-    "PNUTUSDT": [],
-    "POLUSDT": [],
+    "PLUMEUSDT": [
+      1796421600000
+    ],
+    "PNUTUSDT": [
+      1796421600000
+    ],
+    "POLUSDT": [
+      1796421600000
+    ],
     "POLYXUSDT": [
-      1796418000000
+      1796421600000
     ],
-    "PORTALUSDT": [],
-    "PORTOUSDT": [],
-    "POWRUSDT": [],
+    "PORTALUSDT": [
+      1796421600000
+    ],
+    "PORTOUSDT": [
+      1796421600000
+    ],
+    "POWRUSDT": [
+      1796421600000
+    ],
     "PROMUSDT": [],
-    "PROVEUSDT": [],
+    "PROVEUSDT": [
+      1796421600000
+    ],
     "PSGUSDT": [
-      1796418000000
+      1796421600000
     ],
-    "PUMPUSDT": [],
-    "PUNDIXUSDT": [],
+    "PUMPUSDT": [
+      1796421600000
+    ],
+    "PUNDIXUSDT": [
+      1796421600000
+    ],
     "PYPLBUSDT": [],
-    "PYTHUSDT": [],
-    "QCOMBUSDT": [],
-    "QIUSDT": [],
-    "QKCUSDT": [],
-    "QNTBUSDT": [],
-    "QNTUSDT": [],
-    "QQQBUSDT": [],
-    "QTUMUSDT": [
-      1796418000000
+    "PYTHUSDT": [
+      1796421600000
     ],
+    "QCOMBUSDT": [],
+    "QIUSDT": [
+      1796421600000
+    ],
+    "QKCUSDT": [
+      1796421600000
+    ],
+    "QNTBUSDT": [],
+    "QNTUSDT": [
+      1796421600000
+    ],
+    "QQQBUSDT": [],
+    "QTUMUSDT": [],
     "RADUSDT": [],
     "RAREUSDT": [],
-    "RAYUSDT": [],
+    "RAYUSDT": [
+      1796421600000
+    ],
     "RDDTBUSDT": [],
-    "REDUSDT": [],
-    "RENDERUSDT": [],
-    "REQUSDT": [],
-    "RESOLVUSDT": [],
-    "REUSDT": [],
-    "REZUSDT": [],
-    "RIFUSDT": [],
+    "REDUSDT": [
+      1796421600000
+    ],
+    "RENDERUSDT": [
+      1796421600000
+    ],
+    "REQUSDT": [
+      1796421600000
+    ],
+    "RESOLVUSDT": [
+      1796421600000
+    ],
+    "REUSDT": [
+      1796421600000
+    ],
+    "REZUSDT": [
+      1796421600000
+    ],
+    "RIFUSDT": [
+      1796421600000
+    ],
     "RKLBBUSDT": [],
-    "RLCUSDT": [],
-    "ROBOUSDT": [],
-    "RONINUSDT": [],
-    "ROSEUSDT": [],
+    "RLCUSDT": [
+      1796421600000
+    ],
+    "ROBOUSDT": [
+      1796421600000
+    ],
+    "RONINUSDT": [
+      1796421600000
+    ],
+    "ROSEUSDT": [
+      1796421600000
+    ],
     "RPLUSDT": [
-      1796418000000
+      1796421600000
     ],
-    "RSRUSDT": [],
-    "RUNEUSDT": [],
-    "RVNUSDT": [],
+    "RSRUSDT": [
+      1796421600000
+    ],
+    "RUNEUSDT": [
+      1796421600000
+    ],
+    "RVNUSDT": [
+      1796421600000
+    ],
     "RWUSDUSDT": [],
-    "SAGAUSDT": [],
-    "SAHARAUSDT": [],
-    "SANDUSDT": [],
-    "SANTOSUSDT": [],
-    "SAPIENUSDT": [],
-    "SCRUSDT": [],
-    "SCUSDT": [],
-    "SECZBUSDT": [],
-    "SEIUSDT": [],
-    "SENTUSDT": [],
-    "SFPUSDT": [],
+    "SAGAUSDT": [
+      1796421600000
+    ],
+    "SAHARAUSDT": [
+      1796421600000
+    ],
+    "SANDUSDT": [
+      1796421600000
+    ],
+    "SANTOSUSDT": [
+      1796421600000
+    ],
+    "SAPIENUSDT": [
+      1796421600000
+    ],
+    "SCRUSDT": [
+      1796421600000
+    ],
+    "SCUSDT": [
+      1796421600000
+    ],
+    "SECZBUSDT": [
+      1796421600000
+    ],
+    "SEIUSDT": [
+      1796421600000
+    ],
+    "SENTUSDT": [
+      1796421600000
+    ],
+    "SFPUSDT": [
+      1796421600000
+    ],
     "SHAZBUSDT": [],
-    "SHELLUSDT": [],
-    "SHIBUSDT": [],
-    "SIGNUSDT": [
-      1796418000000
+    "SHELLUSDT": [
+      1796421600000
     ],
+    "SHIBUSDT": [
+      1796421600000
+    ],
+    "SIGNUSDT": [],
     "SKHYBUSDT": [],
-    "SKLUSDT": [],
-    "SKYUSDT": [
-      1796418000000
+    "SKLUSDT": [
+      1796421600000
     ],
-    "SLPUSDT": [],
+    "SKYUSDT": [],
+    "SLPUSDT": [
+      1796421600000
+    ],
     "SMCIBUSDT": [],
     "SMHBUSDT": [],
     "SNDKBUSDT": [],
-    "SNXUSDT": [],
-    "SNXXBUSDT": [],
-    "SOLUSDT": [
-      1796418000000
+    "SNXUSDT": [
+      1796421600000
     ],
-    "SOLVUSDT": [],
+    "SNXXBUSDT": [],
+    "SOLUSDT": [],
+    "SOLVUSDT": [
+      1796421600000
+    ],
     "SOMIUSDT": [],
-    "SOPHUSDT": [],
+    "SOPHUSDT": [
+      1796421600000
+    ],
     "SOXLBUSDT": [],
     "SOXSBUSDT": [],
     "SPCXBUSDT": [],
-    "SPELLUSDT": [],
+    "SPELLUSDT": [
+      1796421600000
+    ],
     "SPKUSDT": [
-      1796418000000
+      1796421600000
     ],
     "SPYBUSDT": [],
     "SQQQBUSDT": [],
-    "SSVUSDT": [],
-    "STEEMUSDT": [],
-    "STOUSDT": [],
-    "STRAXUSDT": [],
-    "STRKUSDT": [],
-    "STXBUSDT": [],
-    "STXUSDT": [],
-    "SUIUSDT": [],
-    "SUNUSDT": [],
-    "SUPERUSDT": [],
-    "SUSDT": [],
-    "SUSHIUSDT": [],
-    "SXTUSDT": [
-      1796418000000
+    "SSVUSDT": [
+      1796421600000
     ],
-    "SYNUSDT": [],
-    "SYRUPUSDT": [],
-    "TAOUSDT": [],
-    "TFUELUSDT": [],
-    "THETAUSDT": [],
-    "THEUSDT": [],
-    "TIAUSDT": [],
-    "TKOUSDT": [],
-    "TLMUSDT": [],
-    "TNSRUSDT": [],
-    "TOWNSUSDT": [],
+    "STEEMUSDT": [
+      1796421600000
+    ],
+    "STOUSDT": [
+      1796421600000
+    ],
+    "STRAXUSDT": [
+      1796421600000
+    ],
+    "STRKUSDT": [
+      1796421600000
+    ],
+    "STXBUSDT": [],
+    "STXUSDT": [
+      1796421600000
+    ],
+    "SUIUSDT": [
+      1796421600000
+    ],
+    "SUNUSDT": [],
+    "SUPERUSDT": [
+      1796421600000
+    ],
+    "SUSDT": [
+      1796421600000
+    ],
+    "SUSHIUSDT": [
+      1796421600000
+    ],
+    "SXTUSDT": [],
+    "SYNUSDT": [
+      1796421600000
+    ],
+    "SYRUPUSDT": [
+      1796421600000
+    ],
+    "TAOUSDT": [
+      1796421600000
+    ],
+    "TFUELUSDT": [
+      1796421600000
+    ],
+    "THETAUSDT": [
+      1796421600000
+    ],
+    "THEUSDT": [
+      1796421600000
+    ],
+    "TIAUSDT": [
+      1796421600000
+    ],
+    "TKOUSDT": [
+      1796421600000
+    ],
+    "TLMUSDT": [
+      1796421600000
+    ],
+    "TNSRUSDT": [
+      1796421600000
+    ],
+    "TOWNSUSDT": [
+      1796421600000
+    ],
     "TQQQBUSDT": [],
-    "TRBUSDT": [],
-    "TREEUSDT": [],
-    "TRUMPUSDT": [],
+    "TRBUSDT": [
+      1796421600000
+    ],
+    "TREEUSDT": [
+      1796421600000
+    ],
+    "TRUMPUSDT": [
+      1796421600000
+    ],
     "TRXUSDT": [],
     "TSLABUSDT": [],
     "TSMBUSDT": [],
-    "TSTUSDT": [],
-    "TURBOUSDT": [],
-    "TURTLEUSDT": [],
-    "TUSDT": [
-      1796418000000
+    "TSTUSDT": [
+      1796421600000
     ],
-    "TUTUSDT": [],
-    "TWTUSDT": [
-      1796418000000
+    "TURBOUSDT": [
+      1796421600000
     ],
-    "UMAUSDT": [],
-    "UNIUSDT": [],
+    "TURTLEUSDT": [
+      1796421600000
+    ],
+    "TUSDT": [],
+    "TUTUSDT": [
+      1796421600000
+    ],
+    "TWTUSDT": [],
+    "UMAUSDT": [
+      1796421600000
+    ],
+    "UNIUSDT": [
+      1796421600000
+    ],
     "USARBUSDT": [],
-    "USDEBUSDT": [],
-    "USTCUSDT": [],
-    "USUALUSDT": [],
-    "UVXYBUSDT": [],
-    "VANAUSDT": [],
-    "VETUSDT": [],
-    "VIRTUALUSDT": [],
-    "VTHOUSDT": [],
-    "WALUSDT": [],
-    "WAXPUSDT": [],
-    "WBETHUSDT": [],
-    "WBTCUSDT": [
-      1796418000000
+    "USDEBUSDT": [
+      1796421600000
     ],
-    "WCTUSDT": [],
+    "USTCUSDT": [
+      1796421600000
+    ],
+    "USUALUSDT": [
+      1796421600000
+    ],
+    "UVXYBUSDT": [],
+    "VANAUSDT": [
+      1796421600000
+    ],
+    "VETUSDT": [
+      1796421600000
+    ],
+    "VIRTUALUSDT": [
+      1796421600000
+    ],
+    "VTHOUSDT": [
+      1796421600000
+    ],
+    "WALUSDT": [
+      1796421600000
+    ],
+    "WAXPUSDT": [
+      1796421600000
+    ],
+    "WBETHUSDT": [
+      1796421600000
+    ],
+    "WBTCUSDT": [
+      1796421600000
+    ],
+    "WCTUSDT": [
+      1796421600000
+    ],
     "WDCBUSDT": [],
     "WENBUSDT": [],
-    "WIFUSDT": [],
-    "WINUSDT": [],
-    "WLDUSDT": [],
-    "WLFIUSDT": [],
-    "WOOUSDT": [],
-    "WUSDT": [],
-    "XAIUSDT": [],
-    "XAUTUSDT": [],
-    "XECUSDT": [],
-    "XLMUSDT": [],
-    "XNOUSDT": [],
-    "XPLUSDT": [],
-    "XRPUSDT": [],
-    "XTZUSDT": [],
-    "XVGUSDT": [],
-    "XVSUSDT": [],
-    "YBUSDT": [],
-    "YFIUSDT": [],
-    "YGGUSDT": [
-      1796418000000
+    "WIFUSDT": [
+      1796421600000
     ],
-    "ZAMAUSDT": [],
-    "ZBTUSDT": [],
+    "WINUSDT": [],
+    "WLDUSDT": [
+      1796421600000
+    ],
+    "WLFIUSDT": [],
+    "WOOUSDT": [
+      1796421600000
+    ],
+    "WUSDT": [
+      1796421600000
+    ],
+    "XAIUSDT": [
+      1796421600000
+    ],
+    "XAUTUSDT": [],
+    "XECUSDT": [
+      1796421600000
+    ],
+    "XLMUSDT": [
+      1796421600000
+    ],
+    "XNOUSDT": [],
+    "XPLUSDT": [
+      1796421600000
+    ],
+    "XRPUSDT": [
+      1796421600000
+    ],
+    "XTZUSDT": [
+      1796421600000
+    ],
+    "XVGUSDT": [
+      1796421600000
+    ],
+    "XVSUSDT": [
+      1796421600000
+    ],
+    "YBUSDT": [
+      1796421600000
+    ],
+    "YFIUSDT": [
+      1796421600000
+    ],
+    "YGGUSDT": [
+      1796421600000
+    ],
+    "ZAMAUSDT": [
+      1796421600000
+    ],
+    "ZBTUSDT": [
+      1796421600000
+    ],
     "ZECUSDT": [],
-    "ZENUSDT": [],
-    "ZILUSDT": [],
-    "ZKCUSDT": [],
-    "ZKPUSDT": [],
-    "ZKUSDT": [],
+    "ZENUSDT": [
+      1796421600000
+    ],
+    "ZILUSDT": [
+      1796421600000
+    ],
+    "ZKCUSDT": [
+      1796421600000
+    ],
+    "ZKPUSDT": [
+      1796421600000
+    ],
+    "ZKUSDT": [
+      1796421600000
+    ],
     "ZMBUSDT": [],
-    "ZROUSDT": [],
-    "ZRXUSDT": [],
-    "币安人生USDT": [],
-    "牛来USDT": [],
+    "ZROUSDT": [
+      1796421600000
+    ],
+    "ZRXUSDT": [
+      1796421600000
+    ],
+    "币安人生USDT": [
+      1796421600000
+    ],
+    "牛来USDT": [
+      1796421600000
+    ],
     "BOTBUSDT": [],
     "BRKBBUSDT": [],
     "KSTRBUSDT": [],
@@ -5086,7 +5810,8 @@
     "ADXUSDT": [
       1795842000000,
       1795849200000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "AEROUSDT": [
       1794171600000,
@@ -5226,7 +5951,8 @@
       1795788000000,
       1796274000000,
       1796288400000,
-      1796299200000
+      1796299200000,
+      1796421600000
     ],
     "APEUSDT": [
       1794171600000,
@@ -5389,7 +6115,8 @@
       1794672000000,
       1795186800000,
       1795194000000,
-      1796274000000
+      1796274000000,
+      1796421600000
     ],
     "AVGOBUSDT": [
       1794315600000,
@@ -5748,7 +6475,8 @@
       1795204800000,
       1796274000000,
       1796288400000,
-      1796396400000
+      1796396400000,
+      1796421600000
     ],
     "CHZUSDT": [
       1794171600000,
@@ -6097,7 +6825,8 @@
       1794315600000,
       1794625200000,
       1795788000000,
-      1796274000000
+      1796274000000,
+      1796421600000
     ],
     "EULUSDT": [
       1794171600000,
@@ -6118,7 +6847,8 @@
       1794704400000,
       1795186800000,
       1795204800000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "FFUSDT": [
       1794830400000,
@@ -6359,7 +7089,8 @@
       1796274000000,
       1796281200000,
       1796288400000,
-      1796299200000
+      1796299200000,
+      1796421600000
     ],
     "GSBUSDT": [
       1794326400000,
@@ -6394,7 +7125,8 @@
       1794704400000,
       1795122000000,
       1795230000000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "HEIUSDT": [
       1794153600000,
@@ -6451,7 +7183,8 @@
       1794171600000,
       1796274000000,
       1796288400000,
-      1796360400000
+      1796360400000,
+      1796421600000
     ],
     "HPEBUSDT": [
       1795204800000
@@ -6517,7 +7250,8 @@
       1795194000000,
       1796274000000,
       1796281200000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "INITUSDT": [
       1794358800000
@@ -6715,7 +7449,8 @@
       1796299200000,
       1796374800000,
       1796382000000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "LAUSDT": [
       1794672000000,
@@ -6763,7 +7498,8 @@
       1795204800000,
       1795788000000,
       1796274000000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "LISTAUSDT": [
       1794171600000,
@@ -7373,7 +8109,8 @@
     ],
     "PORTALUSDT": [
       1794672000000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "PORTOUSDT": [
       1794049200000,
@@ -7445,7 +8182,8 @@
       1795186800000,
       1795204800000,
       1795237200000,
-      1796281200000
+      1796281200000,
+      1796421600000
     ],
     "QCOMBUSDT": [
       1794582000000,
@@ -7478,7 +8216,8 @@
       1795186800000,
       1795237200000,
       1795788000000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "QQQBUSDT": [
       1794315600000,
@@ -7700,7 +8439,8 @@
       1795186800000,
       1795435200000,
       1796288400000,
-      1796299200000
+      1796299200000,
+      1796421600000
     ],
     "SECZBUSDT": [],
     "SEIUSDT": [
@@ -7933,7 +8673,8 @@
       1794672000000,
       1795186800000,
       1795788000000,
-      1796274000000
+      1796274000000,
+      1796421600000
     ],
     "SUNUSDT": [
       1794664800000,
@@ -8010,7 +8751,8 @@
       1795230000000,
       1795237200000,
       1795741200000,
-      1795762800000
+      1795762800000,
+      1796421600000
     ],
     "THETAUSDT": [
       1794171600000,
@@ -8081,7 +8823,8 @@
       1795788000000,
       1796274000000,
       1796288400000,
-      1796299200000
+      1796299200000,
+      1796421600000
     ],
     "TREEUSDT": [
       1794171600000,
@@ -8201,7 +8944,8 @@
       1796101200000,
       1796173200000,
       1796209200000,
-      1796223600000
+      1796223600000,
+      1796421600000
     ],
     "VETUSDT": [
       1794171600000,
@@ -8214,7 +8958,8 @@
       1795532400000,
       1796274000000,
       1796288400000,
-      1796324400000
+      1796324400000,
+      1796421600000
     ],
     "VIRTUALUSDT": [
       1794171600000,
@@ -8369,7 +9114,8 @@
       1795536000000,
       1795788000000,
       1796274000000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "XNOUSDT": [
       1794171600000,
@@ -8395,7 +9141,8 @@
       1795186800000,
       1795788000000,
       1796274000000,
-      1796374800000
+      1796374800000,
+      1796421600000
     ],
     "XTZUSDT": [
       1794038400000,
@@ -8452,7 +9199,8 @@
     "ZAMAUSDT": [
       1794686400000,
       1796274000000,
-      1796299200000
+      1796299200000,
+      1796421600000
     ],
     "ZBTUSDT": [
       1795186800000,
@@ -8585,7 +9333,8 @@
       1795186800000,
       1795230000000,
       1795518000000,
-      1795543200000
+      1795543200000,
+      1796421600000
     ],
     "1000CATUSDT": [
       1794686400000,
@@ -8594,25 +9343,29 @@
       1796281200000,
       1796288400000,
       1796407200000,
-      1796418000000
+      1796418000000,
+      1796421600000
     ],
     "1000CHEEMSUSDT": [
       1794538800000,
       1794664800000,
       1794686400000,
       1795186800000,
-      1795201200000
+      1795201200000,
+      1796421600000
     ],
     "1000SATSUSDT": [
       1794664800000,
       1794700800000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "1INCHUSDT": [
       1794538800000,
       1794686400000,
       1795194000000,
-      1795201200000
+      1795201200000,
+      1796421600000
     ],
     "1MBABYDOGEUSDT": [
       1794664800000,
@@ -8620,11 +9373,13 @@
       1795201200000,
       1795230000000,
       1796281200000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "2ZUSDT": [
       1796277600000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "AAOIBUSDT": [
       1795186800000,
@@ -8640,17 +9395,20 @@
       1794484800000,
       1795100400000,
       1795230000000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "ACEUSDT": [
       1795366800000,
-      1795899600000
+      1795899600000,
+      1796421600000
     ],
     "ACHUSDT": [
       1794664800000,
       1794679200000,
       1794686400000,
-      1795201200000
+      1795201200000,
+      1796421600000
     ],
     "ACMUSDT": [
       1794686400000,
@@ -8658,7 +9416,8 @@
       1795201200000,
       1795230000000,
       1796288400000,
-      1796414400000
+      1796414400000,
+      1796421600000
     ],
     "ACTUSDT": [
       1794052800000,
@@ -8672,7 +9431,8 @@
       1794686400000,
       1795201200000,
       1795230000000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "ADBEBUSDT": [
       1794924000000,
@@ -8698,12 +9458,14 @@
       1794682800000,
       1795201200000,
       1795230000000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "AGLDUSDT": [
       1794679200000,
       1795201200000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "AGPUBUSDT": [
       1794492000000,
@@ -8720,15 +9482,19 @@
       1795348800000,
       1795683600000,
       1795860000000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "AIUSDT": [
       1794171600000,
       1794636000000,
       1794808800000,
-      1795233600000
+      1795233600000,
+      1796421600000
     ],
-    "AIXBTUSDT": [],
+    "AIXBTUSDT": [
+      1796421600000
+    ],
     "ALABBUSDT": [
       1795190400000,
       1795201200000,
@@ -8743,13 +9509,15 @@
     "ALICEUSDT": [
       1795186800000,
       1795201200000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "ALLOUSDT": [
       1794880800000,
       1795186800000,
       1795201200000,
-      1796403600000
+      1796403600000,
+      1796421600000
     ],
     "ALPINEUSDT": [
       1794686400000,
@@ -8757,13 +9525,15 @@
       1795201200000,
       1795788000000,
       1796281200000,
-      1796410800000
+      1796410800000,
+      1796421600000
     ],
     "ALTUSDT": [
       1794686400000,
       1795201200000,
       1795230000000,
-      1796414400000
+      1796414400000,
+      1796421600000
     ],
     "AMATBUSDT": [
       1794578400000,
@@ -8788,7 +9558,8 @@
     "AMPUSDT": [
       1794686400000,
       1795230000000,
-      1796414400000
+      1796414400000,
+      1796421600000
     ],
     "AMZNBUSDT": [
       1795107600000,
@@ -8810,32 +9581,38 @@
       1795233600000,
       1796234400000,
       1796371200000,
-      1796392800000
+      1796392800000,
+      1796421600000
     ],
     "API3USDT": [
       1794679200000,
-      1794682800000
+      1794682800000,
+      1796421600000
     ],
     "APTUSDT": [
       1794682800000,
       1794686400000,
       1794700800000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "ARBUSDT": [
       1794326400000,
       1794438000000,
-      1794686400000
+      1794686400000,
+      1796421600000
     ],
     "ARKMUSDT": [
       1794686400000,
       1795201200000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "ARKUSDT": [
       1794686400000,
       1795201200000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "ARMBUSDT": [
       1794578400000,
@@ -8851,13 +9628,15 @@
       1794686400000,
       1794700800000,
       1795230000000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "ARUSDT": [
       1794434400000,
       1794679200000,
       1794682800000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "ASMLBUSDT": [
       1794452400000,
@@ -8880,7 +9659,8 @@
       1796281200000,
       1796288400000,
       1796414400000,
-      1796418000000
+      1796418000000,
+      1796421600000
     ],
     "ASTERUSDT": [
       1794171600000,
@@ -8889,7 +9669,8 @@
       1794682800000,
       1794783600000,
       1794927600000,
-      1796274000000
+      1796274000000,
+      1796421600000
     ],
     "ASTRUSDT": [
       1794679200000,
@@ -8912,7 +9693,8 @@
       1794672000000,
       1794686400000,
       1795186800000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "ATUSDT": [
       1795536000000,
@@ -8921,7 +9703,8 @@
     ],
     "AUCTIONUSDT": [
       1795230000000,
-      1796274000000
+      1796274000000,
+      1796421600000
     ],
     "AUDIOUSDT": [
       1794657600000,
@@ -8936,7 +9719,8 @@
       1795186800000,
       1796274000000,
       1796288400000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "AVAXUSDT": [
       1794686400000,
@@ -8956,11 +9740,13 @@
       1794686400000,
       1795201200000,
       1795230000000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "AWEUSDT": [
       1794679200000,
-      1794682800000
+      1794682800000,
+      1796421600000
     ],
     "AXLUSDT": [
       1794686400000,
@@ -8969,12 +9755,14 @@
       1796356800000,
       1796403600000,
       1796407200000,
-      1796418000000
+      1796418000000,
+      1796421600000
     ],
     "AXSUSDT": [
       1794538800000,
       1794679200000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "AXTIBUSDT": [
       1794326400000,
@@ -8989,7 +9777,8 @@
       1794686400000,
       1796022000000,
       1796050800000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "BANANAS31USDT": [
       1794477600000,
@@ -8999,17 +9788,20 @@
       1794600000000,
       1795233600000,
       1796288400000,
-      1796292000000
+      1796292000000,
+      1796421600000
     ],
     "BANANAUSDT": [
       1794538800000,
       1794664800000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "BANDUSDT": [
       1794664800000,
       1794679200000,
-      1794700800000
+      1794700800000,
+      1796421600000
     ],
     "BANKUSDT": [
       1795154400000,
@@ -9020,7 +9812,8 @@
       1795842000000,
       1795863600000,
       1795870800000,
-      1795874400000
+      1795874400000,
+      1796421600000
     ],
     "BARDUSDT": [
       1794279600000,
@@ -9029,7 +9822,8 @@
       1794607200000,
       1794621600000,
       1794650400000,
-      1794751200000
+      1794751200000,
+      1796421600000
     ],
     "BARUSDT": [
       1794150000000,
@@ -9043,13 +9837,15 @@
       1794668400000,
       1794679200000,
       1794686400000,
-      1794690000000
+      1794690000000,
+      1796421600000
     ],
     "BBBUSDT": [
       1794924000000
     ],
     "BBUSDT": [
-      1795939200000
+      1795939200000,
+      1796421600000
     ],
     "BCHUSDT": [
       1794081600000,
@@ -9057,7 +9853,8 @@
       1794686400000,
       1795186800000,
       1795230000000,
-      1796274000000
+      1796274000000,
+      1796421600000
     ],
     "BEAMXUSDT": [
       1796403600000
@@ -9075,14 +9872,16 @@
     ],
     "BERAUSDT": [
       1794639600000,
-      1796205600000
+      1796205600000,
+      1796421600000
     ],
     "BICOUSDT": [
       1794686400000,
       1795186800000,
       1796281200000,
       1796288400000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "BIGTIMEUSDT": [
       1794686400000,
@@ -9094,7 +9893,9 @@
       1795806000000,
       1795842000000
     ],
-    "BIOUSDT": [],
+    "BIOUSDT": [
+      1796421600000
+    ],
     "BLURUSDT": [
       1794686400000,
       1795687200000,
@@ -9116,7 +9917,9 @@
       1796284800000,
       1796288400000
     ],
-    "BMTUSDT": [],
+    "BMTUSDT": [
+      1796421600000
+    ],
     "BNBUSDT": [
       1794484800000,
       1794538800000,
@@ -9125,7 +9928,8 @@
       1794700800000,
       1795230000000,
       1796281200000,
-      1796414400000
+      1796414400000,
+      1796421600000
     ],
     "BNCBUSDT": [
       1794322800000,
@@ -9159,7 +9963,8 @@
       1794700800000,
       1795201200000,
       1795230000000,
-      1796281200000
+      1796281200000,
+      1796421600000
     ],
     "BOMEUSDT": [
       1794492000000,
@@ -9167,12 +9972,14 @@
       1794686400000,
       1795186800000,
       1796288400000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "BONKUSDT": [
       1794664800000,
       1794686400000,
-      1795186800000
+      1795186800000,
+      1796421600000
     ],
     "BREVUSDT": [
       1794686400000,
@@ -9184,7 +9991,8 @@
       1796299200000,
       1796313600000,
       1796317200000,
-      1796320800000
+      1796320800000,
+      1796421600000
     ],
     "BTCUSDT": [
       1794322800000,
@@ -9195,7 +10003,8 @@
       1795230000000,
       1796320800000,
       1796407200000,
-      1796418000000
+      1796418000000,
+      1796421600000
     ],
     "BTTCUSDT": [
       1793977200000,
@@ -9241,7 +10050,8 @@
       1794664800000,
       1794679200000,
       1795201200000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "CAKEUSDT": [
       1794538800000,
@@ -9253,7 +10063,8 @@
     ],
     "CATIUSDT": [
       1796065200000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "CBRSBUSDT": [
       1795010400000,
@@ -9262,40 +10073,48 @@
       1796356800000,
       1796392800000,
       1796407200000,
-      1796414400000
+      1796414400000,
+      1796421600000
     ],
     "CELOUSDT": [
       1794686400000,
-      1795201200000
+      1795201200000,
+      1796421600000
     ],
     "CELRUSDT": [
       1794153600000,
       1794164400000,
       1795186800000,
       1796295600000,
-      1796299200000
+      1796299200000,
+      1796421600000
     ],
     "CETUSUSDT": [
       1794679200000,
-      1795201200000
+      1795201200000,
+      1796421600000
     ],
     "CFGUSDT": [
       1794686400000,
       1795035600000,
       1795068000000,
-      1796292000000
+      1796292000000,
+      1796421600000
     ],
     "CFXUSDT": [
-      1794664800000
+      1794664800000,
+      1796421600000
     ],
     "CGPTUSDT": [
       1795172400000,
       1795176000000,
-      1795186800000
+      1795186800000,
+      1796421600000
     ],
     "CHIPUSDT": [
       1795615200000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "CHRUSDT": [
       1795230000000,
@@ -9307,13 +10126,15 @@
       1794686400000,
       1795201200000,
       1795230000000,
-      1795878000000
+      1795878000000,
+      1796421600000
     ],
     "CITYUSDT": [
       1794060000000,
       1795201200000,
       1796288400000,
-      1796414400000
+      1796414400000,
+      1796421600000
     ],
     "CKBUSDT": [
       1794679200000,
@@ -9333,7 +10154,8 @@
     ],
     "COMPUSDT": [
       1794700800000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "COOKIEUSDT": [
       1794538800000,
@@ -9341,15 +10163,18 @@
       1794668400000,
       1794700800000,
       1794931200000,
-      1795186800000
+      1795186800000,
+      1796421600000
     ],
     "COTIUSDT": [
       1794679200000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "COWUSDT": [
       1795230000000,
-      1796367600000
+      1796367600000,
+      1796421600000
     ],
     "CRCLBUSDT": [
       1795230000000,
@@ -9370,7 +10195,8 @@
     "CRVUSDT": [
       1794686400000,
       1795230000000,
-      1795233600000
+      1795233600000,
+      1796421600000
     ],
     "CRWDBUSDT": [
       1795230000000,
@@ -9385,22 +10211,27 @@
     ],
     "CTKUSDT": [
       1794679200000,
-      1794682800000
+      1794682800000,
+      1796421600000
     ],
-    "CTSIUSDT": [],
+    "CTSIUSDT": [
+      1796421600000
+    ],
     "CUSDT": [
       1794679200000,
       1794686400000,
       1796281200000,
       1796288400000,
-      1796385600000
+      1796385600000,
+      1796421600000
     ],
     "CVCUSDT": [
       1794686400000,
       1795838400000,
       1795842000000,
       1795932000000,
-      1796292000000
+      1796292000000,
+      1796421600000
     ],
     "CVXUSDT": [
       1794686400000,
@@ -9413,7 +10244,8 @@
     ],
     "CYBERUSDT": [
       1794002400000,
-      1794042000000
+      1794042000000,
+      1796421600000
     ],
     "CYPHBUSDT": [
       1794322800000,
@@ -9424,12 +10256,14 @@
       1794337200000,
       1795186800000,
       1796281200000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "DCRUSDT": [
       1794686400000,
       1795201200000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "DELLBUSDT": [
       1794326400000,
@@ -9449,14 +10283,16 @@
     ],
     "DIAUSDT": [
       1794686400000,
-      1796281200000
+      1796281200000,
+      1796421600000
     ],
     "DJTBUSDT": [
       1794582000000,
       1795201200000,
       1796295600000,
       1796403600000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "DODOUSDT": [
       1795075200000,
@@ -9471,26 +10307,30 @@
       1794679200000,
       1794686400000,
       1795230000000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "DOGSUSDT": [
       1794664800000,
       1795201200000,
       1796288400000,
-      1796396400000
+      1796396400000,
+      1796421600000
     ],
     "DOLOUSDT": [
       1794682800000,
       1795186800000,
       1795201200000,
-      1796281200000
+      1796281200000,
+      1796421600000
     ],
     "DOTUSDT": [
       1794686400000,
       1795201200000,
       1795230000000,
       1796288400000,
-      1796367600000
+      1796367600000,
+      1796421600000
     ],
     "DRAMBUSDT": [
       1794582000000,
@@ -9499,48 +10339,57 @@
       1796353200000
     ],
     "DUSKUSDT": [
-      1796403600000
+      1796403600000,
+      1796421600000
     ],
     "DYDXUSDT": [
       1794664800000,
       1795201200000,
       1795230000000,
-      1796403600000
+      1796403600000,
+      1796421600000
     ],
     "DYMUSDT": [
       1794664800000,
       1794679200000,
       1794686400000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "EDENUSDT": [
       1794686400000,
       1795186800000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "EDUUSDT": [
       1794679200000,
       1796050800000,
       1796274000000,
       1796356800000,
-      1796410800000
+      1796410800000,
+      1796421600000
     ],
     "EGLDUSDT": [
-      1794686400000
+      1794686400000,
+      1796421600000
     ],
     "EIGENUSDT": [
       1796281200000,
-      1796284800000
+      1796284800000,
+      1796421600000
     ],
     "ENAUSDT": [
       1794686400000,
       1795230000000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "ENJUSDT": [
       1794448800000,
       1794452400000,
-      1795201200000
+      1795201200000,
+      1796421600000
     ],
     "ENSOUSDT": [
       1794686400000,
@@ -9551,13 +10400,16 @@
       1794679200000,
       1795201200000,
       1795230000000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "ERAUSDT": [
-      1794506400000
+      1794506400000,
+      1796421600000
     ],
     "ESPUSDT": [
-      1795186800000
+      1795186800000,
+      1796421600000
     ],
     "ETCUSDT": [
       1794538800000,
@@ -9565,7 +10417,8 @@
       1794686400000,
       1795201200000,
       1795230000000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "ETHFIUSDT": [
       1794578400000,
@@ -9613,7 +10466,8 @@
     ],
     "FIDAUSDT": [
       1794664800000,
-      1794686400000
+      1794686400000,
+      1796421600000
     ],
     "FILUSDT": [
       1794675600000,
@@ -9622,7 +10476,8 @@
       1795230000000,
       1796288400000,
       1796407200000,
-      1796418000000
+      1796418000000,
+      1796421600000
     ],
     "FLNCBUSDT": [
       1794315600000,
@@ -9636,33 +10491,39 @@
       1794538800000,
       1794679200000,
       1794686400000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "FLOWUSDT": [
       1794686400000,
-      1794700800000
+      1794700800000,
+      1796421600000
     ],
     "FLUXUSDT": [
       1795201200000,
       1795230000000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "FOGOUSDT": [
       1794686400000,
       1795186800000,
       1796043600000,
       1796414400000,
-      1796418000000
+      1796418000000,
+      1796421600000
     ],
     "FORMUSDT": [
       1794679200000,
       1794682800000,
       1795230000000,
-      1796274000000
+      1796274000000,
+      1796421600000
     ],
     "FRAXUSDT": [
       1794891600000,
-      1795532400000
+      1795532400000,
+      1796421600000
     ],
     "FTTUSDT": [
       1794319200000,
@@ -9671,7 +10532,8 @@
     "FUSDT": [
       1794686400000,
       1795201200000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "FWDIBUSDT": [
       1794322800000,
@@ -9680,11 +10542,13 @@
     "GALAUSDT": [
       1794679200000,
       1795201200000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "GASUSDT": [
       1796274000000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "GENIUSUSDT": [
       1794686400000,
@@ -9693,16 +10557,20 @@
       1795600800000,
       1795604400000,
       1795608000000,
-      1795849200000
+      1795849200000,
+      1796421600000
     ],
-    "GIGGLEUSDT": [],
+    "GIGGLEUSDT": [
+      1796421600000
+    ],
     "GLMRUSDT": [
       1794794400000
     ],
     "GLMUSDT": [
       1795201200000,
       1795564800000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "GLWBUSDT": [
       1795190400000,
@@ -9718,11 +10586,13 @@
       1794679200000,
       1794686400000,
       1795201200000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "GMXUSDT": [
       1794171600000,
-      1794686400000
+      1794686400000,
+      1796421600000
     ],
     "GNOUSDT": [
       1794146400000,
@@ -9737,7 +10607,8 @@
       1794700800000,
       1795186800000,
       1795230000000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "GNSUSDT": [
       1793988000000,
@@ -9772,7 +10643,8 @@
       1794625200000,
       1795230000000,
       1796288400000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "GRTUSDT": [
       1795230000000
@@ -9785,13 +10657,15 @@
       1796396400000
     ],
     "GTCUSDT": [
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "GUNUSDT": [
       1796281200000,
       1796288400000,
       1796403600000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "GUSDT": [
       1794686400000,
@@ -9801,7 +10675,8 @@
       1794542400000,
       1795838400000,
       1795842000000,
-      1795863600000
+      1795863600000,
+      1796421600000
     ],
     "HBARUSDT": [
       1794538800000,
@@ -9814,7 +10689,8 @@
       1795201200000,
       1795842000000,
       1795845600000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "HEMIUSDT": [
       1794672000000,
@@ -9822,7 +10698,8 @@
       1794711600000,
       1795194000000,
       1796288400000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "HIMSBUSDT": [
       1794232800000,
@@ -9835,20 +10712,24 @@
       1794700800000,
       1795194000000,
       1795197600000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "HMSTRUSDT": [
-      1795510800000
+      1795510800000,
+      1796421600000
     ],
     "HOLOUSDT": [
       1794664800000,
       1795230000000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "HOMEUSDT": [
       1794643200000,
       1794650400000,
-      1794664800000
+      1794664800000,
+      1796421600000
     ],
     "HOODBUSDT": [
       1794927600000,
@@ -9863,12 +10744,15 @@
       1795190400000,
       1795532400000
     ],
-    "HUMAUSDT": [],
+    "HUMAUSDT": [
+      1796421600000
+    ],
     "HYPERUSDT": [
       1794294000000,
       1794686400000,
       1795842000000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "HYPEUSDT": [
       1794686400000,
@@ -9878,7 +10762,8 @@
     "IBMBUSDT": [
       1794927600000,
       1795104000000,
-      1795129200000
+      1795129200000,
+      1796421600000
     ],
     "ICPUSDT": [
       1794618000000,
@@ -9886,7 +10771,8 @@
       1794927600000,
       1795186800000,
       1795230000000,
-      1795233600000
+      1795233600000,
+      1796421600000
     ],
     "IDUSDT": [
       1794538800000,
@@ -9899,11 +10785,13 @@
       1795201200000,
       1795230000000,
       1796274000000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "ILVUSDT": [
       1794625200000,
-      1794636000000
+      1794636000000,
+      1796421600000
     ],
     "IMXUSDT": [
       1794618000000,
@@ -9923,7 +10811,8 @@
       1794682800000,
       1794686400000,
       1795176000000,
-      1795186800000
+      1795186800000,
+      1796421600000
     ],
     "INTCBUSDT": [
       1795532400000,
@@ -9938,21 +10827,25 @@
     "IOSTUSDT": [
       1794679200000,
       1795201200000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "IOTAUSDT": [
       1794679200000,
       1794686400000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "IOTXUSDT": [
       1796281200000,
       1796407200000,
-      1796418000000
+      1796418000000,
+      1796421600000
     ],
     "IOUSDT": [
       1794672000000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "IQUSDT": [
       1795852800000,
@@ -9971,7 +10864,8 @@
     ],
     "JASMYUSDT": [
       1794686400000,
-      1795186800000
+      1795186800000,
+      1796421600000
     ],
     "JOEUSDT": [
       1794268800000,
@@ -9979,7 +10873,8 @@
       1794625200000,
       1794672000000,
       1794686400000,
-      1795197600000
+      1795197600000,
+      1796421600000
     ],
     "JPMBUSDT": [
       1794852000000,
@@ -10002,24 +10897,28 @@
       1796086800000,
       1796137200000,
       1796162400000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "JTOUSDT": [
       1796288400000,
       1796392800000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "JUPUSDT": [
       1795230000000,
       1795233600000,
-      1795244400000
+      1795244400000,
+      1796421600000
     ],
     "JUVUSDT": [
       1794672000000,
       1794686400000,
       1795194000000,
       1795201200000,
-      1795316400000
+      1795316400000,
+      1796421600000
     ],
     "KAIAUSDT": [
       1794686400000,
@@ -10033,12 +10932,14 @@
       1795186800000,
       1795230000000,
       1796320800000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "KATUSDT": [
       1794686400000,
       1795885200000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "KAVAUSDT": [
       1794650400000
@@ -10049,7 +10950,8 @@
       1794686400000,
       1794700800000,
       1795197600000,
-      1795226400000
+      1795226400000,
+      1796421600000
     ],
     "KGSTUSDT": [
       1794376800000
@@ -10059,12 +10961,16 @@
       1796007600000,
       1796025600000,
       1796040000000,
-      1796277600000
+      1796277600000,
+      1796421600000
     ],
-    "KMNOUSDT": [],
+    "KMNOUSDT": [
+      1796421600000
+    ],
     "KNCUSDT": [
       1795194000000,
-      1795201200000
+      1795201200000,
+      1796421600000
     ],
     "KORUBUSDT": [
       1795194000000,
@@ -10079,7 +10985,8 @@
     "LAUSDT": [
       1794686400000,
       1796274000000,
-      1796277600000
+      1796277600000,
+      1796421600000
     ],
     "LAYERUSDT": [
       1794664800000,
@@ -10089,7 +10996,8 @@
       1795860000000,
       1795867200000,
       1795870800000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "LAZIOUSDT": [
       1794171600000,
@@ -10103,12 +11011,14 @@
     ],
     "LDOUSDT": [
       1795186800000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "LINEAUSDT": [
       1794664800000,
       1794700800000,
-      1795201200000
+      1795201200000,
+      1796421600000
     ],
     "LINKUSDT": [
       1794686400000,
@@ -10137,10 +11047,15 @@
     "LPTUSDT": [
       1794664800000,
       1794679200000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
-    "LQTYUSDT": [],
-    "LSKUSDT": [],
+    "LQTYUSDT": [
+      1796421600000
+    ],
+    "LSKUSDT": [
+      1796421600000
+    ],
     "LTCUSDT": [
       1794538800000,
       1794664800000,
@@ -10148,15 +11063,19 @@
       1794700800000,
       1795118400000,
       1795230000000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
-    "LUMIAUSDT": [],
+    "LUMIAUSDT": [
+      1796421600000
+    ],
     "LUNAUSDT": [
       1794538800000,
       1794664800000,
       1794686400000,
       1795230000000,
-      1796418000000
+      1796418000000,
+      1796421600000
     ],
     "LUNCUSDT": [
       1794538800000,
@@ -10167,19 +11086,22 @@
       1795222800000,
       1796259600000,
       1796263200000,
-      1796274000000
+      1796274000000,
+      1796421600000
     ],
     "MAGICUSDT": [
       1794672000000,
       1794682800000,
       1795186800000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "MANAUSDT": [
       1794538800000,
       1794664800000,
       1795201200000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "MANTAUSDT": [
       1794664800000,
@@ -10188,27 +11110,32 @@
       1795485600000,
       1795539600000,
       1796288400000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "MANTRAUSDT": [
       1794538800000,
       1794564000000,
-      1794668400000
+      1794668400000,
+      1796421600000
     ],
     "MARSCOINUSDT": [
       1794668400000,
       1795230000000,
       1796274000000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "MASKUSDT": [
       1794664800000,
       1795186800000,
       1795201200000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "MAVUSDT": [
-      1794686400000
+      1794686400000,
+      1796421600000
     ],
     "MBLUSDT": [
       1795230000000,
@@ -10226,7 +11153,8 @@
     ],
     "MEGAUSDT": [
       1794384000000,
-      1795143600000
+      1795143600000,
+      1796421600000
     ],
     "MEMEUSDT": [
       1794664800000,
@@ -10236,7 +11164,8 @@
       1796292000000,
       1796317200000,
       1796346000000,
-      1796356800000
+      1796356800000,
+      1796421600000
     ],
     "METABUSDT": [
       1795104000000,
@@ -10248,7 +11177,8 @@
       1795201200000,
       1796407200000,
       1796414400000,
-      1796418000000
+      1796418000000,
+      1796421600000
     ],
     "METUSDT": [
       1794686400000,
@@ -10260,21 +11190,25 @@
       1795755600000,
       1795842000000,
       1795885200000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "MINAUSDT": [
       1794679200000,
-      1794686400000
+      1794686400000,
+      1796421600000
     ],
     "MIRAUSDT": [
       1794686400000,
       1795867200000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "MITOUSDT": [
       1794679200000,
       1794682800000,
-      1795158000000
+      1795158000000,
+      1796421600000
     ],
     "MMTUSDT": [
       1794664800000,
@@ -10308,7 +11242,8 @@
       1795186800000,
       1796288400000,
       1796356800000,
-      1796374800000
+      1796374800000,
+      1796421600000
     ],
     "MRNABUSDT": [
       1794510000000,
@@ -10339,11 +11274,13 @@
     ],
     "MTLUSDT": [
       1794679200000,
-      1795201200000
+      1795201200000,
+      1796421600000
     ],
     "MUBARAKUSDT": [
       1794672000000,
-      1795014000000
+      1795014000000,
+      1796421600000
     ],
     "MUBUSDT": [
       1795186800000,
@@ -10373,25 +11310,29 @@
       1795143600000,
       1795186800000,
       1795230000000,
-      1795233600000
+      1795233600000,
+      1796421600000
     ],
     "NEIROUSDT": [
       1794538800000,
       1794664800000,
       1794700800000,
       1795201200000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "NEOUSDT": [
       1794538800000,
       1794686400000,
       1794700800000,
       1795230000000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "NEWTUSDT": [
       1796281200000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "NEXOUSDT": [
       1794621600000,
@@ -10418,10 +11359,12 @@
     "NIGHTUSDT": [
       1794794400000,
       1794808800000,
-      1794931200000
+      1794931200000,
+      1796421600000
     ],
     "NILUSDT": [
-      1795186800000
+      1795186800000,
+      1796421600000
     ],
     "NMRUSDT": [
       1794664800000,
@@ -10429,7 +11372,8 @@
       1794686400000,
       1794700800000,
       1795028400000,
-      1795201200000
+      1795201200000,
+      1796421600000
     ],
     "NOKBUSDT": [
       1794582000000,
@@ -10443,7 +11387,8 @@
     "NOMUSDT": [
       1795186800000,
       1795233600000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "NOTUSDT": [
       1794664800000,
@@ -10452,7 +11397,8 @@
       1794700800000,
       1796281200000,
       1796288400000,
-      1796403600000
+      1796403600000,
+      1796421600000
     ],
     "NVDABUSDT": [
       1794168000000,
@@ -10468,15 +11414,18 @@
       1794686400000,
       1796274000000,
       1796281200000,
-      1796396400000
+      1796396400000,
+      1796421600000
     ],
     "OGNUSDT": [
       1794686400000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "OGUSDT": [
       1795186800000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "ONDOUSDT": [
       1794538800000,
@@ -10490,20 +11439,24 @@
       1794164400000,
       1794196800000,
       1794200400000,
-      1794376800000
+      1794376800000,
+      1796421600000
     ],
     "ONGUSDT": [
       1794679200000,
-      1794686400000
+      1794686400000,
+      1796421600000
     ],
     "ONTUSDT": [
       1794679200000,
       1794686400000,
-      1795201200000
+      1795201200000,
+      1796421600000
     ],
     "OPENUSDT": [
       1794682800000,
-      1796274000000
+      1796274000000,
+      1796421600000
     ],
     "OPGUSDT": [
       1794430800000,
@@ -10514,7 +11467,8 @@
       1795996800000,
       1796022000000,
       1796295600000,
-      1796313600000
+      1796313600000,
+      1796421600000
     ],
     "OPNUSDT": [
       1794679200000,
@@ -10522,11 +11476,13 @@
       1794686400000,
       1796288400000,
       1796403600000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "OPUSDT": [
       1794686400000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "ORCAUSDT": [],
     "ORCLBUSDT": [
@@ -10542,7 +11498,8 @@
     "ORDIUSDT": [
       1794664800000,
       1794700800000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "OSMOUSDT": [],
     "PARTIUSDT": [
@@ -10550,7 +11507,8 @@
       1794312000000,
       1794315600000,
       1794333600000,
-      1796259600000
+      1796259600000,
+      1796421600000
     ],
     "PAXGUSDT": [
       1794304800000,
@@ -10569,7 +11527,8 @@
     "PENDLEUSDT": [
       1794686400000,
       1794700800000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "PENGBUSDT": [
       1795190400000,
@@ -10579,23 +11538,27 @@
     "PENGUUSDT": [
       1794664800000,
       1794700800000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "PEOPLEUSDT": [
       1796288400000,
       1796407200000,
-      1796414400000
+      1796414400000,
+      1796421600000
     ],
     "PEPEUSDT": [
       1794384000000,
       1794430800000,
       1794434400000,
       1794686400000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "PHAUSDT": [
       1795201200000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "PIXELUSDT": [
       1794664800000,
@@ -10605,29 +11568,34 @@
       1795230000000,
       1796288400000,
       1796403600000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "PLTRBUSDT": [],
     "PLUMEUSDT": [
-      1794686400000
+      1794686400000,
+      1796421600000
     ],
     "PNUTUSDT": [
       1794686400000,
       1795186800000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "POLUSDT": [
       1794686400000,
       1795201200000,
       1796288400000,
-      1796317200000
+      1796317200000,
+      1796421600000
     ],
     "POLYXUSDT": [
       1794686400000,
       1794700800000,
       1795201200000,
       1796407200000,
-      1796418000000
+      1796418000000,
+      1796421600000
     ],
     "PORTALUSDT": [
       1794682800000,
@@ -10646,7 +11614,8 @@
       1796407200000
     ],
     "POWRUSDT": [
-      1794686400000
+      1794686400000,
+      1796421600000
     ],
     "PROMUSDT": [
       1794337200000,
@@ -10659,7 +11628,8 @@
       1794675600000,
       1795186800000,
       1795201200000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "PSGUSDT": [
       1795201200000,
@@ -10667,10 +11637,12 @@
       1796418000000
     ],
     "PUMPUSDT": [
-      1794672000000
+      1794672000000,
+      1796421600000
     ],
     "PUNDIXUSDT": [
-      1794686400000
+      1794686400000,
+      1796421600000
     ],
     "PYPLBUSDT": [
       1795100400000,
@@ -10693,7 +11665,8 @@
     ],
     "QKCUSDT": [
       1794686400000,
-      1796281200000
+      1796281200000,
+      1796421600000
     ],
     "QNTBUSDT": [
       1794416400000,
@@ -10741,33 +11714,39 @@
       1794686400000,
       1796281200000,
       1796288400000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "RENDERUSDT": [
       1794686400000,
       1794700800000,
       1795201200000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "REQUSDT": [
       1794124800000,
       1794337200000,
       1794661200000,
-      1794927600000
+      1794927600000,
+      1796421600000
     ],
     "RESOLVUSDT": [
       1796227200000,
       1796299200000,
       1796317200000,
-      1796320800000
+      1796320800000,
+      1796421600000
     ],
     "REUSDT": [
       1794445200000,
-      1794668400000
+      1794668400000,
+      1796421600000
     ],
     "REZUSDT": [
       1795186800000,
-      1795201200000
+      1795201200000,
+      1796421600000
     ],
     "RIFUSDT": [
       1794661200000,
@@ -10779,7 +11758,8 @@
       1795687200000,
       1795705200000,
       1795791600000,
-      1795874400000
+      1795874400000,
+      1796421600000
     ],
     "RKLBBUSDT": [
       1794578400000,
@@ -10788,7 +11768,8 @@
     "RLCUSDT": [
       1794686400000,
       1795014000000,
-      1795201200000
+      1795201200000,
+      1796421600000
     ],
     "ROBOUSDT": [
       1794679200000,
@@ -10797,7 +11778,8 @@
       1795860000000,
       1796007600000,
       1796025600000,
-      1796040000000
+      1796040000000,
+      1796421600000
     ],
     "RONINUSDT": [
       1794538800000,
@@ -10807,20 +11789,24 @@
       1795186800000,
       1795201200000,
       1795230000000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "ROSEUSDT": [
       1794664800000,
       1795201200000,
       1795230000000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "RPLUSDT": [
       1796338800000,
-      1796418000000
+      1796418000000,
+      1796421600000
     ],
     "RSRUSDT": [
-      1796274000000
+      1796274000000,
+      1796421600000
     ],
     "RUNEUSDT": [
       1796288400000,
@@ -10829,7 +11815,8 @@
     "RVNUSDT": [
       1794664800000,
       1794679200000,
-      1795201200000
+      1795201200000,
+      1796421600000
     ],
     "RWUSDUSDT": [
       1794337200000
@@ -10840,7 +11827,8 @@
       1794682800000,
       1795201200000,
       1795230000000,
-      1795233600000
+      1795233600000,
+      1796421600000
     ],
     "SAHARAUSDT": [
       1794171600000,
@@ -10848,14 +11836,16 @@
       1795597200000,
       1795600800000,
       1795842000000,
-      1796274000000
+      1796274000000,
+      1796421600000
     ],
     "SANDUSDT": [
       1794538800000,
       1794679200000,
       1794686400000,
       1795201200000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "SANTOSUSDT": [
       1794672000000,
@@ -10865,13 +11855,15 @@
       1795186800000,
       1795201200000,
       1796288400000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "SAPIENUSDT": [
       1795395600000,
       1795928400000,
       1795935600000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "SCRUSDT": [
       1795014000000,
@@ -10879,7 +11871,8 @@
       1795856400000,
       1795860000000,
       1796281200000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "SCUSDT": [
       1794686400000,
@@ -10893,16 +11886,19 @@
     ],
     "SEIUSDT": [
       1794686400000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "SENTUSDT": [
       1795226400000,
       1795989600000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "SFPUSDT": [
       1794686400000,
-      1795201200000
+      1795201200000,
+      1796421600000
     ],
     "SHAZBUSDT": [
       1794582000000,
@@ -10916,7 +11912,8 @@
     ],
     "SHELLUSDT": [
       1794650400000,
-      1794747600000
+      1794747600000,
+      1796421600000
     ],
     "SHIBUSDT": [
       1794538800000,
@@ -10928,7 +11925,8 @@
       1795230000000,
       1796274000000,
       1796288400000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "SIGNUSDT": [
       1794056400000,
@@ -10950,7 +11948,8 @@
       1794679200000,
       1794686400000,
       1795860000000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "SKYUSDT": [
       1794686400000,
@@ -10967,7 +11966,8 @@
       1795186800000,
       1795201200000,
       1796274000000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "SMCIBUSDT": [
       1794927600000,
@@ -10992,7 +11992,8 @@
       1795158000000,
       1795201200000,
       1795230000000,
-      1795611600000
+      1795611600000,
+      1796421600000
     ],
     "SNXXBUSDT": [
       1796356800000,
@@ -11013,7 +12014,8 @@
       1796418000000
     ],
     "SOLVUSDT": [
-      1795021200000
+      1795021200000,
+      1796421600000
     ],
     "SOMIUSDT": [
       1795186800000,
@@ -11023,7 +12025,8 @@
       1794708000000,
       1794722400000,
       1794726000000,
-      1794787200000
+      1794787200000,
+      1796421600000
     ],
     "SOXLBUSDT": [
       1794578400000,
@@ -11046,7 +12049,8 @@
     ],
     "SPELLUSDT": [
       1794686400000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "SPKUSDT": [
       1794679200000,
@@ -11057,7 +12061,8 @@
       1795201200000,
       1795233600000,
       1796400000000,
-      1796418000000
+      1796418000000,
+      1796421600000
     ],
     "SPYBUSDT": [
       1794582000000,
@@ -11079,19 +12084,22 @@
       1794686400000,
       1795230000000,
       1795755600000,
-      1795968000000
+      1795968000000,
+      1796421600000
     ],
     "STEEMUSDT": [
       1794679200000,
       1794682800000,
       1794686400000,
-      1794700800000
+      1794700800000,
+      1796421600000
     ],
     "STOUSDT": [
       1794686400000,
       1795186800000,
       1796288400000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "STRAXUSDT": [
       1793998800000,
@@ -11099,7 +12107,8 @@
       1794686400000,
       1794700800000,
       1796371200000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "STRKUSDT": [
       1796162400000,
@@ -11116,7 +12125,8 @@
       1794484800000,
       1794488400000,
       1795186800000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "SUIUSDT": [
       1794664800000,
@@ -11143,11 +12153,13 @@
       1794679200000,
       1794682800000,
       1794686400000,
-      1795186800000
+      1795186800000,
+      1796421600000
     ],
     "SUSHIUSDT": [
       1794664800000,
-      1794679200000
+      1794679200000,
+      1796421600000
     ],
     "SXTUSDT": [
       1794171600000,
@@ -11160,7 +12172,8 @@
     ],
     "SYNUSDT": [
       1796274000000,
-      1796277600000
+      1796277600000,
+      1796421600000
     ],
     "SYRUPUSDT": [
       1794664800000,
@@ -11168,7 +12181,8 @@
     ],
     "TAOUSDT": [
       1794664800000,
-      1794686400000
+      1794686400000,
+      1796421600000
     ],
     "TFUELUSDT": [
       1794664800000,
@@ -11180,7 +12194,8 @@
     ],
     "THETAUSDT": [
       1794686400000,
-      1796252400000
+      1796252400000,
+      1796421600000
     ],
     "THEUSDT": [
       1794686400000,
@@ -11188,12 +12203,14 @@
       1795186800000,
       1795831200000,
       1795971600000,
-      1795989600000
+      1795989600000,
+      1796421600000
     ],
     "TIAUSDT": [
       1794614400000,
       1796288400000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "TKOUSDT": [
       1794686400000,
@@ -11201,23 +12218,27 @@
       1795320000000,
       1796122800000,
       1796137200000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "TLMUSDT": [
       1795867200000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "TNSRUSDT": [
       1794664800000,
       1794668400000,
       1794679200000,
       1794682800000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "TOWNSUSDT": [
       1795186800000,
       1796288400000,
-      1796403600000
+      1796403600000,
+      1796421600000
     ],
     "TQQQBUSDT": [
       1794582000000,
@@ -11238,11 +12259,13 @@
       1795186800000,
       1795230000000,
       1796202000000,
-      1796277600000
+      1796277600000,
+      1796421600000
     ],
     "TRUMPUSDT": [
       1794682800000,
-      1795870800000
+      1795870800000,
+      1796421600000
     ],
     "TRXUSDT": [
       1794538800000,
@@ -11287,14 +12310,16 @@
       1794700800000,
       1795201200000,
       1795230000000,
-      1795233600000
+      1795233600000,
+      1796421600000
     ],
     "TURTLEUSDT": [
       1794538800000,
       1794686400000,
       1795118400000,
       1796288400000,
-      1796407200000
+      1796407200000,
+      1796421600000
     ],
     "TUSDT": [
       1794679200000,
@@ -11309,7 +12334,8 @@
       1794664800000,
       1794686400000,
       1795230000000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "TWTUSDT": [
       1794538800000,
@@ -11323,7 +12349,8 @@
     "UMAUSDT": [
       1794679200000,
       1795201200000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "UNIUSDT": [
       1794664800000,
@@ -11338,19 +12365,22 @@
       1795186800000,
       1796292000000,
       1796392800000,
-      1796414400000
+      1796414400000,
+      1796421600000
     ],
     "USTCUSDT": [
       1794538800000,
       1794686400000,
-      1795896000000
+      1795896000000,
+      1796421600000
     ],
     "USUALUSDT": [
       1794538800000,
       1794686400000,
       1795464000000,
       1795615200000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "UVXYBUSDT": [
       1794186000000,
@@ -11374,21 +12404,25 @@
       1794664800000,
       1794700800000,
       1795230000000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "VTHOUSDT": [
       1794679200000,
       1794686400000,
-      1795201200000
+      1795201200000,
+      1796421600000
     ],
     "WALUSDT": [
       1794686400000,
-      1795201200000
+      1795201200000,
+      1796421600000
     ],
     "WAXPUSDT": [
       1795201200000,
       1795230000000,
-      1796281200000
+      1796281200000,
+      1796421600000
     ],
     "WBETHUSDT": [
       1794322800000,
@@ -11410,14 +12444,16 @@
       1795230000000,
       1796320800000,
       1796407200000,
-      1796418000000
+      1796418000000,
+      1796421600000
     ],
     "WCTUSDT": [
       1794686400000,
       1795842000000,
       1795917600000,
       1795928400000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "WDCBUSDT": [
       1793977200000,
@@ -11434,7 +12470,8 @@
       1794672000000,
       1794686400000,
       1795201200000,
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "WINUSDT": [
       1794686400000,
@@ -11446,7 +12483,8 @@
     "WLDUSDT": [
       1795186800000,
       1795201200000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "WLFIUSDT": [
       1795485600000,
@@ -11461,12 +12499,14 @@
     "WOOUSDT": [
       1794679200000,
       1794686400000,
-      1794700800000
+      1794700800000,
+      1796421600000
     ],
     "WUSDT": [
       1795201200000,
       1795230000000,
-      1796396400000
+      1796396400000,
+      1796421600000
     ],
     "XAIUSDT": [
       1794664800000,
@@ -11474,7 +12514,8 @@
       1795132800000,
       1795230000000,
       1795910400000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "XAUTUSDT": [
       1794304800000,
@@ -11489,7 +12530,8 @@
       1796356800000
     ],
     "XECUSDT": [
-      1794686400000
+      1794686400000,
+      1796421600000
     ],
     "XLMUSDT": [
       1794538800000,
@@ -11503,7 +12545,9 @@
       1796140800000,
       1796288400000
     ],
-    "XPLUSDT": [],
+    "XPLUSDT": [
+      1796421600000
+    ],
     "XRPUSDT": [
       1794200400000,
       1794538800000,
@@ -11517,17 +12561,20 @@
     ],
     "XTZUSDT": [
       1794034800000,
-      1794686400000
+      1794686400000,
+      1796421600000
     ],
     "XVGUSDT": [
       1794686400000,
-      1795201200000
+      1795201200000,
+      1796421600000
     ],
     "XVSUSDT": [
       1794657600000,
       1794679200000,
       1794682800000,
-      1794686400000
+      1794686400000,
+      1796421600000
     ],
     "YBUSDT": [
       1794038400000,
@@ -11540,17 +12587,20 @@
       1795125600000,
       1795161600000,
       1795694400000,
-      1796043600000
+      1796043600000,
+      1796421600000
     ],
     "YFIUSDT": [
-      1795201200000
+      1795201200000,
+      1796421600000
     ],
     "YGGUSDT": [
       1794679200000,
       1796403600000,
       1796407200000,
       1796410800000,
-      1796418000000
+      1796418000000,
+      1796421600000
     ],
     "ZAMAUSDT": [
       1796281200000
@@ -11558,20 +12608,23 @@
     "ZBTUSDT": [
       1794672000000,
       1794679200000,
-      1794686400000
+      1794686400000,
+      1796421600000
     ],
     "ZECUSDT": [
       1795186800000,
       1796281200000
     ],
     "ZENUSDT": [
-      1795230000000
+      1795230000000,
+      1796421600000
     ],
     "ZILUSDT": [
       1794686400000,
       1794747600000,
       1794787200000,
-      1795186800000
+      1795186800000,
+      1796421600000
     ],
     "ZKCUSDT": [
       1794672000000,
@@ -11579,20 +12632,23 @@
       1794686400000,
       1795046400000,
       1795060800000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "ZKPUSDT": [
       1794686400000,
       1795050000000,
       1795068000000,
-      1796288400000
+      1796288400000,
+      1796421600000
     ],
     "ZKUSDT": [
       1794664800000,
       1794679200000,
       1795230000000,
       1796349600000,
-      1796356800000
+      1796356800000,
+      1796421600000
     ],
     "ZMBUSDT": [
       1794852000000,
@@ -11610,7 +12666,8 @@
       1796274000000
     ],
     "ZRXUSDT": [
-      1794679200000
+      1794679200000,
+      1796421600000
     ],
     "币安人生USDT": [
       1794488400000,
@@ -11620,7 +12677,8 @@
     ],
     "牛来USDT": [
       1794682800000,
-      1796277600000
+      1796277600000,
+      1796421600000
     ],
     "BOTBUSDT": [
       1794582000000,
@@ -11669,30 +12727,6 @@
     ]
   },
   "sent": [
-    "buy:KSMUSDT:1796274000000:1",
-    "buy:LINKUSDT:1796274000000:2",
-    "buy:LPTUSDT:1796274000000:1",
-    "buy:LTCUSDT:1796274000000:1",
-    "buy:MINAUSDT:1796274000000:1",
-    "buy:MIRAUSDT:1796274000000:1",
-    "buy:MTLUSDT:1796274000000:1",
-    "buy:NEARUSDT:1796274000000:1",
-    "buy:NOTUSDT:1796274000000:1",
-    "buy:OGNUSDT:1796274000000:7",
-    "buy:OGUSDT:1796274000000:1",
-    "buy:ONGUSDT:1796274000000:1",
-    "buy:OPNUSDT:1796274000000:1",
-    "buy:ORDIUSDT:1796274000000:1",
-    "buy:PHAUSDT:1796274000000:1",
-    "buy:POLUSDT:1796274000000:6",
-    "buy:POLYXUSDT:1796274000000:1",
-    "buy:POWRUSDT:1796274000000:1",
-    "buy:PROVEUSDT:1796274000000:1",
-    "buy:PUNDIXUSDT:1796274000000:1",
-    "buy:QTUMUSDT:1796274000000:4",
-    "buy:RLCUSDT:1796274000000:6",
-    "buy:ROSEUSDT:1796274000000:7",
-    "buy:SFPUSDT:1796274000000:8",
     "buy:STRAXUSDT:1796274000000:2",
     "buy:STXUSDT:1796274000000:1",
     "buy:SUIUSDT:1796274000000:1",
@@ -12068,11 +13102,35 @@
     "buy:SKLUSDT:1796410800000:7",
     "buy:TIAUSDT:1796410800000:2",
     "buy:ZENUSDT:1796410800000:1",
-    "exit:MOVRUSDT:1796414400000"
+    "exit:MOVRUSDT:1796414400000",
+    "buy:ADXUSDT:1796421600000:2",
+    "buy:ANKRUSDT:1796421600000:1",
+    "buy:AVAXUSDT:1796421600000:2",
+    "buy:CHRUSDT:1796421600000:4",
+    "buy:ETHUSDT:1796421600000:1",
+    "buy:FETUSDT:1796421600000:1",
+    "buy:GRTUSDT:1796421600000:1",
+    "buy:HBARUSDT:1796421600000:2",
+    "buy:HOTUSDT:1796421600000:4",
+    "buy:IMXUSDT:1796421600000:1",
+    "buy:KSMUSDT:1796421600000:4",
+    "buy:LINKUSDT:1796421600000:4",
+    "buy:PORTALUSDT:1796421600000:1",
+    "buy:PYTHUSDT:1796421600000:2",
+    "buy:QNTUSDT:1796421600000:2",
+    "buy:SCUSDT:1796421600000:4",
+    "buy:SUIUSDT:1796421600000:1",
+    "buy:TFUELUSDT:1796421600000:1",
+    "buy:TRBUSDT:1796421600000:5",
+    "buy:VANAUSDT:1796421600000:3",
+    "buy:VETUSDT:1796421600000:4",
+    "buy:XLMUSDT:1796421600000:4",
+    "buy:XRPUSDT:1796421600000:4",
+    "buy:ZAMAUSDT:1796421600000:1"
   ],
-  "cycles": 1381,
-  "messages_sent": 3575,
-  "last_cycle_ms": 1796425417399,
+  "cycles": 1382,
+  "messages_sent": 3599,
+  "last_cycle_ms": 1796429027053,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
