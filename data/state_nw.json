@@ -615,14 +615,8 @@
       "last_entry_price": 0.0394
     },
     "ESPUSDT": {
-      "position": {
-        "entry_price": 0.08188,
-        "entry_time": 1796371200000,
-        "signal_bar_time": 1796367600000,
-        "signal_price": 0.08042,
-        "entry_count": 2
-      },
-      "entry_count": 2,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1796472000000,
       "last_entry_price": 0.07428
     },
@@ -759,14 +753,8 @@
       "last_entry_price": 0.00392
     },
     "GRAMUSDT": {
-      "position": {
-        "entry_price": 1.061,
-        "entry_time": 1794679200000,
-        "signal_bar_time": 1794675600000,
-        "signal_price": 1.044,
-        "entry_count": 4
-      },
-      "entry_count": 4,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1795197600000,
       "last_entry_price": 0.979
     },
@@ -807,14 +795,8 @@
       "last_entry_price": 0.00202
     },
     "HBARUSDT": {
-      "position": {
-        "entry_price": 0.04684,
-        "entry_time": 1796410800000,
-        "signal_bar_time": 1796407200000,
-        "signal_price": 0.04648,
-        "entry_count": 3
-      },
-      "entry_count": 3,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1796472000000,
       "last_entry_price": 0.04438
     },
@@ -885,14 +867,8 @@
       "last_entry_price": 0.000441
     },
     "IOTAUSDT": {
-      "position": {
-        "entry_price": 0.0301,
-        "entry_time": 1796378400000,
-        "signal_bar_time": 1796374800000,
-        "signal_price": 0.0293,
-        "entry_count": 2
-      },
-      "entry_count": 2,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1796472000000,
       "last_entry_price": 0.0241
     },
@@ -1059,14 +1035,8 @@
       "last_entry_price": 1.7
     },
     "MINAUSDT": {
-      "position": {
-        "entry_price": 0.0347,
-        "entry_time": 1796475600000,
-        "signal_bar_time": 1796472000000,
-        "signal_price": 0.0337,
-        "entry_count": 1
-      },
-      "entry_count": 1,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1796472000000,
       "last_entry_price": 0.0347
     },
@@ -1821,14 +1791,8 @@
       "last_entry_price": 4.01e-06
     },
     "XLMUSDT": {
-      "position": {
-        "entry_price": 0.1274,
-        "entry_time": 1795791600000,
-        "signal_bar_time": 1795788000000,
-        "signal_price": 0.1253,
-        "entry_count": 5
-      },
-      "entry_count": 5,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1796472000000,
       "last_entry_price": 0.1049
     },
@@ -2133,14 +2097,8 @@
       "last_entry_price": 0.581
     },
     "ASTERUSDT": {
-      "position": {
-        "entry_price": 0.4734,
-        "entry_time": 1795237200000,
-        "signal_bar_time": 1795233600000,
-        "signal_price": 0.4726,
-        "entry_count": 1
-      },
-      "entry_count": 1,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1795233600000,
       "last_entry_price": 0.4734
     },
@@ -3039,14 +2997,8 @@
       "last_entry_price": 0.2392
     },
     "LINEAUSDT": {
-      "position": {
-        "entry_price": 0.001632,
-        "entry_time": 1796292000000,
-        "signal_bar_time": 1796288400000,
-        "signal_price": 0.001629,
-        "entry_count": 4
-      },
-      "entry_count": 4,
+      "position": null,
+      "entry_count": 0,
       "last_buy_bar": 1796472000000,
       "last_entry_price": 0.001345
     },
@@ -4244,9 +4196,7 @@
     "AGLDUSDT": [],
     "AGPUBUSDT": [],
     "AIGENSYNUSDT": [],
-    "AIUSDT": [
-      1796486400000
-    ],
+    "AIUSDT": [],
     "AIXBTUSDT": [],
     "ALABBUSDT": [],
     "ALGOUSDT": [],
@@ -4780,7 +4730,9 @@
     "ARUSDT": [],
     "ASMLBUSDT": [],
     "ASRUSDT": [],
-    "ASTERUSDT": [],
+    "ASTERUSDT": [
+      1796490000000
+    ],
     "ASTRUSDT": [],
     "ASTSBUSDT": [],
     "ATMUSDT": [],
@@ -4883,12 +4835,16 @@
     "EDUUSDT": [],
     "EGLDUSDT": [],
     "EIGENUSDT": [],
-    "ENAUSDT": [],
+    "ENAUSDT": [
+      1796490000000
+    ],
     "ENJUSDT": [],
     "ENSOUSDT": [],
     "ENSUSDT": [],
     "ERAUSDT": [],
-    "ESPUSDT": [],
+    "ESPUSDT": [
+      1796490000000
+    ],
     "ETCUSDT": [],
     "ETHFIUSDT": [],
     "ETHUSDT": [],
@@ -4923,14 +4879,18 @@
     "GOOGLBUSDT": [],
     "GPROBUSDT": [],
     "GPSUSDT": [],
-    "GRAMUSDT": [],
+    "GRAMUSDT": [
+      1796490000000
+    ],
     "GRTUSDT": [],
     "GSBUSDT": [],
     "GTCUSDT": [],
     "GUNUSDT": [],
     "GUSDT": [],
     "HAEDALUSDT": [],
-    "HBARUSDT": [],
+    "HBARUSDT": [
+      1796490000000
+    ],
     "HEIUSDT": [],
     "HEMIUSDT": [],
     "HIMSBUSDT": [],
@@ -4954,7 +4914,9 @@
     "INTCBUSDT": [],
     "INTWBUSDT": [],
     "IOSTUSDT": [],
-    "IOTAUSDT": [],
+    "IOTAUSDT": [
+      1796490000000
+    ],
     "IOTXUSDT": [],
     "IOUSDT": [],
     "IQUSDT": [],
@@ -4981,7 +4943,9 @@
     "LAYERUSDT": [],
     "LAZIOUSDT": [],
     "LDOUSDT": [],
-    "LINEAUSDT": [],
+    "LINEAUSDT": [
+      1796490000000
+    ],
     "LINKUSDT": [],
     "LISTAUSDT": [],
     "LITEBUSDT": [],
@@ -4993,7 +4957,9 @@
     "LUMIAUSDT": [],
     "LUNAUSDT": [],
     "LUNCUSDT": [],
-    "MAGICUSDT": [],
+    "MAGICUSDT": [
+      1796490000000
+    ],
     "MANAUSDT": [],
     "MANTAUSDT": [],
     "MANTRAUSDT": [],
@@ -5008,7 +4974,9 @@
     "METISUSDT": [],
     "METUSDT": [],
     "MEUSDT": [],
-    "MINAUSDT": [],
+    "MINAUSDT": [
+      1796490000000
+    ],
     "MIRAUSDT": [],
     "MITOUSDT": [],
     "MMTUSDT": [],
@@ -5029,7 +4997,9 @@
     "NEIROUSDT": [],
     "NEOUSDT": [],
     "NEWTUSDT": [],
-    "NEXOUSDT": [],
+    "NEXOUSDT": [
+      1796490000000
+    ],
     "NFLXBUSDT": [],
     "NIGHTUSDT": [],
     "NILUSDT": [],
@@ -5060,7 +5030,9 @@
     "PENGBUSDT": [],
     "PENGUUSDT": [],
     "PEOPLEUSDT": [],
-    "PEPEUSDT": [],
+    "PEPEUSDT": [
+      1796490000000
+    ],
     "PHAUSDT": [],
     "PIXELUSDT": [],
     "PLTRBUSDT": [],
@@ -5205,7 +5177,9 @@
     "XAIUSDT": [],
     "XAUTUSDT": [],
     "XECUSDT": [],
-    "XLMUSDT": [],
+    "XLMUSDT": [
+      1796490000000
+    ],
     "XNOUSDT": [],
     "XPLUSDT": [],
     "XRPUSDT": [],
@@ -5222,9 +5196,7 @@
     "ZILUSDT": [],
     "ZKCUSDT": [],
     "ZKPUSDT": [],
-    "ZKUSDT": [
-      1796486400000
-    ],
+    "ZKUSDT": [],
     "ZMBUSDT": [],
     "ZROUSDT": [],
     "ZRXUSDT": [],
@@ -12629,14 +12601,6 @@
     ]
   },
   "sent": [
-    "exit:FIDAUSDT:1796310000000",
-    "exit:GALAUSDT:1796310000000",
-    "exit:GRTUSDT:1796310000000",
-    "exit:HIVEUSDT:1796310000000",
-    "exit:HYPERUSDT:1796310000000",
-    "exit:IMXUSDT:1796310000000",
-    "exit:JASMYUSDT:1796310000000",
-    "exit:JOEUSDT:1796310000000",
     "exit:KNCUSDT:1796310000000",
     "exit:KSMUSDT:1796310000000",
     "exit:MINAUSDT:1796310000000",
@@ -13028,11 +12992,19 @@
     "buy:XPLUSDT:1796482800000:2",
     "buy:XTZUSDT:1796482800000:4",
     "buy:ZAMAUSDT:1796482800000:3",
-    "buy:ZENUSDT:1796482800000:3"
+    "buy:ZENUSDT:1796482800000:3",
+    "exit:ASTERUSDT:1796490000000",
+    "exit:ESPUSDT:1796490000000",
+    "exit:GRAMUSDT:1796490000000",
+    "exit:HBARUSDT:1796490000000",
+    "exit:IOTAUSDT:1796490000000",
+    "exit:LINEAUSDT:1796490000000",
+    "exit:MINAUSDT:1796490000000",
+    "exit:XLMUSDT:1796490000000"
   ],
-  "cycles": 1421,
-  "messages_sent": 3862,
-  "last_cycle_ms": 1796495610750,
+  "cycles": 1422,
+  "messages_sent": 3870,
+  "last_cycle_ms": 1796497410654,
   "sent_legacy_repaint": [
     "buy:REZUSDT:1793908800000:1",
     "buy:TURTLEUSDT:1793923200000:1",
